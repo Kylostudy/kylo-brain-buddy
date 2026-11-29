@@ -41,6 +41,25 @@ def refresh_series_renderer(config, config_path=Path('/etc/kylo-video-factory/co
     config.setdefault('renderers', {})[series.RENDERER] = copy.deepcopy(entry)
 
 
+def refresh_exam_situations_renderer(config, config_path=Path('/etc/kylo-video-factory/config.json'),
+                                     reviewed_path=Path('/etc/kylo-video-factory/reviewed-renderers.json')):
+    """Import only the exact additive HU binding; never replace an existing pin."""
+    import copy
+    import re
+    import exam_situations as ex
+    disk = json.loads(config_path.read_text())
+    reviewed = json.loads(reviewed_path.read_text())
+    entry = disk.get('renderers', {}).get(ex.RENDERER)
+    if (not isinstance(entry, dict) or entry != reviewed.get(ex.RENDERER)
+            or entry.get('reviewed') is not True or entry.get('scenes') != ex.SCENES
+            or not re.fullmatch(r'sha256:[a-f0-9]{64}', str(entry.get('image', '')))):
+        raise ValueError('renderer_review_required')
+    old = config.get('renderers', {}).get(ex.RENDERER)
+    if old is not None and old != entry:
+        raise ValueError('immutable_renderer_conflict')
+    config.setdefault('renderers', {})[ex.RENDERER] = copy.deepcopy(entry)
+
+
 def failure_detail(exc):
     """Bounded diagnostic: exception class, message, failing code line and renderer stderr tail."""
     import traceback
@@ -200,6 +219,9 @@ class Runner:
 
     def render(self, job):
         manifest = job["manifest"]
+        import exam_situations
+        if exam_situations.targeted(manifest):
+            refresh_exam_situations_renderer(self.config)
         import seven_series
         is_series = seven_series.targeted(manifest)
         if is_series:
@@ -365,6 +387,7 @@ def main():
                             import seven_stories
                             import seven_series
                             if __import__('exam_situations').targeted(command["payload"]):
+                                refresh_exam_situations_renderer(config, config_path)
                                 from exam_situations_preflight import run as exsit_preflight
                                 check_result = exsit_preflight(config["recipe_root"], config_path, registered=True)
                                 target = Path(config["work_root"]).parent / "exam-situations-preflight.json"

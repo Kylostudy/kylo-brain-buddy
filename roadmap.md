@@ -132,7 +132,9 @@
 - [ ] Vizsgaszimulátor: 1 HU próbarender — külön KyLogic-kérés és tulajdonosi jóváhagyás után
 
 ## Vizsgahelyzetek (IELTS / Goethe B2 / TOEFL) HU próba
+- [x] IELTS 0a85e725 renderer_review_required: védett VPS-napló agent.py:221 elutasítás, célzott egyező config/reviewed memóriabejegyzés-frissítés render és regisztrációs preflight előtt; 478 helyi teszt sikeres, változatlan recept/kép/bemenet, KyLogic-válasz és csak olvasó SSH-parancs elkészült.
+- [ ] IELTS-javítás VPS-átvétele és teljes próba: Sándor egyszeri publikálása és SSH-visszaolvasása kell (közvetlen SSH nincs); Brain igazolása után KyLogic az eredeti 0a85e725 jobot retry-jal indítsa, kizárólag failed/blocked és attempts<3 mellett.
 - [x] Elkülönített exam-situations-hu-v1 készítő, szerződés, közös előellenőrzés, helyi képkocka-QA (2026-11-29)
-- [ ] Sándor: egyszeri publikálás, majd SSH-s telepítés-ellenőrzés
-- [ ] KyLogic: 3 recept regisztrálása, közös előellenőrzés + ACK, utána egyenként HU próba IELTS-szel kezdve
+- [x] Sándor: készítő telepítése igazolt; 12:26:55 UTC teljes önellenőrzés ok:true és KyLogic ACK. A későbbi manager-javítás VPS-átvétele külön tétel.
+- [x] KyLogic: három változatlan recept és kilenc bemenet regisztrálva, 12:39:35 UTC közös előellenőrzés sikeres; IELTS próba renderer_review_required miatt leállt, Goethe/TOEFL nem indult.
 - [ ] Brain: kész videók teljes QA-ja (hang, képkockák, két zárás)
