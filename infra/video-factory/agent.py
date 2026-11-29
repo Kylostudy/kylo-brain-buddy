@@ -60,6 +60,18 @@ def refresh_exam_situations_renderer(config, config_path=Path('/etc/kylo-video-f
     config.setdefault('renderers', {})[ex.RENDERER] = copy.deepcopy(entry)
 
 
+def refresh_exam_i18n_renderer(config, config_path=Path('/etc/kylo-video-factory/config.json'), reviewed_path=Path('/etc/kylo-video-factory/reviewed-renderers.json')):
+    """Read only the exact additive binding; an existing differing pin is never replaced."""
+    import copy,re
+    import exam_situations_i18n as exi
+    disk=json.loads(config_path.read_text());reviewed=json.loads(reviewed_path.read_text())
+    r=disk.get('renderers',{}).get(exi.RENDERER)
+    if not isinstance(r,dict) or r!=reviewed.get(exi.RENDERER) or r.get('reviewed') is not True or r.get('scenes')!=exi.SCENES or not re.fullmatch(r'sha256:[a-f0-9]{64}',str(r.get('image',''))): raise ValueError('renderer_review_required')
+    old=config.get('renderers',{}).get(exi.RENDERER)
+    if old is not None and old!=r: raise ValueError('immutable_renderer_conflict')
+    config.setdefault('renderers',{})[exi.RENDERER]=copy.deepcopy(r)
+
+
 def failure_detail(exc):
     """Bounded diagnostic: exception class, message, failing code line and renderer stderr tail."""
     import traceback
@@ -219,6 +231,12 @@ class Runner:
 
     def render(self, job):
         manifest = job["manifest"]
+        import exam_situations_i18n as exi
+        is_exam_i18n = exi.targeted(manifest)
+        if is_exam_i18n:
+            refresh_exam_i18n_renderer(self.config)
+            from exam_situations_i18n_state import before_render as before_exam_i18n
+            before_exam_i18n(self.state, job, self.config)
         import exam_situations
         if exam_situations.targeted(manifest):
             refresh_exam_situations_renderer(self.config)
@@ -315,6 +333,9 @@ class Runner:
             if is_series:
                 from seven_series_media import verify as verify_series
                 media_receipt["seven_stories"] = verify_series(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)
+            elif is_exam_i18n:
+                from exam_situations_i18n_media import verify as verify_exi
+                media_receipt['exam_situation_i18n'] = verify_exi(checked, safe_path(recipe_root, video['audio']['vo']), work / 'layout.jsonl', video)
             elif __import__('exam_situations').targeted(manifest):
                 from exam_situations_media import verify as verify_exsit
                 media_receipt["exam_situation"] = verify_exsit(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)
@@ -366,7 +387,7 @@ def main():
             try:
                 if time.time() - last_claim >= 20:
                     phase = 'claim'
-                    response = client.request("claim", {"schema_version": 1, "capabilities": ["data-recipes-v1", "verified-inputs-v1", "ielts-continuation-v1", "partial-continuation-v1", "recipe-font-v1", "universal-exam-v2", "series-run-v2", "layout-qa-v2", "seven-stories-hu-v1", "seven-stories-hu-caption-v2", "seven-stories-i18n-v1"], "batch_size": 5, "concurrency": 1})
+                    response = client.request("claim", {"schema_version": 1, "capabilities": ["data-recipes-v1", "verified-inputs-v1", "ielts-continuation-v1", "partial-continuation-v1", "recipe-font-v1", "universal-exam-v2", "series-run-v2", "layout-qa-v2", "seven-stories-hu-v1", "seven-stories-hu-caption-v2", "seven-stories-i18n-v1", "exam-situations-hu-v1", "exam-situations-i18n-v1"], "batch_size": 5, "concurrency": 1})
                     command = response.get("command")
                     if command is not None:
                         from recipe_runtime import validate_command
@@ -378,15 +399,29 @@ def main():
                         phase = 'apply_command'
                         state.apply(command)
                         if command["operation"] == "self_check":
-                            from seven_series_preflight import run as series_preflight
-                            from seven_series_state import record
-                            refresh_series_renderer(config, config_path)
-                            record(state, series_preflight(config, state))
+                            import exam_situations_i18n as exi
+                            if command['payload']['contract_id'] == exi.CONTRACT_ID:
+                                from exam_situations_i18n_preflight import run as exi_preflight
+                                from exam_situations_i18n_state import record as record_exi
+                                refresh_exam_i18n_renderer(config, config_path)
+                                report = exi_preflight(config, state)
+                                target = Path(config['work_root']).parent / 'exam-situations-i18n-preflight.json'
+                                temp = target.with_suffix('.tmp'); temp.write_bytes(canonical(report)); os.chmod(temp, 0o600); os.replace(temp, target)
+                                record_exi(state, report)
+                            else:
+                                from seven_series_preflight import run as series_preflight
+                                from seven_series_state import record
+                                refresh_series_renderer(config, config_path)
+                                record(state, series_preflight(config, state))
                         if command["operation"] == "register_recipe":
                             phase = 'self_check'
                             import seven_stories
                             import seven_series
-                            if __import__('exam_situations').targeted(command["payload"]):
+                            import exam_situations_i18n as exi
+                            if exi.targeted(command['payload']):
+                                refresh_exam_i18n_renderer(config, config_path)
+                                check_result = {'ok':False,'registered':True,'aggregate_self_check_required':True,'contract_id':exi.CONTRACT_ID}
+                            elif __import__('exam_situations').targeted(command["payload"]):
                                 refresh_exam_situations_renderer(config, config_path)
                                 from exam_situations_preflight import run as exsit_preflight
                                 check_result = exsit_preflight(config["recipe_root"], config_path, registered=True)

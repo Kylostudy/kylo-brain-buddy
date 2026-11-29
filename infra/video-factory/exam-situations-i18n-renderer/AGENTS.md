@@ -1,0 +1,4 @@
+- This is an independent exact-pinned 26-language release; HU validators, images, recipes and receipts stay immutable because their approvals must keep their meaning.
+- All translated text comes from the pinned timeline; fixed English/German task content stays unchanged, Arabic uses RTL with auto-isolated text and the shared reviewed Noto font base, because localizing the task would change the exam.
+- One acknowledged 78-input preflight precedes the single IELTS/en trial; owner approval binds all three series to that archived trial, with one job at a time and no automatic production on installation.
+- Measure every frame in browser and host, whitelist displayed task text, and mux the full unchanged narration from zero with padding only, because samples alone cannot prove layout or speech preservation.
