@@ -3,9 +3,12 @@ import uuid
 import seven_stories as seven
 import seven_caption_v2 as caption_v2
 import seven_series as series
+import exam_situations as exsit
 
 
 def validate_recipe(raw):
+    if exsit.targeted(raw):
+        return exsit.validate(raw)
     if series.targeted(raw):
         return series.validate(raw)
     if caption_v2.targeted(raw):
@@ -22,6 +25,17 @@ def validate_command(raw):
         return series.validate_command(raw)
     if isinstance(raw, dict) and isinstance(raw.get("payload"), dict):
         p, op = raw["payload"], raw.get("operation")
+        if exsit.targeted(p) or str(p.get("recipe_id", "")).startswith("exam-situation-"):
+            if op == "register_recipe":
+                keys(raw, {"schema_version", "delivery_id", "operation", "payload"}, {"schema_version", "delivery_id", "operation", "payload"})
+                if type(raw["schema_version"]) is not int or raw["schema_version"] != 1 or str(uuid.UUID(raw["delivery_id"])) != raw["delivery_id"]:
+                    raise ValueError("exsit_command_invalid")
+                exsit.validate(p)
+                return raw
+            if op == "start_series":
+                raise ValueError("trial_only_recipe")
+            if op == "trial" and (p.get("version") != "v1" or p.get("recipe_id") not in {exsit.recipe_id(e) for e in exsit.EXAMS}):
+                raise ValueError("exsit_trial_invalid")
         if op == "register_recipe" and seven.targeted(p):
             keys(raw, {"schema_version", "delivery_id", "operation", "payload"}, {"schema_version", "delivery_id", "operation", "payload"})
             if type(raw["schema_version"]) is not int or raw["schema_version"] != 1 or str(uuid.UUID(raw["delivery_id"])) != raw["delivery_id"]:

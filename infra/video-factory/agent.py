@@ -293,6 +293,9 @@ class Runner:
             if is_series:
                 from seven_series_media import verify as verify_series
                 media_receipt["seven_stories"] = verify_series(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)
+            elif __import__('exam_situations').targeted(manifest):
+                from exam_situations_media import verify as verify_exsit
+                media_receipt["exam_situation"] = verify_exsit(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)
             elif seven_stories.targeted(manifest):
                 from seven_media import verify as verify_seven
                 if manifest["version"] == "v2":
@@ -361,7 +364,15 @@ def main():
                             phase = 'self_check'
                             import seven_stories
                             import seven_series
-                            if seven_series.targeted(command["payload"]):
+                            if __import__('exam_situations').targeted(command["payload"]):
+                                from exam_situations_preflight import run as exsit_preflight
+                                check_result = exsit_preflight(config["recipe_root"], config_path, registered=True)
+                                target = Path(config["work_root"]).parent / "exam-situations-preflight.json"
+                                temp = target.with_suffix(".tmp")
+                                temp.write_bytes(canonical(check_result))
+                                os.chmod(temp, 0o600)
+                                os.replace(temp, target)
+                            elif seven_series.targeted(command["payload"]):
                                 # Only the explicit aggregate self_check can authorize the full set.
                                 check_result = {"ok": False, "registered": True, "aggregate_self_check_required": True, "contract_id": seven_series.CONTRACT_ID}
                             elif seven_stories.targeted(command["payload"]):

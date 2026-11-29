@@ -130,3 +130,9 @@
 - [ ] v4 szerveres telepítésének és önellenőrzésének igazolása életjelből; blokkoló: Brain publikálása szükséges
 - [ ] Vizsgaszimulátor: VPS-telepítés utáni önellenőrzés + valódi digest visszaküldése (tulajdonos futtatja SSH-n)
 - [ ] Vizsgaszimulátor: 1 HU próbarender — külön KyLogic-kérés és tulajdonosi jóváhagyás után
+
+## Vizsgahelyzetek (IELTS / Goethe B2 / TOEFL) HU próba
+- [x] Elkülönített exam-situations-hu-v1 készítő, szerződés, közös előellenőrzés, helyi képkocka-QA (2026-11-29)
+- [ ] Sándor: egyszeri publikálás, majd SSH-s telepítés-ellenőrzés
+- [ ] KyLogic: 3 recept regisztrálása, közös előellenőrzés + ACK, utána egyenként HU próba IELTS-szel kezdve
+- [ ] Brain: kész videók teljes QA-ja (hang, képkockák, két zárás)

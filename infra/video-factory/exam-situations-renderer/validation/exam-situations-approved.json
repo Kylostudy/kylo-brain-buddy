@@ -1,0 +1,552 @@
+{
+ "contract_id": "kylo-exam-situations-hu-v1",
+ "renderer": "exam-situations-hu-v1",
+ "source_package": "brain-nyelvvizsga-helyzetek-hu-v3",
+ "package_preflight_sha256": "e41ec6e0458f3a8ec9308828c9796622916a92bf906f36e1dad48d34e1f1899a",
+ "dog_sha256": "cf92d631602ae73b26d2f7ea7a5d05447d8bac0a66d4099289879d37c330f064",
+ "exams": {
+  "ielts": {
+   "files": [
+    {
+     "key": "audio/narration-wav",
+     "bytes": 3341376,
+     "sha256": "3d0544bb5ec9c0100c43a3c07eef3e4c1ce7b50cd0f46ab473461a5560cd2c6a"
+    },
+    {
+     "key": "timing/alignment-json",
+     "bytes": 20427,
+     "sha256": "ffadc1fde2bfb9a62f60b0b52c27905c7c11ff22e47dd8d5c2fd621daffa664d"
+    },
+    {
+     "key": "timing/timeline-json",
+     "bytes": 3207,
+     "sha256": "7d91e369a9d8d19d2ca9c311c5660dc898acccfe3ac4ea3564b42cec5cc6b1a3"
+    }
+   ],
+   "scene_brief_sha256": "82ca05d4079f4a16b1b10b43b1dafd6b88cdb95b3b7f4125ab042768e879cada",
+   "timeline": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "sceneFrames": [
+     144,
+     141,
+     121,
+     119,
+     372,
+     173,
+     157
+    ],
+    "duration_ms": 40900,
+    "timing": [
+     {
+      "start_ms": 0,
+      "end_ms": 4800
+     },
+     {
+      "start_ms": 4800,
+      "end_ms": 9500
+     },
+     {
+      "start_ms": 9500,
+      "end_ms": 13533
+     },
+     {
+      "start_ms": 13533,
+      "end_ms": 17500
+     },
+     {
+      "start_ms": 17500,
+      "end_ms": 29900
+     },
+     {
+      "start_ms": 29900,
+      "end_ms": 35667
+     },
+     {
+      "start_ms": 35667,
+      "end_ms": 40900
+     }
+    ],
+    "outro": {
+     "gold_start_frame": 1070,
+     "black_start_frame": 1167,
+     "end_frame": 1227
+    },
+    "audio_policy": {
+     "playback_rate": 1,
+     "start_ms": 0,
+     "trim": false,
+     "regenerate": false,
+     "speed_filters": []
+    },
+    "subtitles": [
+     {
+      "start_ms": 0,
+      "end_ms": 3889,
+      "text": "IELTS írásbeli. Negyven perc, legalább kétszázötven"
+     },
+     {
+      "start_ms": 3959,
+      "end_ms": 4447,
+      "text": "szó."
+     },
+     {
+      "start_ms": 4830,
+      "end_ms": 8150,
+      "text": "Meg tudod védeni a véleményed? Ez az írásbeli"
+     },
+     {
+      "start_ms": 8197,
+      "end_ms": 9346,
+      "text": "második feladata."
+     },
+     {
+      "start_ms": 9520,
+      "end_ms": 12249,
+      "text": "Kylo ugyanilyen feladatot ad eléd, és ugyanúgy méri"
+     },
+     {
+      "start_ms": 12283,
+      "end_ms": 13119,
+      "text": "az időt."
+     },
+     {
+      "start_ms": 13560,
+      "end_ms": 16811,
+      "text": "Megírod, és nem csak egy számot kapsz vissza."
+     },
+     {
+      "start_ms": 17508,
+      "end_ms": 21061,
+      "text": "Látod, mi történt a négy szempontnál: Megválaszoltad"
+     },
+     {
+      "start_ms": 21119,
+      "end_ms": 25426,
+      "text": "a kérdést? Összefügg a szöveged? Elég gazdag a"
+     },
+     {
+      "start_ms": 25484,
+      "end_ms": 29327,
+      "text": "szókincsed? és pontos-e a nyelvtanod."
+     },
+     {
+      "start_ms": 29930,
+      "end_ms": 33355,
+      "text": "Aztán jön a következő feladat. A vizsga napján ez a"
+     },
+     {
+      "start_ms": 33401,
+      "end_ms": 34980,
+      "text": "helyzet már ismerős lesz."
+     },
+     {
+      "start_ms": 35677,
+      "end_ms": 37883,
+      "text": "Próbáld ki ingyen 14 napig!"
+     }
+    ],
+    "safe_zone": {
+     "left": 65,
+     "right": 950,
+     "top": 231,
+     "bottom": 1459
+    },
+    "task_region": {
+     "left": 85,
+     "right": 930,
+     "top": 400,
+     "bottom": 1120
+    },
+    "caption_region": {
+     "left": 85,
+     "right": 930,
+     "top": 1170,
+     "bottom": 1400
+    },
+    "protected_windows_ms": [
+     {
+      "start_ms": 0,
+      "end_ms": 40900
+     }
+    ],
+    "exam": "ielts",
+    "language": "hu",
+    "source_draft_only": true,
+    "audio_filename": "narration.wav",
+    "audio_sha256": "3d0544bb5ec9c0100c43a3c07eef3e4c1ce7b50cd0f46ab473461a5560cd2c6a",
+    "audio_bytes": 3341376,
+    "audio_duration_seconds": 37.883197,
+    "owner_approval": {
+     "approved_audio_sha256": "3d0544bb5ec9c0100c43a3c07eef3e4c1ce7b50cd0f46ab473461a5560cd2c6a",
+     "approved_at": "2026-11-29T10:49:00Z",
+     "scope": "single_hu_trial_per_exam",
+     "publish": false
+    }
+   }
+  },
+  "goethe-b2": {
+   "files": [
+    {
+     "key": "audio/narration-wav",
+     "bytes": 3632178,
+     "sha256": "b54156fd2045ae59daf81dadadaa4c73ee3d7810fd857ec6dbbdf448fa44bc96"
+    },
+    {
+     "key": "timing/alignment-json",
+     "bytes": 28820,
+     "sha256": "59c2e0d78e189ca146c7dd60d710931e3c1eacaad57c94e762c9142898437ab7"
+    },
+    {
+     "key": "timing/timeline-json",
+     "bytes": 3231,
+     "sha256": "075485dcf6a349c7d9615f339e0d215c0f29a309adcdbd0ddbebed456225e6dd"
+    }
+   ],
+   "scene_brief_sha256": "b36de4e4260fedb0d384f7ad2ffa040bea3d8dadecb035593278525c35d7a97d",
+   "timeline": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "sceneFrames": [
+     193,
+     98,
+     327,
+     191,
+     200,
+     165,
+     152
+    ],
+    "duration_ms": 44200,
+    "timing": [
+     {
+      "start_ms": 0,
+      "end_ms": 6433
+     },
+     {
+      "start_ms": 6433,
+      "end_ms": 9700
+     },
+     {
+      "start_ms": 9700,
+      "end_ms": 20600
+     },
+     {
+      "start_ms": 20600,
+      "end_ms": 26967
+     },
+     {
+      "start_ms": 26967,
+      "end_ms": 33633
+     },
+     {
+      "start_ms": 33633,
+      "end_ms": 39133
+     },
+     {
+      "start_ms": 39133,
+      "end_ms": 44200
+     }
+    ],
+    "outro": {
+     "gold_start_frame": 1174,
+     "black_start_frame": 1266,
+     "end_frame": 1326
+    },
+    "audio_policy": {
+     "playback_rate": 1,
+     "start_ms": 0,
+     "trim": false,
+     "regenerate": false,
+     "speed_filters": []
+    },
+    "subtitles": [
+     {
+      "start_ms": 0,
+      "end_ms": 5015,
+      "text": "Goethe B2. Ez itt egy fórumbejegyzés. Százötven szó"
+     },
+     {
+      "start_ms": 5189,
+      "end_ms": 6141,
+      "text": "németül."
+     },
+     {
+      "start_ms": 6466,
+      "end_ms": 9345,
+      "text": "És hibák, amiket elsőre nem veszel észre."
+     },
+     {
+      "start_ms": 9729,
+      "end_ms": 13340,
+      "text": "A Goethe B2 írásbelin ilyen bejegyzést kell írnod:"
+     },
+     {
+      "start_ms": 13665,
+      "end_ms": 16626,
+      "text": "elmondod a véleményed, megindokolod, majd más"
+     },
+     {
+      "start_ms": 16695,
+      "end_ms": 20027,
+      "text": "lehetőségeket és azok előnyeit is bemutatod."
+     },
+     {
+      "start_ms": 20631,
+      "end_ms": 24253,
+      "text": "Kyloval pontosan ezt gyakorlod. A feladat német, a"
+     },
+     {
+      "start_ms": 24311,
+      "end_ms": 26390,
+      "text": "magyarázat a te nyelveden szól."
+     },
+     {
+      "start_ms": 26993,
+      "end_ms": 30372,
+      "text": "Megmutatja a hibáidat, elmagyarázza őket, és"
+     },
+     {
+      "start_ms": 30418,
+      "end_ms": 33309,
+      "text": "százalékban látod, hol tartasz."
+     },
+     {
+      "start_ms": 33634,
+      "end_ms": 36896,
+      "text": "Hiba, magyarázat, új próba. Így lesz a"
+     },
+     {
+      "start_ms": 36931,
+      "end_ms": 38336,
+      "text": "vizsgafeladatból rutin."
+     },
+     {
+      "start_ms": 39149,
+      "end_ms": 41180,
+      "text": "Próbáld ki ingyen 14 napig!"
+     }
+    ],
+    "safe_zone": {
+     "left": 65,
+     "right": 950,
+     "top": 231,
+     "bottom": 1459
+    },
+    "task_region": {
+     "left": 85,
+     "right": 930,
+     "top": 400,
+     "bottom": 1120
+    },
+    "caption_region": {
+     "left": 85,
+     "right": 930,
+     "top": 1170,
+     "bottom": 1400
+    },
+    "protected_windows_ms": [
+     {
+      "start_ms": 0,
+      "end_ms": 44200
+     }
+    ],
+    "exam": "goethe-b2",
+    "language": "hu",
+    "source_draft_only": true,
+    "audio_filename": "narration.wav",
+    "audio_sha256": "b54156fd2045ae59daf81dadadaa4c73ee3d7810fd857ec6dbbdf448fa44bc96",
+    "audio_bytes": 3632178,
+    "audio_duration_seconds": 41.180272,
+    "owner_approval": {
+     "approved_audio_sha256": "b54156fd2045ae59daf81dadadaa4c73ee3d7810fd857ec6dbbdf448fa44bc96",
+     "approved_at": "2026-11-29T12:09:00Z",
+     "scope": "single_hu_trial_per_exam",
+     "publish": false
+    }
+   }
+  },
+  "toefl": {
+   "files": [
+    {
+     "key": "audio/narration-wav",
+     "bytes": 2903192,
+     "sha256": "c87262e1cdd6e120c12820594d0245fffe142dbbe9f5cf7576cec452ba4977e1"
+    },
+    {
+     "key": "timing/alignment-json",
+     "bytes": 17859,
+     "sha256": "ae02133654f47dc92ed8a585607499ab968702065f00bb2437930c6a1e5a4740"
+    },
+    {
+     "key": "timing/timeline-json",
+     "bytes": 3164,
+     "sha256": "68977dad3fe1ba1cb396d66db0d5fe80663d0cfc764b05a3ad053ad4d2de23b1"
+    }
+   ],
+   "scene_brief_sha256": "1239a7d0c85ff03cf83296f0b2049fcd14c60cd06436e702a8b2f95338ad9983",
+   "timeline": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "sceneFrames": [
+     203,
+     52,
+     129,
+     171,
+     240,
+     140,
+     143
+    ],
+    "duration_ms": 35933,
+    "timing": [
+     {
+      "start_ms": 0,
+      "end_ms": 6767
+     },
+     {
+      "start_ms": 6767,
+      "end_ms": 8500
+     },
+     {
+      "start_ms": 8500,
+      "end_ms": 12800
+     },
+     {
+      "start_ms": 12800,
+      "end_ms": 18500
+     },
+     {
+      "start_ms": 18500,
+      "end_ms": 26500
+     },
+     {
+      "start_ms": 26500,
+      "end_ms": 31167
+     },
+     {
+      "start_ms": 31167,
+      "end_ms": 35933
+     }
+    ],
+    "outro": {
+     "gold_start_frame": 935,
+     "black_start_frame": 1018,
+     "end_frame": 1078
+    },
+    "audio_policy": {
+     "playback_rate": 1,
+     "start_ms": 0,
+     "trim": false,
+     "regenerate": false,
+     "speed_filters": []
+    },
+    "subtitles": [
+     {
+      "start_ms": 0,
+      "end_ms": 4934,
+      "text": "TOEFL szóbeli. Megszólal a kérdés. Nincs papír."
+     },
+     {
+      "start_ms": 5259,
+      "end_ms": 6560,
+      "text": "Nincs újrakezdés."
+     },
+     {
+      "start_ms": 6769,
+      "end_ms": 8185,
+      "text": "Csak te és a mikrofon."
+     },
+     {
+      "start_ms": 8510,
+      "end_ms": 11273,
+      "text": "A TOEFL szóbelin az idő akkor is megy, amikor épp"
+     },
+     {
+      "start_ms": 11331,
+      "end_ms": 12585,
+      "text": "nem jut eszedbe semmi."
+     },
+     {
+      "start_ms": 12829,
+      "end_ms": 16370,
+      "text": "Ezt nem lehet olvasva megtanulni. Csak úgy, ha újra"
+     },
+     {
+      "start_ms": 16405,
+      "end_ms": 17717,
+      "text": "és újra megszólalsz."
+     },
+     {
+      "start_ms": 18530,
+      "end_ms": 21769,
+      "text": "Kylo felteszi a kérdést, meghallgat, és százalékban"
+     },
+     {
+      "start_ms": 21792,
+      "end_ms": 24904,
+      "text": "megmutatja, mit mondtál jól, és min érdemes"
+     },
+     {
+      "start_ms": 24974,
+      "end_ms": 26146,
+      "text": "javítanod."
+     },
+     {
+      "start_ms": 26530,
+      "end_ms": 30256,
+      "text": "Aztán jön a következő kérdés. Minden körrel könnyebb"
+     },
+     {
+      "start_ms": 30279,
+      "end_ms": 30987,
+      "text": "megszólalni."
+     },
+     {
+      "start_ms": 31196,
+      "end_ms": 32915,
+      "text": "Próbáld ki ingyen 14 napig!"
+     }
+    ],
+    "safe_zone": {
+     "left": 65,
+     "right": 950,
+     "top": 231,
+     "bottom": 1459
+    },
+    "task_region": {
+     "left": 85,
+     "right": 930,
+     "top": 400,
+     "bottom": 1120
+    },
+    "caption_region": {
+     "left": 85,
+     "right": 930,
+     "top": 1170,
+     "bottom": 1400
+    },
+    "protected_windows_ms": [
+     {
+      "start_ms": 0,
+      "end_ms": 35933
+     }
+    ],
+    "exam": "toefl",
+    "language": "hu",
+    "source_draft_only": true,
+    "audio_filename": "narration.wav",
+    "audio_sha256": "c87262e1cdd6e120c12820594d0245fffe142dbbe9f5cf7576cec452ba4977e1",
+    "audio_bytes": 2903192,
+    "audio_duration_seconds": 32.915125,
+    "owner_approval": {
+     "approved_audio_sha256": "c87262e1cdd6e120c12820594d0245fffe142dbbe9f5cf7576cec452ba4977e1",
+     "approved_at": "2026-11-29T11:52:00Z",
+     "scope": "single_hu_trial_per_exam",
+     "publish": false
+    }
+   }
+  }
+ }
+}

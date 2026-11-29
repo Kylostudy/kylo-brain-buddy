@@ -32,7 +32,7 @@ for file in contract.py piggy.py piggy_i18n.py piggy_v2_runtime.py exam_simulato
   fi
 done
 CONFIG_BEFORE="$(sha256sum "$ETC/config.json" | cut -d' ' -f1)"
-for file in seven_series.py seven_series_media.py seven_series_preflight.py seven_series_state.py monitoring.py failure_report.py renderer_error_codes.json renderer_error_codes_v2.json; do
+for file in exam_situations.py exam_situations_media.py exam_situations_preflight.py exam-situations-approved.json seven_series.py seven_series_media.py seven_series_preflight.py seven_series_state.py monitoring.py failure_report.py renderer_error_codes.json renderer_error_codes_v2.json; do
   if [ -e "$REL/$file" ]; then
     cmp -s "$SRC/$file" "$REL/$file" || exit 3
   else
@@ -65,6 +65,7 @@ ALLOWED_EXTRA["piggy-bank-layout-safe-v2"] = ["piggy-bank-v1"]
 ALLOWED_EXTRA["piggy-bank-multilang-safe-v1"] = ["piggy-bank-i18n-v1"]
 ALLOWED_EXTRA["exam-simulator-safe-v1"] = ["exam-simulator-v1"]
 ALLOWED_EXTRA["seven-stories-hu-v1"] = ["seven-stories-%s-hu-v1" % s for s in ("auto", "hajo", "hatizsak", "malacpersely-uj", "repulo", "szamlatorony", "ust")]
+ALLOWED_EXTRA["exam-situations-hu-v1"] = ["exam-situation-%s-hu-v1" % e for e in ("ielts", "goethe-b2", "toefl")]
 ALLOWED_EXTRA["seven-stories-i18n-safe-v1"] = ["seven-stories-%s-i18n-v1" % s for s in ("auto", "hajo", "hatizsak", "malacpersely-uj", "repulo", "szamlatorony", "ust")]
 if extra.exists():
     import re

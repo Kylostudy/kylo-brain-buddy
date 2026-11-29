@@ -414,6 +414,18 @@ if [ -f /var/lib/kylo-video-factory/ielts-continuation-status.json ] && [ -f '$V
     echo 'SEVEN: külön készítő telepítése kérve; nincs gyártás, narráció vagy receptregisztráció'
   fi
 fi
+if [ -f /var/lib/kylo-video-factory/ielts-continuation-status.json ] && [ -f '$VF_SRC/prepare-exam-situations-renderer.sh' ]; then
+  if systemctl is-active --quiet kylo-exam-situations-renderer-prepare.service; then
+    echo EXSIT: vizsgahelyzet-készítő előkészítése folyamatban
+  else
+    systemd-run --unit=kylo-exam-situations-renderer-prepare --collect --property=Type=exec --property=Restart=no \
+      --property=RuntimeMaxSec=10000 --property=KillMode=process \
+      --property=StandardOutput=append:/var/log/kylo-exam-situations-renderer-install.log \
+      --property=StandardError=append:/var/log/kylo-exam-situations-renderer-install.log \
+      /bin/bash -c \"/bin/bash '$VF_SRC/prepare-exam-situations-renderer.sh' '$VF_SRC' '$VF_VER' && /bin/bash '$VF_SRC/activate-manager.sh' '$VF_VER'\"
+    echo 'EXSIT: vizsgahelyzet-készítő telepítése kérve; nincs gyártás, narráció vagy receptregisztráció'
+  fi
+fi
 if [ -f /var/lib/kylo-video-factory/seven-stories-renderer-status.json ] && [ -f '$VF_SRC/prepare-seven-series-renderer.sh' ]; then
   if systemctl is-active --quiet kylo-seven-series-renderer-prepare.service; then
     echo SEVEN-I18N: sorozatkészítő előkészítése folyamatban

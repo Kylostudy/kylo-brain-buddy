@@ -25,6 +25,7 @@ def main():
     import argparse
     parser = argparse.ArgumentParser()
     parser.add_argument("--seven-stories", action="store_true")
+    parser.add_argument("--exam-situations", action="store_true")
     parser.add_argument("--version", choices=("v1", "v2"), default="v1")
     args = parser.parse_args()
     config = json.loads(Path("/etc/kylo-video-factory/config.json").read_text())
@@ -36,15 +37,19 @@ def main():
     if args.seven_stories:
         from seven_preflight import run as preflight
         result = run(config, state, client, lambda c: preflight(c["recipe_root"], "/etc/kylo-video-factory/config.json", registered=True, version=args.version))
+    elif args.exam_situations:
+        from exam_situations_preflight import run as preflight
+        result = run(config, state, client, lambda c: preflight(c["recipe_root"], "/etc/kylo-video-factory/config.json", registered=True))
     else:
         result = run(config, state, client)
-    target = Path("/var/lib/kylo-video-factory/seven-stories-preflight.json" if args.seven_stories else "/var/lib/kylo-video-factory/self-check-only.json")
+    target = Path("/var/lib/kylo-video-factory/seven-stories-preflight.json" if args.seven_stories else
+        "/var/lib/kylo-video-factory/exam-situations-preflight.json" if args.exam_situations else "/var/lib/kylo-video-factory/self-check-only.json")
     temp = target.with_suffix(".tmp")
     temp.write_text(json.dumps(result, indent=2))
     os.chmod(temp, 0o600)
     os.replace(temp, target)
     print(json.dumps(result), flush=True)
-    ready = result["preparation_ok"] if args.seven_stories else result["ok"]
+    ready = result["preparation_ok"] if args.seven_stories or args.exam_situations else result["ok"]
     return 0 if ready and result["kylogic_acknowledged"] else 3
 
 
