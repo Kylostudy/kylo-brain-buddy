@@ -1,0 +1,972 @@
+{
+ "contract_id": "kylo-school-situations-hu-v2",
+ "renderer": "school-situations-hu-v2",
+ "source_package": "brain-iskolai-helyzetek-hu-v1.zip",
+ "package_preflight_sha256": "475563503d34d7f0f36f9a427be15c28223376883d10d3a0ee4d4323cbf8347c",
+ "v1_approved_inputs_sha256": "fd347eecf07d9fbfaa258d5300c98a7794c09789da5f8ad51b1df87aaf8a5987",
+ "screenshot_package": "kylo-szituacios-videok-kepernyokepek-v2-telefon.zip",
+ "screenshot_package_sha256": "1e1af74307a72d4e0ea60daae4643444261b678385de793d536d77fba4192d4f",
+ "screenshot_package_bytes": 59082463,
+ "screenshots_sha256": {
+  "01_Altalanos_iskola_Tortes_egyenlet/01_feladat_felulete.png": "faa9d6249d6128247eb9b5fed0601501fb3d5b97edef0662f8514861244e7ebc",
+  "01_Altalanos_iskola_Tortes_egyenlet/02a_lepesenkenti_terv_es_1_lepes.png": "62fa67d3b31735c25b48de749306170b94c21c6858a90dfc7a9aa1e254c64097",
+  "01_Altalanos_iskola_Tortes_egyenlet/02b_lepesenkenti_terv_es_1_lepes.png": "2ad43dc0ed48f4c2c7d1981be9955ee250a4cde0409a88c28b88952994995ebe",
+  "01_Altalanos_iskola_Tortes_egyenlet/03_tanuloi_elakadas_es_hiba.png": "100411879ebcc8df0e63afb80ef31cd6628d6a92185797cf7abf9e7fd08866bf",
+  "01_Altalanos_iskola_Tortes_egyenlet/04a_kylo_ravezeto_tipp_es_visszakerdezes.png": "744e5c2e34e8e73411ac7f52ce804f0cf5e8317df5f3fe04b22de5734136fb97",
+  "01_Altalanos_iskola_Tortes_egyenlet/04b_kylo_ravezeto_tipp_es_visszakerdezes.png": "d0ab3eef904ab13664ba54869912e26ef18b0aeb61faa23921598b5632b1e1c9",
+  "01_Altalanos_iskola_Tortes_egyenlet/05_javitott_valasz_megerosites.png": "27f35a85884e0859b916b278c97192e1fb56f8846871f55b03a32ff972ac6b21",
+  "01_Altalanos_iskola_Tortes_egyenlet/06_vegeredmeny_es_osszefoglalo.png": "b86088ba04770a8cf5b6599860f2cdf89c78b9c254830bb746145b23de5f2662",
+  "01_Altalanos_iskola_Tortes_egyenlet/07_teljes_levezetes_eleje.png": "ac4324e9ecc4475c879e3d64cf7c932d968e27107df228a5cc4e6c2711160f01",
+  "01_Altalanos_iskola_Tortes_egyenlet/07b_teljes_levezetes_folytatas.png": "3ee4a64282a66686114954ccb98a0217cdaa33515b4336afd8dcfaac00c781a9",
+  "01_Altalanos_iskola_Tortes_egyenlet/07c_teljes_levezetes_folytatas.png": "549ed5212c915be17ad2c67159b195fb81e1b3f8a19c906e78470083987da4a4",
+  "01_Altalanos_iskola_Tortes_egyenlet/08_teljes_levezetes_vege.png": "732710cff8f59dca6b917e448b90f6176c0497c03ef8ff440a92ea91456feb94",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/01_feladat_felulete.png": "54d2f7443a4c57f191665e5358ad78a7e2dd95b4e90c9c7c29836ae598790e9c",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/02a_lepesenkenti_terv_es_1_lepes.png": "2ab3ddb0da33e9a5e0ede36db2544ef1262a436cfb77783d9a5ec74171cf10c1",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/02b_lepesenkenti_terv_es_1_lepes.png": "f4eda56c2e27595554f6ae8b7c6fe8a9b623d5a141e956037b356151d9e5aadb",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/03_tanuloi_elakadas_es_hiba.png": "86ead580c865ae26e99adc1a29baf503bda90a7190b426508a93831ac72b6dfd",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/04a_kylo_ravezeto_tipp_es_visszakerdezes.png": "cede5aabab759ea077a1139d35c54feeac2bb00f6ba8b2368db3d6304550b3f3",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/04b_kylo_ravezeto_tipp_es_visszakerdezes.png": "716e97e5cc423a22d4b44653997c7fb2b4395c990c217c7e83241981507e69eb",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/05_javitott_valasz_megerosites.png": "6752e9a3d0bb3ee36b4bd24afb00361a914ef2277da8aeb435c2b808c6637783",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/06a_vegeredmeny_es_osszefoglalo.png": "36ab8916840a70e3e2dcf11cb58f62ab14fe2c066bce11ef9c3a19dca20f8f3f",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/06b_vegeredmeny_es_osszefoglalo.png": "1e439c0e09976047a0f3bab12565972d2d89a91d79cfc75ddab86a1238d211be",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/07_teljes_levezetes_eleje.png": "0c153f9ca173ac62f70f53c5c00b6916bf59289abf2b0c4c1f750b6362863290",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/07b_teljes_levezetes_folytatas.png": "51574b40cd94520f343b33aaa989dce708691764d467e1e7c48764365b0d2232",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/07c_teljes_levezetes_folytatas.png": "ef0c406810b7a038f7ec260cb6e1cafde8a9246098b6ce8f6a259e0f80e1b0d0",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/08_teljes_levezetes_vege.png": "9367d9390495b1c91f842b25f387e1fa7d0c3227ad14c6ea004bde3f85ca0446",
+  "03_Egyetem_Analizis_hatarertek/01_feladat_felulete.png": "9b2a654a0b226e866171b44ab2b67189ebc89476251caef36d974e0d33526933",
+  "03_Egyetem_Analizis_hatarertek/02a_lepesenkenti_terv_es_1_lepes.png": "8208e75d093b0ae5b8421df9f97ec42d024800aa362bcf95453c2f04b78a54c1",
+  "03_Egyetem_Analizis_hatarertek/02b_lepesenkenti_terv_es_1_lepes.png": "6a62db09d2c61753d297c4070de7fa1cab7ff32d6a3264f6eddca1015c42671e",
+  "03_Egyetem_Analizis_hatarertek/03_tanuloi_elakadas_es_hiba.png": "5c46ade2f1c03997cb8d1bd58a2f09567989abe8af3f4eccfd489a11ea05eaf1",
+  "03_Egyetem_Analizis_hatarertek/04a_kylo_ravezeto_tipp_es_visszakerdezes.png": "266ddcd2e002ef5adbe93be7dc1e0cdf6cc8815f0703d6a37d62dbe37666b488",
+  "03_Egyetem_Analizis_hatarertek/04b_kylo_ravezeto_tipp_es_visszakerdezes.png": "f36102e864446d99e67d4d78deb21dfc9d5e19e4687667c3dfd7f49753a75aeb",
+  "03_Egyetem_Analizis_hatarertek/05_javitott_valasz_megerosites.png": "36d2c3b03d2dd9f90a7d5d5a9fd2c0243bcecdc13e65e1a409a500a2b5cf4559",
+  "03_Egyetem_Analizis_hatarertek/06_vegeredmeny_es_osszefoglalo.png": "748b716b568b7842967be43e3d938b48ce0e620c45d7c005deb15d9a4a023fa6",
+  "03_Egyetem_Analizis_hatarertek/07_teljes_levezetes_eleje.png": "fff0a5369150a60df45b2da702763f5a9dd0eaae1faf5f1d6f5d6f18c16ca593",
+  "03_Egyetem_Analizis_hatarertek/07b_teljes_levezetes_folytatas.png": "82686b2e1476f5c9bf9f768e3cca26a9b5ee897865552fa55d7818abe7d09c30",
+  "03_Egyetem_Analizis_hatarertek/07c_teljes_levezetes_folytatas.png": "467ce1aab378ab9fedbe09dc4dfe4f17da44cc6762ea772992ff8a944ea18826",
+  "03_Egyetem_Analizis_hatarertek/07d_teljes_levezetes_folytatas.png": "7a102c59474b8af5227ea0ed10820c373ffd32964f7cdad760ed48360f32784d",
+  "03_Egyetem_Analizis_hatarertek/08_teljes_levezetes_vege.png": "d7fd5458b7a415ff89cd5791c51654f5b46c9e5bef6232eb788e742f7a44da38",
+  "04_Fizika_Hidrosztatikai_nyomas/01_feladat_felulete.png": "4a7194744aafeab1db725a62e0aa013572360dfd808f008f6428a8130a0a01ad",
+  "04_Fizika_Hidrosztatikai_nyomas/02a_lepesenkenti_terv_es_1_lepes.png": "41079cc0435c09f09c0bd3d3ccb347346fcc45ede2da14fcd09431794817f945",
+  "04_Fizika_Hidrosztatikai_nyomas/02b_lepesenkenti_terv_es_1_lepes.png": "633847b01447058d5a3e74ca28369ae2516e1d4bce796de3d0f28da45c2bc5a0",
+  "04_Fizika_Hidrosztatikai_nyomas/03_tanuloi_elakadas_es_hiba.png": "ca45b6b3dfa811512033161af292b74c3014ee17b5a51b4f63ae8c82faddb432",
+  "04_Fizika_Hidrosztatikai_nyomas/04a_kylo_ravezeto_tipp_es_visszakerdezes.png": "5c2615c9e225cbb7e521641fd91ab384c0bc792b9c21d032a2d617f83e30ff5a",
+  "04_Fizika_Hidrosztatikai_nyomas/04b_kylo_ravezeto_tipp_es_visszakerdezes.png": "15166a95b00b22573b988e43efd5d845b74146d3feb35d698e30f6f22322cd92",
+  "04_Fizika_Hidrosztatikai_nyomas/05_javitott_valasz_megerosites.png": "003c8425e1478945a0c756b5b87e7a1b6a89f967ed5a128effd7ad590d583923",
+  "04_Fizika_Hidrosztatikai_nyomas/06_vegeredmeny_es_osszefoglalo.png": "1de7942775b3556d028216708a8f6ef708d6dd743e22bba839dc079d149cb4da",
+  "04_Fizika_Hidrosztatikai_nyomas/07_teljes_levezetes_eleje.png": "be2cab4da2eb0fa0d79823ddc1af1084c8681191aa8a4f681dbe4bfc60e63c7c",
+  "04_Fizika_Hidrosztatikai_nyomas/07b_teljes_levezetes_folytatas.png": "e48801cd6aaee89f814977f16fe9be6b6f3d8b31a15f937a3fc76b3c211b3918",
+  "04_Fizika_Hidrosztatikai_nyomas/07c_teljes_levezetes_folytatas.png": "46e722d27c71fb5c135eee3292900c23e68b1ad19e3c2ca08f98184503c752d4",
+  "04_Fizika_Hidrosztatikai_nyomas/08_teljes_levezetes_vege.png": "628b773c7853b8eb974a15c5c6d59254c02ee86394ba5006f4696978b54aa4d4",
+  "JELENTES.md": "0c80728aa2611f571b09f1d8798a1006acd7c1a3f8b8c6f72f8b1458fbc82918",
+  "01_Altalanos_iskola_Tortes_egyenlet/feliratszovegek.md": "385b39f44ad4d827c84c6691c2dc102e315d7574b69e2d825343d430df8515e2",
+  "02_Kozepiskola_Trigonometrikus_egyenlet/feliratszovegek.md": "e9f6b977251a41a2de2fa405b7f646dbd96aa488ce3c819c18aa1cb8feb49968",
+  "03_Egyetem_Analizis_hatarertek/feliratszovegek.md": "fcc634b505d76cd86a9789741d4af2a714ebe42eece29c39f9662816184f3057",
+  "04_Fizika_Hidrosztatikai_nyomas/feliratszovegek.md": "6ff2570b8e7a61e4e523d17276ce57ecc827eeb3cf19d882a297e8945e604242"
+ },
+ "dog_sha256": "cf92d631602ae73b26d2f7ea7a5d05447d8bac0a66d4099289879d37c330f064",
+ "min_screen_text_px": 44,
+ "topics": {
+  "tortes-egyenlet": {
+   "title": [
+    "Felvételi matek",
+    "Törtes egyenlet"
+   ],
+   "comment_question": "Neked melyik felvételi feladattípus a legnehezebb? Írd meg kommentben!",
+   "scene_brief_sha256": "5203fcc23aa0d0090c1af566d19eb30a941628effc76b39da36497c357f5ffa2",
+   "screens": [
+    {
+     "id": "01",
+     "asset": "screens/tortes-egyenlet-01.png",
+     "source": "01_Altalanos_iskola_Tortes_egyenlet/01_feladat_felulete.png",
+     "source_sha256": "faa9d6249d6128247eb9b5fed0601501fb3d5b97edef0662f8514861244e7ebc",
+     "crop": [
+      120,
+      1410,
+      1000,
+      1700
+     ],
+     "width": 880,
+     "height": 290,
+     "sha256": "ff4ef3c097e5f2fdb080d20172b3baabd860261dc1fa618af2ae834afe6b5231",
+     "percent": false,
+     "excluded": "menüsor, fejléc, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 46.09
+    },
+    {
+     "id": "03",
+     "asset": "screens/tortes-egyenlet-03.png",
+     "source": "01_Altalanos_iskola_Tortes_egyenlet/03_tanuloi_elakadas_es_hiba.png",
+     "source_sha256": "100411879ebcc8df0e63afb80ef31cd6628d6a92185797cf7abf9e7fd08866bf",
+     "crop": [
+      200,
+      180,
+      960,
+      1730
+     ],
+     "width": 760,
+     "height": 1550,
+     "sha256": "f2a936ab713f39b4b7bec249263d4f98b33173840f75f5c24dea4e233f7e657d",
+     "percent": false,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "04",
+     "asset": "screens/tortes-egyenlet-04.png",
+     "source": "01_Altalanos_iskola_Tortes_egyenlet/04b_kylo_ravezeto_tipp_es_visszakerdezes.png",
+     "source_sha256": "d0ab3eef904ab13664ba54869912e26ef18b0aeb61faa23921598b5632b1e1c9",
+     "crop": [
+      200,
+      1400,
+      915,
+      2500
+     ],
+     "width": 715,
+     "height": 1100,
+     "sha256": "8abdc4c35a83faf4da33e31956fe053381c851b4566c871b783a140ce7027c60",
+     "percent": true,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 56.73
+    },
+    {
+     "id": "05",
+     "asset": "screens/tortes-egyenlet-05.png",
+     "source": "01_Altalanos_iskola_Tortes_egyenlet/05_javitott_valasz_megerosites.png",
+     "source_sha256": "27f35a85884e0859b916b278c97192e1fb56f8846871f55b03a32ff972ac6b21",
+     "crop": [
+      200,
+      660,
+      960,
+      1720
+     ],
+     "width": 760,
+     "height": 1060,
+     "sha256": "29f62f5ac84d6c54cb15c81b5ccf91793e8471f6508c44797eea9045c5ad1237",
+     "percent": true,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "06",
+     "asset": "screens/tortes-egyenlet-06.png",
+     "source": "01_Altalanos_iskola_Tortes_egyenlet/06_vegeredmeny_es_osszefoglalo.png",
+     "source_sha256": "b86088ba04770a8cf5b6599860f2cdf89c78b9c254830bb746145b23de5f2662",
+     "crop": [
+      200,
+      220,
+      970,
+      2180
+     ],
+     "width": 770,
+     "height": 1960,
+     "sha256": "16781376dabd6907680ca861fddf6b70b6470a929a0589e507119a395fb3b10b",
+     "percent": true,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 52.68
+    }
+   ],
+   "files": [
+    {
+     "key": "audio/narration-mp3",
+     "bytes": 547151,
+     "sha256": "e69779929998a5781e9c8e8e93efad4932213bb1b9a3d41e2828cd4f20010424"
+    },
+    {
+     "key": "timing/alignment-json",
+     "bytes": 15136,
+     "sha256": "55234c85fff7fdbc195811327f4e23b38c797adefeb9468ae29139285012edb8"
+    },
+    {
+     "key": "timing/timeline-json",
+     "bytes": 2909,
+     "sha256": "e3876d273b33a5106d3c79379782735c7ab93daec6f5d453bcbf87939fba771f"
+    }
+   ],
+   "timeline": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "sceneFrames": [
+     167,
+     118,
+     481,
+     348
+    ],
+    "duration_ms": 37133,
+    "timing": [
+     {
+      "start_ms": 0,
+      "end_ms": 5567
+     },
+     {
+      "start_ms": 5567,
+      "end_ms": 9500
+     },
+     {
+      "start_ms": 9500,
+      "end_ms": 25533
+     },
+     {
+      "start_ms": 25533,
+      "end_ms": 37133
+     }
+    ],
+    "outro": {
+     "gold_start_frame": 766,
+     "black_start_frame": 1054,
+     "end_frame": 1114
+    },
+    "audio_policy": {
+     "playback_rate": 1,
+     "start_ms": 0,
+     "trim": false,
+     "regenerate": false,
+     "speed_filters": []
+    },
+    "subtitles": [
+     {
+      "start_ms": 0,
+      "end_ms": 3355,
+      "text": "Felvételi matek: törtes egyenlet. Egyetlen"
+     },
+     {
+      "start_ms": 3390,
+      "end_ms": 4969,
+      "text": "mínuszjel, és oda a pont?"
+     },
+     {
+      "start_ms": 5573,
+      "end_ms": 8197,
+      "text": "Sokszor nem a törteken múlik, hanem a zárójel előtti"
+     },
+     {
+      "start_ms": 8243,
+      "end_ms": 9009,
+      "text": "mínuszon."
+     },
+     {
+      "start_ms": 9520,
+      "end_ms": 12445,
+      "text": "A Kylo nem adja rögtön a kezedbe a megoldást."
+     },
+     {
+      "start_ms": 12956,
+      "end_ms": 15139,
+      "text": "Megmutatja, hol csúszott el az előjel, és"
+     },
+     {
+      "start_ms": 15197,
+      "end_ms": 20038,
+      "text": "visszakérdez: mennyi mínusz négyszer plusz egy? Te"
+     },
+     {
+      "start_ms": 20062,
+      "end_ms": 24462,
+      "text": "javítod ki, lépésről lépésre, amíg kijön: x egyenlő"
+     },
+     {
+      "start_ms": 24531,
+      "end_ms": 25228,
+      "text": "három."
+     },
+     {
+      "start_ms": 25553,
+      "end_ms": 28676,
+      "text": "Próbáld ki tizennégy napig ingyen a kylo.study"
+     },
+     {
+      "start_ms": 28723,
+      "end_ms": 31788,
+      "text": "oldalon! Neked melyik felvételi feladattípus a"
+     },
+     {
+      "start_ms": 31857,
+      "end_ms": 34133,
+      "text": "legnehezebb? Írd meg kommentben!"
+     }
+    ],
+    "safe_zone": {
+     "left": 65,
+     "right": 950,
+     "top": 231,
+     "bottom": 1459
+    },
+    "task_region": {
+     "left": 85,
+     "right": 930,
+     "top": 400,
+     "bottom": 1120
+    },
+    "caption_region": {
+     "left": 85,
+     "right": 930,
+     "top": 1170,
+     "bottom": 1400
+    },
+    "protected_windows_ms": [
+     {
+      "start_ms": 0,
+      "end_ms": 37133
+     }
+    ],
+    "topic": "tortes-egyenlet",
+    "language": "hu",
+    "source_draft_only": true,
+    "audio_filename": "narration.mp3",
+    "audio_sha256": "e69779929998a5781e9c8e8e93efad4932213bb1b9a3d41e2828cd4f20010424",
+    "audio_bytes": 547151,
+    "audio_duration_seconds": 34.133333,
+    "owner_approval": {
+     "approved_audio_sha256": "e69779929998a5781e9c8e8e93efad4932213bb1b9a3d41e2828cd4f20010424",
+     "approved_at": "2026-11-30T17:26:00Z",
+     "scope": "single_hu_trial_per_topic",
+     "publish": false
+    }
+   }
+  },
+  "trigonometria": {
+   "title": [
+    "Érettségi",
+    "Trigonometrikus egyenlet"
+   ],
+   "comment_question": "Melyik témakörtől félsz a legjobban az érettségin? Írd meg kommentben!",
+   "scene_brief_sha256": "2550fc8878006fada97f39348eebd6e1bb55423af47ecf173a744ec23fc1fe90",
+   "screens": [
+    {
+     "id": "01",
+     "asset": "screens/trigonometria-01.png",
+     "source": "02_Kozepiskola_Trigonometrikus_egyenlet/01_feladat_felulete.png",
+     "source_sha256": "54d2f7443a4c57f191665e5358ad78a7e2dd95b4e90c9c7c29836ae598790e9c",
+     "crop": [
+      120,
+      1330,
+      1000,
+      1720
+     ],
+     "width": 880,
+     "height": 390,
+     "sha256": "a1d45c360c5945ae0de17378adf673aa5256326ab5f970233dd89c348279658e",
+     "percent": false,
+     "excluded": "menüsor, fejléc",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 46.09
+    },
+    {
+     "id": "03",
+     "asset": "screens/trigonometria-03.png",
+     "source": "02_Kozepiskola_Trigonometrikus_egyenlet/03_tanuloi_elakadas_es_hiba.png",
+     "source_sha256": "86ead580c865ae26e99adc1a29baf503bda90a7190b426508a93831ac72b6dfd",
+     "crop": [
+      200,
+      240,
+      950,
+      1370
+     ],
+     "width": 750,
+     "height": 1130,
+     "sha256": "77373538ebf1674e64f2a9f838ad1f3fe4d0d9968917eac383be61f5570c9819",
+     "percent": false,
+     "excluded": "menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 54.08
+    },
+    {
+     "id": "04",
+     "asset": "screens/trigonometria-04.png",
+     "source": "02_Kozepiskola_Trigonometrikus_egyenlet/04b_kylo_ravezeto_tipp_es_visszakerdezes.png",
+     "source_sha256": "716e97e5cc423a22d4b44653997c7fb2b4395c990c217c7e83241981507e69eb",
+     "crop": [
+      200,
+      1020,
+      915,
+      2500
+     ],
+     "width": 715,
+     "height": 1480,
+     "sha256": "9d8929fef3ca151b568732f52b73b45ecfb612d8f4e89de7ad14f45fe955a67a",
+     "percent": true,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 56.73
+    },
+    {
+     "id": "05",
+     "asset": "screens/trigonometria-05.png",
+     "source": "02_Kozepiskola_Trigonometrikus_egyenlet/05_javitott_valasz_megerosites.png",
+     "source_sha256": "6752e9a3d0bb3ee36b4bd24afb00361a914ef2277da8aeb435c2b808c6637783",
+     "crop": [
+      200,
+      615,
+      960,
+      1900
+     ],
+     "width": 760,
+     "height": 1285,
+     "sha256": "7c507c2041f9d569c3a51e4fd84f68b1c0f872d4aa45a92edb0ca5f0ca9fb7ec",
+     "percent": true,
+     "excluded": "menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "06",
+     "asset": "screens/trigonometria-06.png",
+     "source": "02_Kozepiskola_Trigonometrikus_egyenlet/06b_vegeredmeny_es_osszefoglalo.png",
+     "source_sha256": "1e439c0e09976047a0f3bab12565972d2d89a91d79cfc75ddab86a1238d211be",
+     "crop": [
+      200,
+      1750,
+      975,
+      2370
+     ],
+     "width": 775,
+     "height": 620,
+     "sha256": "d3afb6f24b5f64cdac7ad194df229d2d46444c09fa3ab79764c20f490f4eb175",
+     "percent": false,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 52.34
+    }
+   ],
+   "pending": {
+    "code": "school_v2_audio_pending_owner_review",
+    "replaced_audio_sha256": "ef850d9d177ba4bf49f8999c645320c69c95c2920d794f7286d31d9b60f3ce54",
+    "new_master_sha256_abbrev": "e0beff6a…105d2b",
+    "new_duration_seconds": 35.016,
+    "note": "recipe gets final audio and timing only after owner approval"
+   }
+  },
+  "analizis-zh": {
+   "title": [
+    "Analízis ZH",
+    "Határérték"
+   ],
+   "comment_question": "Határérték vagy integrálás a nagyobb mumus a ZH-n? Írd meg kommentben!",
+   "scene_brief_sha256": "cb682f0209e8d5624168af75e4263bb5d30ad3cb034a59a317ade571f2dc4eec",
+   "screens": [
+    {
+     "id": "01",
+     "asset": "screens/analizis-zh-01.png",
+     "source": "03_Egyetem_Analizis_hatarertek/02a_lepesenkenti_terv_es_1_lepes.png",
+     "source_sha256": "8208e75d093b0ae5b8421df9f97ec42d024800aa362bcf95453c2f04b78a54c1",
+     "crop": [
+      200,
+      480,
+      960,
+      690
+     ],
+     "width": 760,
+     "height": 210,
+     "sha256": "ca7f52427a4eddb786dc76f97efb9dc8686e3cb9c06888ff74c12bb4675862c4",
+     "percent": false,
+     "excluded": "nyers \\ln-kód a „Mit tudunk?” részben",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "03",
+     "asset": "screens/analizis-zh-03.png",
+     "source": "03_Egyetem_Analizis_hatarertek/03_tanuloi_elakadas_es_hiba.png",
+     "source_sha256": "5c46ade2f1c03997cb8d1bd58a2f09567989abe8af3f4eccfd489a11ea05eaf1",
+     "crop": [
+      200,
+      240,
+      960,
+      1500
+     ],
+     "width": 760,
+     "height": 1260,
+     "sha256": "fde6b800ba0f3f1b876ca786bb4ffb2b4c5ea3c4ed1777481a694f8e00abb1ba",
+     "percent": false,
+     "excluded": "menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "04",
+     "asset": "screens/analizis-zh-04.png",
+     "source": "03_Egyetem_Analizis_hatarertek/04b_kylo_ravezeto_tipp_es_visszakerdezes.png",
+     "source_sha256": "f36102e864446d99e67d4d78deb21dfc9d5e19e4687667c3dfd7f49753a75aeb",
+     "crop": [
+      200,
+      1330,
+      915,
+      2500
+     ],
+     "width": 715,
+     "height": 1170,
+     "sha256": "ec0210780a44f95c84be2a66ea7585afff413039de4d2cc6b4dc24fcee319a1a",
+     "percent": true,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 56.73
+    },
+    {
+     "id": "05",
+     "asset": "screens/analizis-zh-05.png",
+     "source": "03_Egyetem_Analizis_hatarertek/05_javitott_valasz_megerosites.png",
+     "source_sha256": "36d2c3b03d2dd9f90a7d5d5a9fd2c0243bcecdc13e65e1a409a500a2b5cf4559",
+     "crop": [
+      200,
+      660,
+      960,
+      1600
+     ],
+     "width": 760,
+     "height": 940,
+     "sha256": "960693a2395b86280a3184f87b78cc2e86bed7625b5f985b03003a4d6e227855",
+     "percent": true,
+     "excluded": "menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "06",
+     "asset": "screens/analizis-zh-06.png",
+     "source": "03_Egyetem_Analizis_hatarertek/06_vegeredmeny_es_osszefoglalo.png",
+     "source_sha256": "748b716b568b7842967be43e3d938b48ce0e620c45d7c005deb15d9a4a023fa6",
+     "crop": [
+      200,
+      220,
+      960,
+      1740
+     ],
+     "width": 760,
+     "height": 1520,
+     "sha256": "892e283e42183b2d78e13bf052f3c763f0bec17973f26613aed92b3f116d136f",
+     "percent": true,
+     "excluded": "menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    }
+   ],
+   "files": [
+    {
+     "key": "audio/narration-wav",
+     "bytes": 3159148,
+     "sha256": "b6ed8691b245654283bf91842bf6f949c252ec93a93e5f5a026219085f203029"
+    },
+    {
+     "key": "timing/alignment-json",
+     "bytes": 19702,
+     "sha256": "e2a2788bd8c56e856388635a0e7a24e969dd23301bf31391c27f7e2e7d8065e9"
+    },
+    {
+     "key": "timing/timeline-json",
+     "bytes": 2859,
+     "sha256": "c52f20492574c9eb4658c7767a0d609bea7d80903b376c348fedb8d2e0ced5d9"
+    }
+   ],
+   "timeline": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "sceneFrames": [
+     162,
+     210,
+     436,
+     357
+    ],
+    "duration_ms": 38833,
+    "timing": [
+     {
+      "start_ms": 0,
+      "end_ms": 5400
+     },
+     {
+      "start_ms": 5400,
+      "end_ms": 12400
+     },
+     {
+      "start_ms": 12400,
+      "end_ms": 26933
+     },
+     {
+      "start_ms": 26933,
+      "end_ms": 38833
+     }
+    ],
+    "outro": {
+     "gold_start_frame": 808,
+     "black_start_frame": 1105,
+     "end_frame": 1165
+    },
+    "audio_policy": {
+     "playback_rate": 1,
+     "start_ms": 0,
+     "trim": false,
+     "regenerate": false,
+     "speed_filters": []
+    },
+    "subtitles": [
+     {
+      "start_ms": 0,
+      "end_ms": 4714,
+      "text": "Analízis ZH: határérték. Rögtön deriválnál?"
+     },
+     {
+      "start_ms": 5410,
+      "end_ms": 8754,
+      "text": "Várj! A L'Hospital-szabály csak akkor használható,"
+     },
+     {
+      "start_ms": 8789,
+      "end_ms": 11598,
+      "text": "ha előbb megnézted, milyen típusú a határérték."
+     },
+     {
+      "start_ms": 12411,
+      "end_ms": 15244,
+      "text": "A Kylo megdicséri az ötletet, de visszaterel:"
+     },
+     {
+      "start_ms": 15418,
+      "end_ms": 18761,
+      "text": "helyettesíts be nullát a számlálóba és a nevezőbe!"
+     },
+     {
+      "start_ms": 19040,
+      "end_ms": 21466,
+      "text": "Mindkettő nullához tart, ezért most már jöhet a"
+     },
+     {
+      "start_ms": 21513,
+      "end_ms": 25797,
+      "text": "deriválás, láncszabállyal. Az eredmény: három"
+     },
+     {
+      "start_ms": 25878,
+      "end_ms": 26610,
+      "text": "ketted."
+     },
+     {
+      "start_ms": 26935,
+      "end_ms": 29640,
+      "text": "Próbáld ki tizennégy napig ingyen a kylo.study"
+     },
+     {
+      "start_ms": 29710,
+      "end_ms": 33692,
+      "text": "oldalon! Határérték vagy integrálás a nagyobb mumus"
+     },
+     {
+      "start_ms": 33761,
+      "end_ms": 35816,
+      "text": "a ZH-n? Írd meg kommentben!"
+     }
+    ],
+    "safe_zone": {
+     "left": 65,
+     "right": 950,
+     "top": 231,
+     "bottom": 1459
+    },
+    "task_region": {
+     "left": 85,
+     "right": 930,
+     "top": 400,
+     "bottom": 1120
+    },
+    "caption_region": {
+     "left": 85,
+     "right": 930,
+     "top": 1170,
+     "bottom": 1400
+    },
+    "protected_windows_ms": [
+     {
+      "start_ms": 0,
+      "end_ms": 38833
+     }
+    ],
+    "topic": "analizis-zh",
+    "language": "hu",
+    "source_draft_only": true,
+    "audio_filename": "narration.wav",
+    "audio_sha256": "b6ed8691b245654283bf91842bf6f949c252ec93a93e5f5a026219085f203029",
+    "audio_bytes": 3159148,
+    "audio_duration_seconds": 35.81712,
+    "owner_approval": {
+     "approved_audio_sha256": "b6ed8691b245654283bf91842bf6f949c252ec93a93e5f5a026219085f203029",
+     "approved_at": "2026-11-30T17:26:00Z",
+     "scope": "single_hu_trial_per_topic",
+     "publish": false
+    }
+   }
+  },
+  "hidrosztatikai-nyomas": {
+   "title": [
+    "Fizika dolgozat",
+    "Hidrosztatikai nyomás"
+   ],
+   "comment_question": "Neked melyik fizikaképlet nem akar a fejedbe menni? Írd meg kommentben!",
+   "scene_brief_sha256": "c6e3ae4c08938a3a6283f366cb886deba88a1e18f44e3364a079e1e1d106e251",
+   "screens": [
+    {
+     "id": "04a",
+     "asset": "screens/hidrosztatikai-nyomas-04a.png",
+     "source": "04_Fizika_Hidrosztatikai_nyomas/04b_kylo_ravezeto_tipp_es_visszakerdezes.png",
+     "source_sha256": "15166a95b00b22573b988e43efd5d845b74146d3feb35d698e30f6f22322cd92",
+     "crop": [
+      200,
+      480,
+      960,
+      1300
+     ],
+     "width": 760,
+     "height": 820,
+     "sha256": "fcbeb033a02f5bbc33aa50cbb8114f1167a74d219f36827613eb84d840d7784f",
+     "percent": false,
+     "excluded": "1. lépés kérdése („mélységben”), menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    },
+    {
+     "id": "04b",
+     "asset": "screens/hidrosztatikai-nyomas-04b.png",
+     "source": "04_Fizika_Hidrosztatikai_nyomas/04b_kylo_ravezeto_tipp_es_visszakerdezes.png",
+     "source_sha256": "15166a95b00b22573b988e43efd5d845b74146d3feb35d698e30f6f22322cd92",
+     "crop": [
+      200,
+      1320,
+      915,
+      2500
+     ],
+     "width": 715,
+     "height": 1180,
+     "sha256": "259be9cbb4aa480f7652c02063fc5efff41974ae0592161518e628d613b55f0d",
+     "percent": true,
+     "excluded": "menüsor, Noémi-ikon",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 56.73
+    },
+    {
+     "id": "07c",
+     "asset": "screens/hidrosztatikai-nyomas-07c.png",
+     "source": "04_Fizika_Hidrosztatikai_nyomas/07c_teljes_levezetes_folytatas.png",
+     "source_sha256": "46e722d27c71fb5c135eee3292900c23e68b1ad19e3c2ca08f98184503c752d4",
+     "crop": [
+      140,
+      300,
+      1030,
+      650
+     ],
+     "width": 890,
+     "height": 350,
+     "sha256": "639a4359b1879d65d9fb91d95a78ca132744a53ce19e900f0103dd6581fd2be5",
+     "percent": false,
+     "excluded": "levezetés „mélység” sorai",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 45.57
+    },
+    {
+     "id": "06",
+     "asset": "screens/hidrosztatikai-nyomas-06.png",
+     "source": "04_Fizika_Hidrosztatikai_nyomas/06_vegeredmeny_es_osszefoglalo.png",
+     "source_sha256": "1de7942775b3556d028216708a8f6ef708d6dd743e22bba839dc079d149cb4da",
+     "crop": [
+      200,
+      240,
+      960,
+      1440
+     ],
+     "width": 760,
+     "height": 1200,
+     "sha256": "383960661ae827b9a1459ee5192e7df6820acefaceb2679e4f6cfade17eef4b1",
+     "percent": true,
+     "excluded": "menüsor",
+     "source_text_px": 48,
+     "display_width": 845,
+     "min_text_px": 53.37
+    }
+   ],
+   "files": [
+    {
+     "key": "audio/narration-wav",
+     "bytes": 3545188,
+     "sha256": "85bad77afe725f89c09a0e30728f545552d4364b8b8d0355fb6796e381f05f77"
+    },
+    {
+     "key": "timing/alignment-json",
+     "bytes": 27753,
+     "sha256": "97a2aeba313b5e95d6b06bf922122290b6875c21c6362fb22e0b2af2d826daad"
+    },
+    {
+     "key": "timing/timeline-json",
+     "bytes": 3102,
+     "sha256": "f597d838136c54a61a6b8bbda144eff0a1414e526da3d3738f483a6cac5d7374"
+    }
+   ],
+   "timeline": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "sceneFrames": [
+     153,
+     529,
+     300,
+     314
+    ],
+    "duration_ms": 43200,
+    "timing": [
+     {
+      "start_ms": 0,
+      "end_ms": 5100
+     },
+     {
+      "start_ms": 5100,
+      "end_ms": 22733
+     },
+     {
+      "start_ms": 22733,
+      "end_ms": 32733
+     },
+     {
+      "start_ms": 32733,
+      "end_ms": 43200
+     }
+    ],
+    "outro": {
+     "gold_start_frame": 982,
+     "black_start_frame": 1236,
+     "end_frame": 1296
+    },
+    "audio_policy": {
+     "playback_rate": 1,
+     "start_ms": 0,
+     "trim": false,
+     "regenerate": false,
+     "speed_filters": []
+    },
+    "subtitles": [
+     {
+      "start_ms": 0,
+      "end_ms": 2972,
+      "text": "Fizika dolgozat. Nem jut eszedbe a hidrosztatikai"
+     },
+     {
+      "start_ms": 3007,
+      "end_ms": 4180,
+      "text": "nyomás képlete?"
+     },
+     {
+      "start_ms": 5132,
+      "end_ms": 8719,
+      "text": "Logikázd ki a mértékegységekből! A nyomás pascal,"
+     },
+     {
+      "start_ms": 8754,
+      "end_ms": 12400,
+      "text": "vagyis newton per négyzetméter. Ha a sűrűséget"
+     },
+     {
+      "start_ms": 12469,
+      "end_ms": 15534,
+      "text": "megszorzod a gravitációs gyorsulással és a vízoszlop"
+     },
+     {
+      "start_ms": 15581,
+      "end_ms": 18785,
+      "text": "magasságával, a mértékegységekből newton per"
+     },
+     {
+      "start_ms": 18855,
+      "end_ms": 21943,
+      "text": "négyzetméter lesz, ez pedig éppen a pascal."
+     },
+     {
+      "start_ms": 22756,
+      "end_ms": 27203,
+      "text": "A Kylo is a mértékegységet nézi. Ha a számod jó, de"
+     },
+     {
+      "start_ms": 27261,
+      "end_ms": 30918,
+      "text": "pascal helyett kilopascalt írsz, szól, és rákérdez"
+     },
+     {
+      "start_ms": 30953,
+      "end_ms": 32137,
+      "text": "az átváltásra."
+     },
+     {
+      "start_ms": 32741,
+      "end_ms": 35468,
+      "text": "Próbáld ki tizennégy napig ingyen a kylo.study"
+     },
+     {
+      "start_ms": 35538,
+      "end_ms": 37918,
+      "text": "oldalon! Neked melyik fizikaképlet nem akar a"
+     },
+     {
+      "start_ms": 37965,
+      "end_ms": 40194,
+      "text": "fejedbe menni? Írd meg kommentben!"
+     }
+    ],
+    "safe_zone": {
+     "left": 65,
+     "right": 950,
+     "top": 231,
+     "bottom": 1459
+    },
+    "task_region": {
+     "left": 85,
+     "right": 930,
+     "top": 400,
+     "bottom": 1120
+    },
+    "caption_region": {
+     "left": 85,
+     "right": 930,
+     "top": 1170,
+     "bottom": 1400
+    },
+    "protected_windows_ms": [
+     {
+      "start_ms": 0,
+      "end_ms": 43200
+     }
+    ],
+    "topic": "hidrosztatikai-nyomas",
+    "language": "hu",
+    "source_draft_only": true,
+    "audio_filename": "narration.wav",
+    "audio_sha256": "85bad77afe725f89c09a0e30728f545552d4364b8b8d0355fb6796e381f05f77",
+    "audio_bytes": 3545188,
+    "audio_duration_seconds": 40.193991,
+    "owner_approval": {
+     "approved_audio_sha256": "85bad77afe725f89c09a0e30728f545552d4364b8b8d0355fb6796e381f05f77",
+     "approved_at": "2026-11-30T17:26:00Z",
+     "scope": "single_hu_trial_per_topic",
+     "publish": false
+    }
+   }
+  }
+ }
+}

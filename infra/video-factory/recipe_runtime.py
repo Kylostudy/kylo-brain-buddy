@@ -6,9 +6,12 @@ import seven_series as series
 import exam_situations as exsit
 import exam_situations_i18n as exi
 import school_situations as school
+import school_situations_v2 as school2
 
 
 def validate_recipe(raw):
+    if school2.targeted(raw):
+        return school2.validate(raw)
     if school.targeted(raw):
         return school.validate(raw)
     if exi.targeted(raw):
@@ -33,7 +36,18 @@ def validate_command(raw):
         return series.validate_command(raw)
     if isinstance(raw, dict) and isinstance(raw.get("payload"), dict):
         p, op = raw["payload"], raw.get("operation")
-        if school.targeted(p):
+        if school2.targeted(p):
+            if op == "register_recipe":
+                keys(raw, {"schema_version", "delivery_id", "operation", "payload"}, {"schema_version", "delivery_id", "operation", "payload"})
+                if type(raw["schema_version"]) is not int or raw["schema_version"] != 1 or str(uuid.UUID(raw["delivery_id"])) != raw["delivery_id"]:
+                    raise ValueError("school_command_invalid")
+                school2.validate(p)
+                return raw
+            if op == "start_series":
+                raise ValueError("trial_only_recipe")
+            if op == "trial" and p.get("recipe_id") not in {school2.recipe_id(t) for t in school2.READY}:
+                raise ValueError("school_trial_invalid")
+        elif school.targeted(p):
             if op == "register_recipe":
                 keys(raw, {"schema_version", "delivery_id", "operation", "payload"}, {"schema_version", "delivery_id", "operation", "payload"})
                 if type(raw["schema_version"]) is not int or raw["schema_version"] != 1 or str(uuid.UUID(raw["delivery_id"])) != raw["delivery_id"]:

@@ -1,0 +1,4 @@
+- v2 is additive: v1 renderer, contract, recipes, videos and receipts stay immutable because their approvals keep their meaning.
+- Real phone crops are shown only at the full 845 px task width with >= 44 px measured body text and scroll instead of shrinking, because the owner rejected unreadably small screens.
+- The gold outro carries no caption box and exactly the CTA plus topic question, checked in browser and on host, because duplicated text was rejected.
+- Trigonometria stays pending until the owner approves its new narration; never reuse the old trig audio for v2.

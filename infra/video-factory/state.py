@@ -86,13 +86,18 @@ class State:
                     raise ValueError("recipe_not_registered")
                 manifest = json.loads(recipe["manifest"])
                 mode = "trial" if op == "trial" else "series"
+                if mode == "trial" and manifest.get("renderer") == "school-situations-hu-v2":
+                    import school_situations_v2
+                    first = school_situations_v2.recipe_id(school_situations_v2.FIRST_TRIAL)
+                    if p["recipe_id"] != first and not db.execute("SELECT 1 FROM jobs WHERE recipe=? AND version='v2' AND mode='trial' AND status='completed'", (first,)).fetchone():
+                        raise ValueError("school_first_trial_required")
                 if mode == "trial" and manifest.get("renderer") == "school-situations-hu-v1":
                     import school_situations
                     first = school_situations.recipe_id(school_situations.FIRST_TRIAL)
                     if p["recipe_id"] != first and not db.execute("SELECT 1 FROM jobs WHERE recipe=? AND version='v1' AND mode='trial' AND status='completed'", (first,)).fetchone():
                         raise ValueError("school_first_trial_required")
                 if mode == "series":
-                    if manifest["recipe_id"] in {"ielts-cs-trial", "malacpersely-hu-trial", "malacpersely-i18n-en-trial"} or manifest.get("renderer") in {"piggy-bank-safe-v1", "exam-simulator-safe-v1", "seven-stories-hu-v1", "exam-situations-hu-v1", "school-situations-hu-v1"}:
+                    if manifest["recipe_id"] in {"ielts-cs-trial", "malacpersely-hu-trial", "malacpersely-i18n-en-trial"} or manifest.get("renderer") in {"piggy-bank-safe-v1", "exam-simulator-safe-v1", "seven-stories-hu-v1", "exam-situations-hu-v1", "school-situations-hu-v1", "school-situations-hu-v2"}:
                         raise ValueError("trial_only_recipe")
                     continuation = manifest.get("continuation")
                     source_id = continuation["trial_recipe_id"] if continuation else p["recipe_id"]
