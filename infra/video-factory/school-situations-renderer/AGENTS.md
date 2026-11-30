@@ -1,0 +1,4 @@
+- School situations (törtes egyenlet, trigonometria, analízis ZH, hidrosztatikai nyomás) are one additive renderer with four fixed scenes and an exact hash-pinned HU trial contract; old renderers, recipes and receipts stay immutable because their approvals keep their meaning.
+- Real Kylo screens appear only as checksum-pinned crops recorded with source hash and crop rectangle; raw formula code, the bar unit, „mélység” and asterisk artefacts are cut out, because the owner's real-screen check forbids showing them.
+- Every frame's measured text/object/image bounds must pass in the browser and again on the host; any percentage crop needs the practice-feedback label, because sampled frames miss transition overflow.
+- The whole narration (MP3 or WAV) is protected: silent picture, then the unchanged approved audio muxed at zero with padding only, verified by decoded waveform.

@@ -426,6 +426,18 @@ if [ -f /var/lib/kylo-video-factory/ielts-continuation-status.json ] && [ -f '$V
     echo 'EXSIT: vizsgahelyzet-készítő telepítése kérve; nincs gyártás, narráció vagy receptregisztráció'
   fi
 fi
+if [ -f /var/lib/kylo-video-factory/ielts-continuation-status.json ] && [ -f '$VF_SRC/prepare-school-situations-renderer.sh' ]; then
+  if systemctl is-active --quiet kylo-school-situations-renderer-prepare.service; then
+    echo SCHOOL: iskolai helyzetek készítő előkészítése folyamatban
+  else
+    systemd-run --unit=kylo-school-situations-renderer-prepare --collect --property=Type=exec --property=Restart=no \
+      --property=RuntimeMaxSec=10000 --property=KillMode=process \
+      --property=StandardOutput=append:/var/log/kylo-school-situations-renderer-install.log \
+      --property=StandardError=append:/var/log/kylo-school-situations-renderer-install.log \
+      /bin/bash -c \"/bin/bash '$VF_SRC/prepare-school-situations-renderer.sh' '$VF_SRC' '$VF_VER' && /bin/bash '$VF_SRC/activate-manager.sh' '$VF_VER'\"
+    echo 'SCHOOL: iskolai helyzetek készítő telepítése kérve; nincs gyártás, narráció vagy receptregisztráció'
+  fi
+fi
 if [ -f /var/lib/kylo-video-factory/exam-situations-renderer-status.json ] && [ -f '$VF_SRC/prepare-exam-situations-i18n-renderer.sh' ]; then
   if systemctl is-active --quiet kylo-exam-situations-i18n-renderer-prepare.service; then
     echo EXI: többnyelvű vizsgahelyzet-készítő előkészítése folyamatban

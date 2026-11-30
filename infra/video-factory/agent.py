@@ -41,6 +41,25 @@ def refresh_series_renderer(config, config_path=Path('/etc/kylo-video-factory/co
     config.setdefault('renderers', {})[series.RENDERER] = copy.deepcopy(entry)
 
 
+def refresh_school_situations_renderer(config, config_path=Path('/etc/kylo-video-factory/config.json'),
+                                       reviewed_path=Path('/etc/kylo-video-factory/reviewed-renderers.json')):
+    """Import only the exact additive school binding; never replace an existing pin."""
+    import copy
+    import re
+    import school_situations as sc
+    disk = json.loads(config_path.read_text())
+    reviewed = json.loads(reviewed_path.read_text())
+    entry = disk.get('renderers', {}).get(sc.RENDERER)
+    if (not isinstance(entry, dict) or entry != reviewed.get(sc.RENDERER)
+            or entry.get('reviewed') is not True or entry.get('scenes') != sc.SCENES
+            or not re.fullmatch(r'sha256:[a-f0-9]{64}', str(entry.get('image', '')))):
+        raise ValueError('renderer_review_required')
+    old = config.get('renderers', {}).get(sc.RENDERER)
+    if old is not None and old != entry:
+        raise ValueError('immutable_renderer_conflict')
+    config.setdefault('renderers', {})[sc.RENDERER] = copy.deepcopy(entry)
+
+
 def refresh_exam_situations_renderer(config, config_path=Path('/etc/kylo-video-factory/config.json'),
                                      reviewed_path=Path('/etc/kylo-video-factory/reviewed-renderers.json')):
     """Import only the exact additive HU binding; never replace an existing pin."""
@@ -240,6 +259,8 @@ class Runner:
         import exam_situations
         if exam_situations.targeted(manifest):
             refresh_exam_situations_renderer(self.config)
+        if __import__('school_situations').targeted(manifest):
+            refresh_school_situations_renderer(self.config)
         import seven_series
         is_series = seven_series.targeted(manifest)
         if is_series:
@@ -336,6 +357,9 @@ class Runner:
             elif is_exam_i18n:
                 from exam_situations_i18n_media import verify as verify_exi
                 media_receipt['exam_situation_i18n'] = verify_exi(checked, safe_path(recipe_root, video['audio']['vo']), work / 'layout.jsonl', video)
+            elif __import__('school_situations').targeted(manifest):
+                from school_situations_media import verify as verify_school
+                media_receipt["school_situation"] = verify_school(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)
             elif __import__('exam_situations').targeted(manifest):
                 from exam_situations_media import verify as verify_exsit
                 media_receipt["exam_situation"] = verify_exsit(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)
@@ -421,6 +445,15 @@ def main():
                             if exi.targeted(command['payload']):
                                 refresh_exam_i18n_renderer(config, config_path)
                                 check_result = {'ok':False,'registered':True,'aggregate_self_check_required':True,'contract_id':exi.CONTRACT_ID}
+                            elif __import__('school_situations').targeted(command["payload"]):
+                                refresh_school_situations_renderer(config, config_path)
+                                from school_situations_preflight import run as school_preflight
+                                check_result = school_preflight(config["recipe_root"], config_path, registered=True)
+                                target = Path(config["work_root"]).parent / "school-situations-preflight.json"
+                                temp = target.with_suffix(".tmp")
+                                temp.write_bytes(canonical(check_result))
+                                os.chmod(temp, 0o600)
+                                os.replace(temp, target)
                             elif __import__('exam_situations').targeted(command["payload"]):
                                 refresh_exam_situations_renderer(config, config_path)
                                 from exam_situations_preflight import run as exsit_preflight
