@@ -32,7 +32,7 @@ for file in contract.py piggy.py piggy_i18n.py piggy_v2_runtime.py exam_simulato
   fi
 done
 CONFIG_BEFORE="$(sha256sum "$ETC/config.json" | cut -d' ' -f1)"
-for file in exam_situations_i18n.py exam_situations_i18n_media.py exam_situations_i18n_preflight.py exam_situations_i18n_state.py exam-situations-i18n-approved.json exam_situations.py exam_situations_media.py exam_situations_preflight.py exam-situations-approved.json school_situations.py school_situations_media.py school_situations_preflight.py school-situations-approved.json school_situations_v2.py school_situations_v2_media.py school_situations_v2_preflight.py school-situations-v2-approved.json school-situations-v2-trig-approved.json school2_trig_runtime.py seven_series.py seven_series_media.py seven_series_preflight.py seven_series_state.py monitoring.py failure_report.py renderer_error_codes.json renderer_error_codes_v2.json; do
+for file in exam_situations_i18n.py exam_situations_i18n_media.py exam_situations_i18n_preflight.py exam_situations_i18n_state.py exam-situations-i18n-approved.json exam_situations.py exam_situations_media.py exam_situations_preflight.py exam-situations-approved.json school_situations.py school_situations_media.py school_situations_preflight.py school-situations-approved.json school_situations_v2.py school_situations_v2_media.py school_situations_v2_preflight.py school-situations-v2-approved.json school-situations-v2-trig-approved.json school2_trig_runtime.py school_situations_i18n.py school_situations_i18n_media.py school_situations_i18n_preflight.py school_situations_i18n_state.py school-situations-i18n-contract.json school-situations-i18n-approved.json seven_series.py seven_series_media.py seven_series_preflight.py seven_series_state.py monitoring.py failure_report.py renderer_error_codes.json renderer_error_codes_v2.json; do
   if [ -e "$REL/$file" ]; then
     cmp -s "$SRC/$file" "$REL/$file" || exit 3
   else
@@ -70,6 +70,7 @@ ALLOWED_EXTRA["seven-stories-i18n-safe-v1"] = ["seven-stories-%s-i18n-v1" % s fo
 ALLOWED_EXTRA["school-situations-hu-v1"] = ["school-situation-%s-hu-v1" % t for t in ("tortes-egyenlet", "trigonometria", "analizis-zh", "hidrosztatikai-nyomas")]
 ALLOWED_EXTRA["school-situations-hu-v2"] = ["school-situation-%s-hu-v2" % t for t in ("tortes-egyenlet", "trigonometria", "analizis-zh", "hidrosztatikai-nyomas")]
 ALLOWED_EXTRA["exam-situations-i18n-v1"] = ["exam-situation-%s-i18n-v1" % e for e in ("ielts", "goethe-b2", "toefl")]
+ALLOWED_EXTRA["school-situations-i18n-v1"] = ["school-situation-%s-i18n-v1" % t for t in ("tortes-egyenlet", "trigonometria", "analizis-zh", "hidrosztatikai-nyomas")]
 if extra.exists():
     import re
     additions = json.loads(extra.read_text())

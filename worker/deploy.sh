@@ -462,6 +462,18 @@ if [ -f /var/lib/kylo-video-factory/exam-situations-renderer-status.json ] && [ 
     echo 'EXI: elkülönített 26 nyelvű készítő telepítése kérve; nincs recept vagy gyártási parancs'
   fi
 fi
+if [ -f /var/lib/kylo-video-factory/exam-situations-renderer-status.json ] && [ -f '$VF_SRC/prepare-school-situations-i18n-renderer.sh' ]; then
+  if systemctl is-active --quiet kylo-school-situations-i18n-renderer-prepare.service; then
+    echo SCI: 26 nyelvű iskolai készítő előkészítése folyamatban
+  else
+    systemd-run --unit=kylo-school-situations-i18n-renderer-prepare --collect --property=Type=exec --property=Restart=no \
+      --property=RuntimeMaxSec=10000 --property=KillMode=process \
+      --property=StandardOutput=append:/var/log/kylo-school-situations-i18n-renderer-install.log \
+      --property=StandardError=append:/var/log/kylo-school-situations-i18n-renderer-install.log \
+      /bin/bash -c \"/bin/bash '$VF_SRC/prepare-school-situations-i18n-renderer.sh' '$VF_SRC' '$VF_VER' && /bin/bash '$VF_SRC/activate-manager.sh' '$VF_VER'\"
+    echo 'SCI: 26 nyelvű iskolai készítő telepítése kérve; nincs recept vagy gyártási parancs'
+  fi
+fi
 if [ -f /var/lib/kylo-video-factory/seven-stories-renderer-status.json ] && [ -f '$VF_SRC/prepare-seven-series-renderer.sh' ]; then
   if systemctl is-active --quiet kylo-seven-series-renderer-prepare.service; then
     echo SEVEN-I18N: sorozatkészítő előkészítése folyamatban

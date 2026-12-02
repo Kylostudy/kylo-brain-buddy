@@ -7,9 +7,12 @@ import exam_situations as exsit
 import exam_situations_i18n as exi
 import school_situations as school
 import school_situations_v2 as school2
+import school_situations_i18n as sci
 
 
 def validate_recipe(raw):
+    if sci.targeted(raw):
+        return sci.validate(raw)
     if school2.targeted(raw):
         return school2.validate(raw)
     if school.targeted(raw):
@@ -30,6 +33,8 @@ def validate_recipe(raw):
 
 def validate_command(raw):
     from contract import keys
+    if isinstance(raw, dict) and (sci.targeted(raw.get('payload')) or (raw.get('operation') == 'self_check' and isinstance(raw.get('payload'), dict) and raw['payload'].get('contract_id') == sci.CONTRACT_ID)):
+        return sci.validate_command(raw)
     if isinstance(raw, dict) and (exi.targeted(raw.get('payload')) or (raw.get('operation') == 'self_check' and isinstance(raw.get('payload'), dict) and raw['payload'].get('contract_id') == exi.CONTRACT_ID)):
         return exi.validate_command(raw)
     if isinstance(raw, dict) and (series.targeted(raw.get("payload")) or raw.get("operation") == "self_check"):

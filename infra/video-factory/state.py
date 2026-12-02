@@ -29,6 +29,8 @@ class State:
             series_tables(db)
             from exam_situations_i18n_state import tables as exam_i18n_tables
             exam_i18n_tables(db)
+            from school_situations_i18n_state import tables as school_i18n_tables
+            school_i18n_tables(db)
             from monitoring import tables as monitor_tables
             monitor_tables(db)
 
@@ -74,6 +76,9 @@ class State:
                 result = {"status": "registered", "recipe_sha256": digest(p)}
             elif op == "self_check":
                 result = {"status": "self_check_requested", "contract_id": p["contract_id"]}
+            elif op in {'trial','start_series'} and __import__('school_situations_i18n').targeted(p):
+                from school_situations_i18n_state import start as school_i18n_start
+                result = school_i18n_start(self, db, p, 'trial' if op == 'trial' else 'series')
             elif op in {'trial','start_series'} and __import__('exam_situations_i18n').targeted(p):
                 from exam_situations_i18n_state import start
                 result = start(self, db, p, 'trial' if op == 'trial' else 'series')
@@ -249,7 +254,7 @@ class State:
                 raise ValueError("output_identity_conflict")
             db.execute("INSERT OR IGNORE INTO outputs VALUES(?,?)", (video_id, encoded))
             cursor = row["cursor"] + 1
-            total = 1 if row["mode"] == "trial" else len(job["manifest"]["videos"])
+            total = cursor if row["mode"] == "trial" else len(job["manifest"]["videos"])
             status = "completed" if cursor == total else ("paused" if row["status"] == "paused" else "queued")
             db.execute("UPDATE jobs SET cursor=?,status=?,lease=NULL,expires=NULL,trial_receipt=? WHERE id=?", (cursor, status, encoded if row["mode"] == "trial" else None, job["id"]))
             import seven_series
