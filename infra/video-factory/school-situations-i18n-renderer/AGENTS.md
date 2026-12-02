@@ -1,0 +1,5 @@
+- Additive 26-language school-situation renderer; HU v1/v2 renderers, contracts, recipes, videos and receipts stay immutable because their approvals keep their meaning.
+- Recipes are exactly the KyLogic-pinned contract (school-situations-i18n-contract.json); all on-screen text comes from that language's pinned timeline/translations, never from code, because untranslated strings must not leak into foreign videos.
+- Real Kylo crops are checksum-pinned per language/topic, shown at 845 px with measured body text >= 44 px, and contain no percentage, because no translated practice-feedback label exists.
+- The gold outro shows only the dog, CTA and topic question; the black outro only the dog and kylo.study; captions never appear in either.
+- The whole narration is protected: silent picture, unchanged audio muxed from zero with padding only, verified by decoded waveform and per-frame layout on the host.

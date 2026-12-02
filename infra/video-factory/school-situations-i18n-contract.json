@@ -1,0 +1,4259 @@
+{
+  "contract_id": "kylo-school-situations-i18n-v1",
+  "base_contract_id": "kylo-school-situations-hu-v2",
+  "renderer": "school-situations-i18n-v1",
+  "inputs": {
+    "audio_package_sha256": "d6eb37c29e161024d4c526e333266f2c992d026735b8995be95760908b8c0f66",
+    "timeline_fix_package_sha256": "66271c7080baa9ac070616d258e1e1b3a4c24903fc6fca9e68197d6fd2c5a545",
+    "manifest_sha256": "190efe9a49f4cd29ccba4b9fe4efbe12f1c387250724cfc22c3fc80b793c5896",
+    "screens_index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e"
+  },
+  "rules": {
+    "min_screen_text_px": 44,
+    "subtitle_within_scene": true,
+    "scene3_literal_question_match": false,
+    "gold_outro": "CTA + topic_question, no caption",
+    "black_outro_frames": 60,
+    "rtl_languages": [
+      "ar"
+    ],
+    "audio_policy": {
+      "playback_rate": 1,
+      "start_ms": 0,
+      "trim": false,
+      "regenerate": false,
+      "speed_filters": []
+    }
+  },
+  "recipes": [
+    {
+      "schema_version": 1,
+      "recipe_id": "school-situation-tortes-egyenlet-i18n",
+      "version": "v1",
+      "renderer": "school-situations-i18n-v1",
+      "series": "other",
+      "languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hi",
+        "hr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sr",
+        "sv",
+        "tr",
+        "zh"
+      ],
+      "files": [
+        {
+          "key": "audio/en/narration-mp3",
+          "bytes": 524163,
+          "sha256": "1e5ef69a19c4a02ab64fc678034a1794033b9d8240990e8e6337b546105662de"
+        },
+        {
+          "key": "timing/en/alignment-json",
+          "bytes": 9407,
+          "sha256": "bced0cc380e9f796bbfcf0377d2a1283137f1a0717842d0fb2719a300a63f9ef"
+        },
+        {
+          "key": "timing/en/timeline-json",
+          "bytes": 3629,
+          "sha256": "5e93791aec86b0c5d5dcb6b9911fea5dfbbbbd9ba26f3b9d9e9c7643d5d615b9"
+        },
+        {
+          "key": "text/en/translations-json",
+          "bytes": 10280,
+          "sha256": "68f93cd6fb95bb80425f63aa2011573c21ddf110d8ee500a35e3118aeaed66fb"
+        },
+        {
+          "key": "audio/de/narration-mp3",
+          "bytes": 588111,
+          "sha256": "324a67525524758636feb1fdcade3e5ffae1a7ff7fec7f23651c6691ff892b9e"
+        },
+        {
+          "key": "timing/de/alignment-json",
+          "bytes": 11347,
+          "sha256": "338c821072cb12ae4d0294d7d60115672e00f1de88e42536cc8c82e60b6dc7a8"
+        },
+        {
+          "key": "timing/de/timeline-json",
+          "bytes": 3775,
+          "sha256": "b9effc28268559c7af46d8282c2aa2cfb31a03663eb5bb433c29812e9db18f97"
+        },
+        {
+          "key": "text/de/translations-json",
+          "bytes": 11197,
+          "sha256": "b0b0566704bcab9391bf4b481040e4be3123e1a3ee04c40d8ec8e4f263ca4e6d"
+        },
+        {
+          "key": "audio/nl/narration-mp3",
+          "bytes": 520402,
+          "sha256": "ae5a3c4f44aab58196c06756c0f3af1a199c6aa6f6c5994fa2397aacc38e1019"
+        },
+        {
+          "key": "timing/nl/alignment-json",
+          "bytes": 10270,
+          "sha256": "2cdbd8a07e69b6786c9bb7739a7e0d2c8867abcc5c8267676c2f793ff1ef3fac"
+        },
+        {
+          "key": "timing/nl/timeline-json",
+          "bytes": 3743,
+          "sha256": "3c517c2a313f18ad5226adaaf5d09e61d1f97fb9fa9adedbd0e243c80dcc9fe7"
+        },
+        {
+          "key": "text/nl/translations-json",
+          "bytes": 11239,
+          "sha256": "fd1143997db9ce13a56d4fa6f6b7f6b8507ba6d40f8445bebddc22f24a1cef23"
+        },
+        {
+          "key": "audio/fr/narration-mp3",
+          "bytes": 588111,
+          "sha256": "e1011f7cb1edd66c4ff6154ea02e2fb99a1bcb72bc47685c4e9f4f4a6f3acffa"
+        },
+        {
+          "key": "timing/fr/alignment-json",
+          "bytes": 11295,
+          "sha256": "e24000f148c1a10a82c9905500f08ab68f4255d4dba0fc0e1e1485ad0bbb936e"
+        },
+        {
+          "key": "timing/fr/timeline-json",
+          "bytes": 4017,
+          "sha256": "ecb704ad45a547368bfd52e5ce04eac5bf274daec9c104147a94545c8df656d6"
+        },
+        {
+          "key": "text/fr/translations-json",
+          "bytes": 12337,
+          "sha256": "0cba554728c51f3150fe7daa899d9bb189a9a2637ff8910a849f4d4753624213"
+        },
+        {
+          "key": "audio/ja/narration-mp3",
+          "bytes": 572647,
+          "sha256": "bb6fec97b267695b9ea684875e45f9df6eac7ad8d622680bfd605ace20d7ad36"
+        },
+        {
+          "key": "timing/ja/alignment-json",
+          "bytes": 4253,
+          "sha256": "3433da3b408a346f35a9c77d98b066de098735449705fa0f19ced2bca349af78"
+        },
+        {
+          "key": "timing/ja/timeline-json",
+          "bytes": 3801,
+          "sha256": "97d9a229b4a3f9fb827b5b4a59b4a38d6e069be60525bc9c893fd9773aa1726c"
+        },
+        {
+          "key": "text/ja/translations-json",
+          "bytes": 11280,
+          "sha256": "312683f02e91e69b3ef8f8def842b4333e4c8becb65e0e3052b6d4389c95c6ee"
+        },
+        {
+          "key": "audio/es/narration-mp3",
+          "bytes": 545061,
+          "sha256": "c211514301ece66e35df360ec10cde73de594566ef9949032315305727bd6a04"
+        },
+        {
+          "key": "timing/es/alignment-json",
+          "bytes": 9798,
+          "sha256": "2395344f0bbfcb21d49c34f94ee7ab6c53ff8c415c6c01dc781be0d294f3be92"
+        },
+        {
+          "key": "timing/es/timeline-json",
+          "bytes": 3766,
+          "sha256": "6f23bac14337242bae5e45427d56f199d5316a811d281fda7a9e03a4b103ddf9"
+        },
+        {
+          "key": "text/es/translations-json",
+          "bytes": 11186,
+          "sha256": "9c015b085ce72e0f700875cb33e67c84b5bfeaa88ea062d8661a27d635ad0a05"
+        },
+        {
+          "key": "audio/pt/narration-mp3",
+          "bytes": 582678,
+          "sha256": "88600cd9caa596d02fe3028c1f2ad680bb1bcaa8da608531425419f2d1d4e956"
+        },
+        {
+          "key": "timing/pt/alignment-json",
+          "bytes": 10127,
+          "sha256": "f625a04941fedaab338ecc8d651399f111241deffd8383f4c024f281fe82d960"
+        },
+        {
+          "key": "timing/pt/timeline-json",
+          "bytes": 3753,
+          "sha256": "c359a1bd3bf7871c19908e1d36f73c41374e2f3f2960e1b69ae7d35971b5d1ad"
+        },
+        {
+          "key": "text/pt/translations-json",
+          "bytes": 11123,
+          "sha256": "a8afe45a397598e10e2d4719a52368249d34792bae7e4b22a9c067af29726787"
+        },
+        {
+          "key": "audio/it/narration-mp3",
+          "bytes": 693437,
+          "sha256": "28787588b87484073899e46244a1b6807922a8d70af69b6e2ebb0b6f56f7aa5b"
+        },
+        {
+          "key": "timing/it/alignment-json",
+          "bytes": 11466,
+          "sha256": "a5b9d76144ecabe696d5857e5432927dc0355acbb7763af8a0dd4bbeab921732"
+        },
+        {
+          "key": "timing/it/timeline-json",
+          "bytes": 3964,
+          "sha256": "2ae90829cc2bcfb07ea437bd9a9e9dbfd4ff924d4ff6980258ab6e40c0e97fb6"
+        },
+        {
+          "key": "text/it/translations-json",
+          "bytes": 11391,
+          "sha256": "5f71515833d0b3b6ad0749f7e9175649ab799193f42b188e1d144c93439f2f0f"
+        },
+        {
+          "key": "audio/ko/narration-mp3",
+          "bytes": 479442,
+          "sha256": "253f8ce238e2d5beec30965feabc2175ee58a7e8d794612edf3fbba3eca28656"
+        },
+        {
+          "key": "timing/ko/alignment-json",
+          "bytes": 4757,
+          "sha256": "01630e340cae418fc22935123aa69eed77f3e3979971b656cc6baa7999cfbbe5"
+        },
+        {
+          "key": "timing/ko/timeline-json",
+          "bytes": 3996,
+          "sha256": "4a6d434a35bab771623e35dfd5b00d05fcd5968a03a36871528590efa910f03b"
+        },
+        {
+          "key": "text/ko/translations-json",
+          "bytes": 11757,
+          "sha256": "5af1edf9b01e7c8a71186d9dfd3d3433427ae5ec6572a398fc77ec5ff4736124"
+        },
+        {
+          "key": "audio/pl/narration-mp3",
+          "bytes": 596888,
+          "sha256": "93f7da477b4d2c42e76d2f358b8fa9b292e159fd11c8e5aa4d356cc9f9e2bf92"
+        },
+        {
+          "key": "timing/pl/alignment-json",
+          "bytes": 10781,
+          "sha256": "830fd299c0e975fac0aba3139f1ac286333dffe3725bace25948dd619567b7a0"
+        },
+        {
+          "key": "timing/pl/timeline-json",
+          "bytes": 3787,
+          "sha256": "245ff40866b57618ecdba43628a720d40135e82693ac30b191af71de2928c041"
+        },
+        {
+          "key": "text/pl/translations-json",
+          "bytes": 11069,
+          "sha256": "88272aec02bb3f3b8850e0fced8591482e5f11238bc4eccd89cd1b0ef527933d"
+        },
+        {
+          "key": "audio/no/narration-mp3",
+          "bytes": 606501,
+          "sha256": "0c1f8e3c17295269810705682c275a729c114244eb45c301741b4dc05e7a88fc"
+        },
+        {
+          "key": "timing/no/alignment-json",
+          "bytes": 10347,
+          "sha256": "7023b8d876010b50bbdb50b927f7ae9062af32c41cc79b14a85f9f28ba1afb86"
+        },
+        {
+          "key": "timing/no/timeline-json",
+          "bytes": 3731,
+          "sha256": "96574e5904b335a9299efd739dc071b5d7b176636dd850ce83edc4a2b521179a"
+        },
+        {
+          "key": "text/no/translations-json",
+          "bytes": 10918,
+          "sha256": "5dc9709496015b97ed8f89500867fbd9990eac31c7f9b2fb377dcb5fdcf8f238"
+        },
+        {
+          "key": "audio/sv/narration-mp3",
+          "bytes": 568049,
+          "sha256": "01987a96f758e881d4cf6dcd58d2e001ac1219f0a0a384ad0f771f7e5efd0b23"
+        },
+        {
+          "key": "timing/sv/alignment-json",
+          "bytes": 10119,
+          "sha256": "2411705a513fda1db637d06f49f540ff1eafcecc37b73dc18f0ebf18a3672248"
+        },
+        {
+          "key": "timing/sv/timeline-json",
+          "bytes": 3910,
+          "sha256": "15a0937287656a028d315a3e6f8818fef18e376b393b267370746367e6c81b4f"
+        },
+        {
+          "key": "text/sv/translations-json",
+          "bytes": 11198,
+          "sha256": "c82e30ad9d33e56e5e97ace6ec9f6264b020bf6d779dc26043505f8a37ceb56c"
+        },
+        {
+          "key": "audio/cs/narration-mp3",
+          "bytes": 543390,
+          "sha256": "98786cc12fd1e769b0c504c8734ed5a66375ef36d93002e9225a06a1c00474c1"
+        },
+        {
+          "key": "timing/cs/alignment-json",
+          "bytes": 9797,
+          "sha256": "c72792c09bbd9cf16f973823b819a70364fa26f481b68e7e4a1744cb8f06740d"
+        },
+        {
+          "key": "timing/cs/timeline-json",
+          "bytes": 3701,
+          "sha256": "a449e2189cc04170015f884d8f429a2b675c95d9026f8096267dced707e1116d"
+        },
+        {
+          "key": "text/cs/translations-json",
+          "bytes": 10846,
+          "sha256": "8eb8d872468b1ff8f469550f6e7d758064be800d39ba4ba02183a0935622d738"
+        },
+        {
+          "key": "audio/tr/narration-mp3",
+          "bytes": 559690,
+          "sha256": "7e0a0bd7578cc2a92766eff3bcdf1867e1eff40e67f578cc979e8f62bb5995aa"
+        },
+        {
+          "key": "timing/tr/alignment-json",
+          "bytes": 9900,
+          "sha256": "2494f66d0a017ef34ca5327b228111da2a61581b19cd98f929a105afcb522658"
+        },
+        {
+          "key": "timing/tr/timeline-json",
+          "bytes": 3843,
+          "sha256": "0048d2cccd02c5a9345f8977ad6364242c85ea9a98bb593aaf2773c0e136bad1"
+        },
+        {
+          "key": "text/tr/translations-json",
+          "bytes": 11290,
+          "sha256": "b0b9392236d0690f4421c6daff8ac3650ef0ce9af5bdc4e026fcb83a2533d620"
+        },
+        {
+          "key": "audio/sk/narration-mp3",
+          "bytes": 545061,
+          "sha256": "a5e2b32c6c8cb6d33a46132d221a74fe070342cd51e4db1b80323592f0e83894"
+        },
+        {
+          "key": "timing/sk/alignment-json",
+          "bytes": 9825,
+          "sha256": "7e96a2497ac2ac2931aec727715776d68c32f4fbf0fa953a43adffdf8f058c2d"
+        },
+        {
+          "key": "timing/sk/timeline-json",
+          "bytes": 3553,
+          "sha256": "9946897e473c85c67345a20fdbe3e87909e6310704f200f531ac0ce706bf0bc0"
+        },
+        {
+          "key": "text/sk/translations-json",
+          "bytes": 10751,
+          "sha256": "7f34208abb40d19c3833af1f21ca5bc421948c594eef3303149491954fd61b53"
+        },
+        {
+          "key": "audio/sl/narration-mp3",
+          "bytes": 591873,
+          "sha256": "23a97b9337ba31ff5757e521e03ef997dca635dc6695c4a0d906a57d592f6738"
+        },
+        {
+          "key": "timing/sl/alignment-json",
+          "bytes": 10158,
+          "sha256": "75cfc6b66ce321c89a79e1af008f3e8593c5821bb7aa31bdb8eb4b148fc856aa"
+        },
+        {
+          "key": "timing/sl/timeline-json",
+          "bytes": 3761,
+          "sha256": "de874e954683a74339e37c07f56676f25da82ac6972cd134691d29cce543e8e9"
+        },
+        {
+          "key": "text/sl/translations-json",
+          "bytes": 10790,
+          "sha256": "7f03bb28ca3ec728e0b47f26c684986e00d1cdc38d54ebfd00bf4244371631b9"
+        },
+        {
+          "key": "audio/da/narration-mp3",
+          "bytes": 520402,
+          "sha256": "14f7a6c636e57c5f07abe41d13c949cf6e1ba338da798a61ca2da95f010e0b28"
+        },
+        {
+          "key": "timing/da/alignment-json",
+          "bytes": 10430,
+          "sha256": "40d311893c153c6f59b449ed5c8a35c78a327be2c668c9453ef45062d46bfea5"
+        },
+        {
+          "key": "timing/da/timeline-json",
+          "bytes": 3923,
+          "sha256": "d7011e6c26b38b91ceb892f833ff57e5c118bbd05286ce4159b26acfa505acef"
+        },
+        {
+          "key": "text/da/translations-json",
+          "bytes": 10999,
+          "sha256": "e7456b0ecc30dc3790fe4299bceeba31df5242b5761dd25719c3e598e9ca2c38"
+        },
+        {
+          "key": "audio/fi/narration-mp3",
+          "bytes": 682570,
+          "sha256": "eadf21edb6e2d534432d7f72347cbb5ceb3fff40f553e4b34515af32bd223a2e"
+        },
+        {
+          "key": "timing/fi/alignment-json",
+          "bytes": 10704,
+          "sha256": "706e5300ca6d80f6334b30fc36444c73eebe2cbd71f6b3005fe980e1a9827b73"
+        },
+        {
+          "key": "timing/fi/timeline-json",
+          "bytes": 3800,
+          "sha256": "2521d03314953261e44640b523db2b59de0969dd9343999288d73d0d852ca34a"
+        },
+        {
+          "key": "text/fi/translations-json",
+          "bytes": 11591,
+          "sha256": "48553dca65d259e59d1774b49225578ca2b847f7ddbbfc8b1cc0c50088e8c74d"
+        },
+        {
+          "key": "audio/ar/narration-mp3",
+          "bytes": 714335,
+          "sha256": "9d053356e499e78326357816ddb97642803f18f4abd7b6cf599a80e0d150e040"
+        },
+        {
+          "key": "timing/ar/alignment-json",
+          "bytes": 9299,
+          "sha256": "c0836368a85f89b91ab115dd723c1b64403c1fd3a7a095c6ce65801d845c08a9"
+        },
+        {
+          "key": "timing/ar/timeline-json",
+          "bytes": 3983,
+          "sha256": "0000fcf1d69c4390ea4cc6399d7b53f8d230700111dd335ad882e4b4e531acc2"
+        },
+        {
+          "key": "text/ar/translations-json",
+          "bytes": 12689,
+          "sha256": "1062392ff081428a988e0fba6eae45be4785b3b3405b1e369c6768732dfcaed4"
+        },
+        {
+          "key": "audio/hi/narration-mp3",
+          "bytes": 546315,
+          "sha256": "59a54db4c27a9a268df275f33664462863917a862635d51a937e112671cdcb48"
+        },
+        {
+          "key": "timing/hi/alignment-json",
+          "bytes": 9154,
+          "sha256": "5d8acd6af2a75ac50d61ad233e6673eee5cb84bf4a3ac5130e2ba8822b59ec98"
+        },
+        {
+          "key": "timing/hi/timeline-json",
+          "bytes": 4604,
+          "sha256": "dca652ebe84d24aa89470fadfb1a14603884434ac452e8d1320ad9da8a1059b1"
+        },
+        {
+          "key": "text/hi/translations-json",
+          "bytes": 15909,
+          "sha256": "bbebf62cefccaf8f35251253aec685ffe766ab10add2835213420566361424c5"
+        },
+        {
+          "key": "audio/sr/narration-mp3",
+          "bytes": 562616,
+          "sha256": "d442443b9d208feffafa8710702efbe7190cf2afbda8de94d44a63d62aeb1ed4"
+        },
+        {
+          "key": "timing/sr/alignment-json",
+          "bytes": 8886,
+          "sha256": "2fcbabbff0fc4a418cbdd19a39546c49e96e1577131216d57d1a745c3206ca96"
+        },
+        {
+          "key": "timing/sr/timeline-json",
+          "bytes": 3474,
+          "sha256": "9a4b0ec8c04a82bdfd56671e37ab88489cf90adbaee0f1ef41e056fbc3e8b352"
+        },
+        {
+          "key": "text/sr/translations-json",
+          "bytes": 10904,
+          "sha256": "992a39949d8ad9837fbedd0e7bbe7d63378726657e9d59e794b03095a47862a5"
+        },
+        {
+          "key": "audio/ru/narration-mp3",
+          "bytes": 555510,
+          "sha256": "e2a0c454d76fa7a72adec8e4f1f89126cd5b3bb62d67e647c77436015a3d7387"
+        },
+        {
+          "key": "timing/ru/alignment-json",
+          "bytes": 10052,
+          "sha256": "e0a432669648d589fd7c37cc2df989bae82c3bea068a87c15502cdb487b5bca7"
+        },
+        {
+          "key": "timing/ru/timeline-json",
+          "bytes": 4126,
+          "sha256": "d09c97f69ac9517b7069d5195baafe1545763434ad5c36b5eae60935d645a6ac"
+        },
+        {
+          "key": "text/ru/translations-json",
+          "bytes": 14022,
+          "sha256": "c521cdebddc41d9b5101673e510a3015daa9c6741953fdf98962a89a84636bdb"
+        },
+        {
+          "key": "audio/ro/narration-mp3",
+          "bytes": 558436,
+          "sha256": "cba4d76f9eafe44b184ee0f0656d15f773a5326a6e82d2058f9ea6d8218a7a8e"
+        },
+        {
+          "key": "timing/ro/alignment-json",
+          "bytes": 10259,
+          "sha256": "cc02c6016066e2825b066631235f169ae29b1306bb2e34f6174c1221c879fc8e"
+        },
+        {
+          "key": "timing/ro/timeline-json",
+          "bytes": 3739,
+          "sha256": "efb768757a953c40dd3af321278b04926bb7bcef3282c947838aafafa78622da"
+        },
+        {
+          "key": "text/ro/translations-json",
+          "bytes": 11053,
+          "sha256": "e8e13956da1264be31e99762257921136144310fab1277fcd6956f9320107cbc"
+        },
+        {
+          "key": "audio/hr/narration-mp3",
+          "bytes": 624474,
+          "sha256": "f939a9c0e4ee314ac2bdc4f4c579b3fcca732d96df1250a30afa91f83717f19d"
+        },
+        {
+          "key": "timing/hr/alignment-json",
+          "bytes": 10829,
+          "sha256": "e4d12c2193e8807686908d38bec963a04783b28b0c253bbaec4f2e43ceca38e1"
+        },
+        {
+          "key": "timing/hr/timeline-json",
+          "bytes": 3668,
+          "sha256": "4be4d0911a474ad5580def735ceddc4fcf11a6653a8d4ae12a9acf4559066656"
+        },
+        {
+          "key": "text/hr/translations-json",
+          "bytes": 10906,
+          "sha256": "aeb7f2f941116aa405d9c58b866bd5765f4a53616b78ae3f06840c384bc0eede"
+        },
+        {
+          "key": "audio/el/narration-mp3",
+          "bytes": 543390,
+          "sha256": "c4c656b08b60edde0d41c974ddeca897be1eb11a8793c0679a1651da5dbfa320"
+        },
+        {
+          "key": "timing/el/alignment-json",
+          "bytes": 10618,
+          "sha256": "be38161b3708345a4fc5fb08bed2849e7d6707ef04208eb5278bba0f27b5a99e"
+        },
+        {
+          "key": "timing/el/timeline-json",
+          "bytes": 4218,
+          "sha256": "58c6a3a930bb38118e340861a6e7c89c0e721438cb6e8b0fe31711c1def3b69f"
+        },
+        {
+          "key": "text/el/translations-json",
+          "bytes": 14296,
+          "sha256": "0acb2544dd442cb68163b4055ff63e623ccfaf26600473b67e73a60a86aa2914"
+        },
+        {
+          "key": "audio/zh/narration-mp3",
+          "bytes": 698034,
+          "sha256": "bfb3512267e6fb1f5582d9b6b7fe4043e1601a7cf4efa1d5c30227031d6b28a4"
+        },
+        {
+          "key": "timing/zh/alignment-json",
+          "bytes": 4210,
+          "sha256": "17d8d803afc2607992478c751c4dea0e25f864402575713897923dfda610e6e1"
+        },
+        {
+          "key": "timing/zh/timeline-json",
+          "bytes": 3737,
+          "sha256": "6cd2f369b76adede5e3b8b2928750830609ae850cb6d7e1cb31286f3f87993f6"
+        },
+        {
+          "key": "text/zh/translations-json",
+          "bytes": 10318,
+          "sha256": "2b8c0c4794ca35521dfa08e70252f714a2b83528bf36462c07ea5a3e992674cc"
+        }
+      ],
+      "videos": [
+        {
+          "video_id": "tortes-egyenlet-en",
+          "language": "en",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 35700,
+          "frames": 1071,
+          "audio_duration_seconds": 32.693696,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "question_read_from_image",
+            "kylo_question": "Remember that distributing a negative number across a sum changes the signs of both terms inside: what is −4 · (+1)?",
+            "kylo_question_sha256": "956b25cf36f009b5d9284e4142a100e4a3a1717b3bae31ab9f69d883565ff2bd"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-de",
+          "language": "de",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39700,
+          "frames": 1191,
+          "audio_duration_seconds": 36.687528,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Achte auf die Vorzeichenregel: Was ergibt 'Minus mal Plus' beim Ausmultiplizieren von $-4 \\cdot (2x + 1)$?",
+            "kylo_question_sha256": "22277555bbfd4fc6117033749133790d04673fe25b273ee6e2202eac4761cb0f"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-nl",
+          "language": "nl",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 35467,
+          "frames": 1064,
+          "audio_duration_seconds": 32.461497,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Let op de distributieve eigenschap bij een negatief getal: wat gebeurt er met het teken als je $-4$ vermenigvuldigt met $+1$?",
+            "kylo_question_sha256": "4074edcf722a77a39d60811b0893302612a088e7ab7aa3b5da254d7a1e3042f3"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-fr",
+          "language": "fr",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39700,
+          "frames": 1191,
+          "audio_duration_seconds": 36.687528,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Regarde attentivement le signe devant la deuxième fraction : que donne la multiplication de $-4$ par $(2x + 1)$ ?",
+            "kylo_question_sha256": "85a0f6edb4a1f12736f9bd8173985b9142e24b4fe062a7d39a9b96e570f57c21"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-ja",
+          "language": "ja",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 38733,
+          "frames": 1162,
+          "audio_duration_seconds": 35.71229,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "$-4$ を $(2x + 1)$ のそれぞれの項にかけると、符号はどうなるかもう一度確認してみましょう。符号を直したら、左辺の同類項もまとめてみてくださいね。",
+            "kylo_question_sha256": "15b38191fec21a3b1c30df808c7b44511ae2b32296b44953eacc28e9e37b0a27"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-es",
+          "language": "es",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37000,
+          "frames": 1110,
+          "audio_duration_seconds": 33.994014,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "question_read_from_image",
+            "kylo_question": "Ten presente la regla de los signos: estás distribuyendo un signo negativo, es decir, calcula cuánto da −4 · (+1).",
+            "kylo_question_sha256": "708077d00c09c6909c298464d3da37b6919ab1f451926b324b3d15a72c44d615"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-pt",
+          "language": "pt",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39367,
+          "frames": 1181,
+          "audio_duration_seconds": 36.362449,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Pensa na tabuada dos números $4$, $3$ e $6$. Qual é o primeiro número positivo que aparece na tabuada de todos eles?",
+            "kylo_question_sha256": "e0722830439c7733246b808e3ec3b17d7a8c67a995910d8996cd5549fafe3a81"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-it",
+          "language": "it",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 46300,
+          "frames": 1389,
+          "audio_duration_seconds": 43.281995,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Fai attenzione al segno quando sviluppi il prodotto $-4 \\cdot (2x + 1)$: ricorda la regola dei segni moltiplicando un numero negativo per uno positivo.",
+            "kylo_question_sha256": "59fa40a52e20082a03ca0a19c86ef053b6b39af5c0ce6ac384986356f144df59"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-ko",
+          "language": "ko",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 32933,
+          "frames": 988,
+          "audio_duration_seconds": 29.907302,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "괄호 앞에 음수 부호가 있을 때는 괄호 안의 모든 항의 부호가 바뀐답니다. $-4 \\times (+1)$을 계산하면 어떤 부호가 나와야 할까요?",
+            "kylo_question_sha256": "e70ea74db5a646a4caff00ab1260ddb943c19c5a6cb4257562dde3db8aeb861a"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-pl",
+          "language": "pl",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40267,
+          "frames": 1208,
+          "audio_duration_seconds": 37.244807,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Przed drugim ułamkiem stoi minus: mamy tam wyrażenie $-4 \\cdot (2x + 1)$. Jaki znak otrzymasz, mnożąc liczbę ujemną przez dodatnią jedynkę?",
+            "kylo_question_sha256": "3d01b8df0c3065e71355d2e96f7070db29ca665db72daf2004f55a9c42b2d1bb"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-no",
+          "language": "no",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40867,
+          "frames": 1226,
+          "audio_duration_seconds": 37.848526,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Husk at minustegnet foran den andre brøken gjelder for hele telleren: Du skal regne ut $-4(2x + 1)$. Hva blir fortegnet på det siste leddet da?",
+            "kylo_question_sha256": "29b111b77533726646bdbe197d6b23a36c980ca49cebea1972ca128a1af6a881"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-sv",
+          "language": "sv",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 38467,
+          "frames": 1154,
+          "audio_duration_seconds": 35.433651,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Vilket specifikt tal multiplicerade du hela ekvationen med för att bli av med nämnarna $4$, $3$ och $6$?",
+            "kylo_question_sha256": "d7a0d66335187b497042987f275882806bdc2b84b1cb4c604fc1ff02c44fe7c9"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-cs",
+          "language": "cs",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 36933,
+          "frames": 1108,
+          "audio_duration_seconds": 33.901134,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Když roznásobuješ druhý zlomek, násobíš celý výraz $(2x + 1)$ číslem $-4$. Jaké znaménko ti vznikne u čísla $4$ po roznásobení: $-4 \\cdot (+1)$?",
+            "kylo_question_sha256": "5a6edcaeee0b32659a24ea7aca25105756a95c9b86cb39957806367279eb7c29"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-tr",
+          "language": "tr",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37933,
+          "frames": 1138,
+          "audio_duration_seconds": 34.922812,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "4, 3 ve 6 sayılarının katlarını düşünerek üçünün de tam böldüğü en küçük pozitif sayıyı bulabilir misin?",
+            "kylo_question_sha256": "a8cddeab048e1b0692635cf3b42889bd031dccf05f6c55e5f21689148a59b8d8"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-sk",
+          "language": "sk",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37000,
+          "frames": 1110,
+          "audio_duration_seconds": 33.994014,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Pozri sa na výraz $-4(2x + 1)$. Aké znamienko dostaneš, keď násobíš záporné číslo $-4$ kladným číslom $+1$?",
+            "kylo_question_sha256": "ded4a84f9dced884e5efe6f85617b7ee98270555d287291e39090b5640eaccbf"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-sl",
+          "language": "sl",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39933,
+          "frames": 1198,
+          "audio_duration_seconds": 36.919728,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Pazi na minus pred drugim ulomkom: ko množiš $-4 \\cdot (2x + 1)$, mora minus vplivati na oba člena v oklepaju. Kako se torej spremeni predznak pri številu $4$?",
+            "kylo_question_sha256": "2b40c4050236748c44e53aaaa02c80a0e1b5495a7fdd5cd28bbf8b820239efba"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-da",
+          "language": "da",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 35467,
+          "frames": 1064,
+          "audio_duration_seconds": 32.461497,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Hvilket tal gangede du brøkerne med for at få nævnerne 4, 3 og 6 til at gå ud? Skriv blot dette tal som dit svar.",
+            "kylo_question_sha256": "b955b6ea029e18d4fec2cbe9c798eaf615b76d5611dd686b391c7d9d3132955b"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-fi",
+          "language": "fi",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 45600,
+          "frames": 1368,
+          "audio_duration_seconds": 42.585397,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Mieti lukujen $4$, $3$ ja $6$ monikertoja. Mikä on pienin positiivinen kokonaisluku, joka on jaollinen näillä kaikilla kolmella luvulla?",
+            "kylo_question_sha256": "1bbf7fa978fcf341814cae9005b28d1d2a7ca9a1656ec16869900d290d3b5944"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-ar",
+          "language": "ar",
+          "direction": "rtl",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 47600,
+          "frames": 1428,
+          "audio_duration_seconds": 44.582313,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "ما هو أصغر عدد يقبل القسمة على كل من $4$ و $3$ و $6$ في نفس الوقت؟ فكّر في مضاعفات العدد الأكبر ($6$).",
+            "kylo_question_sha256": "9520b1eee072822f79f4d00f2b4b9be77fd8e6ddfad1c612da56ec87d5c472da"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-hi",
+          "language": "hi",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37100,
+          "frames": 1113,
+          "audio_duration_seconds": 34.086893,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "आइए एक बार में एक ही कदम हल करें। क्या आप बता सकते हैं कि $4$, $3$, और $6$ का लघुत्तम समापवर्त्य (LCM) कौन-सी संख्या होगी?",
+            "kylo_question_sha256": "b97b093e18f0e247555fb1c9b9bbdab148c9d0a5965b4104a13eb4bad12eb007"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-sr",
+          "language": "sr",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 38133,
+          "frames": 1144,
+          "audio_duration_seconds": 35.108571,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Koji je najmanji broj koji se može podeliti bez ostatka brojevima $4$, $3$ i $6$?",
+            "kylo_question_sha256": "496663ffb6815305f4506f0bed85e750127e63a0a9329af20842e1d6b8bee037"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-ru",
+          "language": "ru",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37667,
+          "frames": 1130,
+          "audio_duration_seconds": 34.644172,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Обрати внимание на выражение $-4(2x + 1)$. Какой знак получится у свободного члена, если умножить отрицательное число $-4$ на $+1$?",
+            "kylo_question_sha256": "f41a7a999b3c1c46918679c13577d268c8284a182b3afebfc53256617024f08d"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-ro",
+          "language": "ro",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37833,
+          "frames": 1135,
+          "audio_duration_seconds": 34.829932,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Când înmulțești cu $12$, a doua parte devine $-4(2x + 1)$. Fii foarte atent la semn când distribui numărul negativ $-4$ la termenul $+1$ din paranteză.",
+            "kylo_question_sha256": "31f5c3529359be279f6363699a7419d85875c5907858498fd7eb169f10c665fa"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-hr",
+          "language": "hr",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 41967,
+          "frames": 1259,
+          "audio_duration_seconds": 38.963084,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Pogledaj pažljivo izraz $-4(2x + 1)$. Što dobiješ kada pomnožiš $-4$ s $+1$?",
+            "kylo_question_sha256": "599fe09eee3fc60a0daa47c92f4012a34535802c318d6e46778a3c1d52964543"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-el",
+          "language": "el",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 36933,
+          "frames": 1108,
+          "audio_duration_seconds": 33.901134,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "Σκέψου ποιος είναι ο μικρότερος θετικός αριθμός που διαιρείται ακριβώς με το $4$, το $3$ και το $6$.",
+            "kylo_question_sha256": "b4c225efcdb112d8d79149f76eec310ae51ada7d01c7294d09c68fffb3dd3486"
+          }
+        },
+        {
+          "video_id": "tortes-egyenlet-zh",
+          "language": "zh",
+          "direction": "ltr",
+          "topic": "tortes-egyenlet",
+          "scene": "school-situation-tortes-egyenlet-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 46567,
+          "frames": 1397,
+          "audio_duration_seconds": 43.560635,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "01_tortes_egyenlet",
+            "origin": "machine_report",
+            "kylo_question": "展开 $-4(2x + 1)$ 时，括号前面的负号需要分配给括号内的每一项：$-4 \\times (+1)$ 的结果是多少呢？化简后别忘了把同类项合并哦！",
+            "kylo_question_sha256": "8af8911e5c149046708e86b38f29be0115bf8e906e396060ef47e0f30efbf667"
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recipe_id": "school-situation-trigonometria-i18n",
+      "version": "v1",
+      "renderer": "school-situations-i18n-v1",
+      "series": "other",
+      "languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hi",
+        "hr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sr",
+        "sv",
+        "tr",
+        "zh"
+      ],
+      "files": [
+        {
+          "key": "audio/en/narration-mp3",
+          "bytes": 486965,
+          "sha256": "bd59b9c57b80f27a64c04153f79dfa520def80a9d231c02e9490577860a7eac8"
+        },
+        {
+          "key": "timing/en/alignment-json",
+          "bytes": 9009,
+          "sha256": "8dd2561ba9069f683b56f5e424734c084018c9f713836c2036c0277744484c9e"
+        },
+        {
+          "key": "timing/en/timeline-json",
+          "bytes": 3601,
+          "sha256": "f32a5fda3f42dc0ea2965c0257415164862c4b902347531246b4e7a24dcd70d9"
+        },
+        {
+          "key": "text/en/translations-json",
+          "bytes": 10280,
+          "sha256": "68f93cd6fb95bb80425f63aa2011573c21ddf110d8ee500a35e3118aeaed66fb"
+        },
+        {
+          "key": "audio/de/narration-mp3",
+          "bytes": 649133,
+          "sha256": "8842d4185c29adfb6b4dccac382215448f2bcf8129ff4ba9cc3546356e4a4b2a"
+        },
+        {
+          "key": "timing/de/alignment-json",
+          "bytes": 10974,
+          "sha256": "fb9c7e4aa1954ac3278bd937ca670be745b0a9df0af3df4d6e3b4bbee6c3d60d"
+        },
+        {
+          "key": "timing/de/timeline-json",
+          "bytes": 3761,
+          "sha256": "84efd3e0997e88665c7febd346c11074a44618531bdc83343b8c698bf88b2813"
+        },
+        {
+          "key": "text/de/translations-json",
+          "bytes": 11197,
+          "sha256": "b0b0566704bcab9391bf4b481040e4be3123e1a3ee04c40d8ec8e4f263ca4e6d"
+        },
+        {
+          "key": "audio/nl/narration-mp3",
+          "bytes": 596052,
+          "sha256": "abb046d902bad301dd1ebfe1cbfbbd1bb01bf40ea407eae4b89718cb3689128e"
+        },
+        {
+          "key": "timing/nl/alignment-json",
+          "bytes": 11036,
+          "sha256": "f9afe3734042b490e59022c6fc6165366597832bc88d311f56d0a6ae01d4deaa"
+        },
+        {
+          "key": "timing/nl/timeline-json",
+          "bytes": 3890,
+          "sha256": "7f02370775b153b5348ff40970cb0e8ae68cd6b782e4bb4c9e0260cb8fd7b41d"
+        },
+        {
+          "key": "text/nl/translations-json",
+          "bytes": 11239,
+          "sha256": "fd1143997db9ce13a56d4fa6f6b7f6b8507ba6d40f8445bebddc22f24a1cef23"
+        },
+        {
+          "key": "audio/fr/narration-mp3",
+          "bytes": 689675,
+          "sha256": "3776bceefd29edbffbe992d96e79124c5f6ecfbda12c6bfc146f0921351989d3"
+        },
+        {
+          "key": "timing/fr/alignment-json",
+          "bytes": 11067,
+          "sha256": "58c4cc7e42b5a904d6d0cd2c6bab50fbca20b4ffdd9d92c878d260caac46e3d5"
+        },
+        {
+          "key": "timing/fr/timeline-json",
+          "bytes": 4056,
+          "sha256": "cced40674318660d5e7823748d1f178c6f7a5724ffef44c96f1fb8ed22bea99e"
+        },
+        {
+          "key": "text/fr/translations-json",
+          "bytes": 12337,
+          "sha256": "0cba554728c51f3150fe7daa899d9bb189a9a2637ff8910a849f4d4753624213"
+        },
+        {
+          "key": "audio/ja/narration-mp3",
+          "bytes": 647461,
+          "sha256": "387e4ea8a3c51525e017bc00f7dc64114ed0e3e62bdc9367320bcbed769729ea"
+        },
+        {
+          "key": "timing/ja/alignment-json",
+          "bytes": 4755,
+          "sha256": "2abe7d356096f9f56303c24504330a586ad8e8f4bcbe3c3422e0ee9ec8e022d1"
+        },
+        {
+          "key": "timing/ja/timeline-json",
+          "bytes": 4143,
+          "sha256": "009180c66fc69baa110f8305f5ee521e18ba12457cade340e4b8233f0e1bd15a"
+        },
+        {
+          "key": "text/ja/translations-json",
+          "bytes": 11280,
+          "sha256": "312683f02e91e69b3ef8f8def842b4333e4c8becb65e0e3052b6d4389c95c6ee"
+        },
+        {
+          "key": "audio/es/narration-mp3",
+          "bytes": 612771,
+          "sha256": "8b95562dcda49c48a5c64859eb8bcf47b4b3bf1d858bae0e240dd522ba89bf65"
+        },
+        {
+          "key": "timing/es/alignment-json",
+          "bytes": 11286,
+          "sha256": "6321edefa7b5cff6353d11f31e6b095a597d9f8227151f64007d22aa236b26a9"
+        },
+        {
+          "key": "timing/es/timeline-json",
+          "bytes": 3998,
+          "sha256": "8d9edb89e90df2614c10f39a6b3539711f775c8647c83faadc5b81ed32600977"
+        },
+        {
+          "key": "text/es/translations-json",
+          "bytes": 11186,
+          "sha256": "9c015b085ce72e0f700875cb33e67c84b5bfeaa88ea062d8661a27d635ad0a05"
+        },
+        {
+          "key": "audio/pt/narration-mp3",
+          "bytes": 627399,
+          "sha256": "135a20a8c3f677078ac50abeb801a2ac7dd07e3059a8084c2f9d082c4aae35d7"
+        },
+        {
+          "key": "timing/pt/alignment-json",
+          "bytes": 10893,
+          "sha256": "aa012fa04df3a59f1338a85928ac461651de601162d10875932be75515c31d86"
+        },
+        {
+          "key": "timing/pt/timeline-json",
+          "bytes": 3925,
+          "sha256": "a6a6c1a8e47166f0efab20dfca40b2d8545b9ad296efe4280b2a10764c522d02"
+        },
+        {
+          "key": "text/pt/translations-json",
+          "bytes": 11123,
+          "sha256": "a8afe45a397598e10e2d4719a52368249d34792bae7e4b22a9c067af29726787"
+        },
+        {
+          "key": "audio/it/narration-mp3",
+          "bytes": 627399,
+          "sha256": "2882d2f0ddc8ce5ea5405374195068a89d4a302fb41da2d77e70c6fd50b4510e"
+        },
+        {
+          "key": "timing/it/alignment-json",
+          "bytes": 10731,
+          "sha256": "3edb41c2d8d20ea7adc2500eb812f9330724f0c0c6e9f15cdefc6786c7f07d71"
+        },
+        {
+          "key": "timing/it/timeline-json",
+          "bytes": 3987,
+          "sha256": "980313be9ffd6b23f77648f5aa14b9a7444a77097d87f45f2881f1a21a85a692"
+        },
+        {
+          "key": "text/it/translations-json",
+          "bytes": 11391,
+          "sha256": "5f71515833d0b3b6ad0749f7e9175649ab799193f42b188e1d144c93439f2f0f"
+        },
+        {
+          "key": "audio/ko/narration-mp3",
+          "bytes": 581424,
+          "sha256": "b4d98a8774811b1878e471546b4b8d07f5e17ea4f06e3977c751fab3c98233da"
+        },
+        {
+          "key": "timing/ko/alignment-json",
+          "bytes": 4879,
+          "sha256": "62ab55198d36cf358c53cbcdad35e2ae39dcba2aaa28e98036c0282c88aec117"
+        },
+        {
+          "key": "timing/ko/timeline-json",
+          "bytes": 4261,
+          "sha256": "4f9cb22aa74785274e03689b996041680df807d89e6142e622a13de4f777765a"
+        },
+        {
+          "key": "text/ko/translations-json",
+          "bytes": 11757,
+          "sha256": "5af1edf9b01e7c8a71186d9dfd3d3433427ae5ec6572a398fc77ec5ff4736124"
+        },
+        {
+          "key": "audio/pl/narration-mp3",
+          "bytes": 537538,
+          "sha256": "fdf2af54c4d98f71e55fd15d9d86b0d6adcd18d3e8e19702bc0895449e91b8a9"
+        },
+        {
+          "key": "timing/pl/alignment-json",
+          "bytes": 9945,
+          "sha256": "66b33e88afb8fbffaba2afcc080ff14b3208c101a2b45bdfc132001eb9b3e9a4"
+        },
+        {
+          "key": "timing/pl/timeline-json",
+          "bytes": 3736,
+          "sha256": "adbda82328b72f7fe8123914573fc19277308fb020ab14e900b415afb090b506"
+        },
+        {
+          "key": "text/pl/translations-json",
+          "bytes": 11069,
+          "sha256": "88272aec02bb3f3b8850e0fced8591482e5f11238bc4eccd89cd1b0ef527933d"
+        },
+        {
+          "key": "audio/no/narration-mp3",
+          "bytes": 637848,
+          "sha256": "4d22b6ac36cadeaf5f1ed41667ec014d145c67cd78c1cd2058e00fe15747cd11"
+        },
+        {
+          "key": "timing/no/alignment-json",
+          "bytes": 10826,
+          "sha256": "8499f9407a7f4cc77527e0be245f0944e1e1411b15b9013d3cd02b7b6357ac5b"
+        },
+        {
+          "key": "timing/no/timeline-json",
+          "bytes": 3907,
+          "sha256": "9d1e1f76d4a70109a430e7b11bf84ebb41164011bf89505fe315a57fdea1a31c"
+        },
+        {
+          "key": "text/no/translations-json",
+          "bytes": 10918,
+          "sha256": "5dc9709496015b97ed8f89500867fbd9990eac31c7f9b2fb377dcb5fdcf8f238"
+        },
+        {
+          "key": "audio/sv/narration-mp3",
+          "bytes": 609427,
+          "sha256": "392846aa1558ddae0482bd38f61cdc134ee6781063abefbef7eb39c43095c616"
+        },
+        {
+          "key": "timing/sv/alignment-json",
+          "bytes": 10049,
+          "sha256": "225669654e6557acf3f727775c6319fe0e288fcd3b7657a2c6315ef664e875d6"
+        },
+        {
+          "key": "timing/sv/timeline-json",
+          "bytes": 3909,
+          "sha256": "105577a83f2229ab4801d24b55f3ce7d29877810f5a23ab68d7777c2048acf64"
+        },
+        {
+          "key": "text/sv/translations-json",
+          "bytes": 11198,
+          "sha256": "c82e30ad9d33e56e5e97ace6ec9f6264b020bf6d779dc26043505f8a37ceb56c"
+        },
+        {
+          "key": "audio/cs/narration-mp3",
+          "bytes": 602740,
+          "sha256": "098b2d7aa5ba6ed3111d5492970966596b06e41906f7627f40a33f916d83b7be"
+        },
+        {
+          "key": "timing/cs/alignment-json",
+          "bytes": 9884,
+          "sha256": "281424ffcf7b19244efdb680bf7179779a2df232785ddce28a221b0eef713b40"
+        },
+        {
+          "key": "timing/cs/timeline-json",
+          "bytes": 3826,
+          "sha256": "a9f9c95cfbdc7d0fa8d017f3e6635e5eb44019b4ebd253c9d2656172d3d92cf2"
+        },
+        {
+          "key": "text/cs/translations-json",
+          "bytes": 10846,
+          "sha256": "8eb8d872468b1ff8f469550f6e7d758064be800d39ba4ba02183a0935622d738"
+        },
+        {
+          "key": "audio/tr/narration-mp3",
+          "bytes": 631997,
+          "sha256": "d0e9cb228395bc3ae2aa058fb7661dc02511b7e2607012654f8025ec7023b07f"
+        },
+        {
+          "key": "timing/tr/alignment-json",
+          "bytes": 10821,
+          "sha256": "6af81efcf59963e4be80d5145658b24594449660c168535d815e1807de02099f"
+        },
+        {
+          "key": "timing/tr/timeline-json",
+          "bytes": 3978,
+          "sha256": "6f375d2f218da44a987597cd0828c29e56705ab3579b72438f0ccc5622f48aca"
+        },
+        {
+          "key": "text/tr/translations-json",
+          "bytes": 11290,
+          "sha256": "b0b9392236d0690f4421c6daff8ac3650ef0ce9af5bdc4e026fcb83a2533d620"
+        },
+        {
+          "key": "audio/sk/narration-mp3",
+          "bytes": 627399,
+          "sha256": "5d00db2cc0f6b06c4d202e31f7c0f496eaaa7da7484ba091300405d91325d58a"
+        },
+        {
+          "key": "timing/sk/alignment-json",
+          "bytes": 10402,
+          "sha256": "6379457c0bd6358e9127fb1d984af490b6ad022e16a0e9da8d6541eb22848346"
+        },
+        {
+          "key": "timing/sk/timeline-json",
+          "bytes": 3848,
+          "sha256": "c5a208c5cbbe3165e0599e158f79aa2407b78cfcfe39c350bc0ffad952ae5deb"
+        },
+        {
+          "key": "text/sk/translations-json",
+          "bytes": 10751,
+          "sha256": "7f34208abb40d19c3833af1f21ca5bc421948c594eef3303149491954fd61b53"
+        },
+        {
+          "key": "audio/sl/narration-mp3",
+          "bytes": 604412,
+          "sha256": "05e2a98bd54a6f8835cff92c7fc7b99e13ce2f0ef069e9f4afcc4748bb75e21c"
+        },
+        {
+          "key": "timing/sl/alignment-json",
+          "bytes": 9678,
+          "sha256": "e4960f7ff0decf356e25f78fbc2fd5ca58a12fc47a8991d1255bb9192b8c6723"
+        },
+        {
+          "key": "timing/sl/timeline-json",
+          "bytes": 3801,
+          "sha256": "5c9159a34174fda14d6dd747ac07145287661a6b9006ef9216c64f8fa209b3ee"
+        },
+        {
+          "key": "text/sl/translations-json",
+          "bytes": 10790,
+          "sha256": "7f03bb28ca3ec728e0b47f26c684986e00d1cdc38d54ebfd00bf4244371631b9"
+        },
+        {
+          "key": "audio/da/narration-mp3",
+          "bytes": 605247,
+          "sha256": "c7c98ea376d86479310f9e39920e3a7b1ed00beee65aca774b082753bfd892d1"
+        },
+        {
+          "key": "timing/da/alignment-json",
+          "bytes": 10776,
+          "sha256": "45536fc5b72c69b5b88295bd44d8e2c0062c22013d6d19c8ccc379f499585ad8"
+        },
+        {
+          "key": "timing/da/timeline-json",
+          "bytes": 3992,
+          "sha256": "84b8495e177a23d2b09541d81501c9e4ae731bd5152f22f14d8b1534c41c9e43"
+        },
+        {
+          "key": "text/da/translations-json",
+          "bytes": 10999,
+          "sha256": "e7456b0ecc30dc3790fe4299bceeba31df5242b5761dd25719c3e598e9ca2c38"
+        },
+        {
+          "key": "audio/fi/narration-mp3",
+          "bytes": 758221,
+          "sha256": "a95e62a0d88fd530d49d0c99a1dfd08991b1109993e1f9a91ca394e0c056f19d"
+        },
+        {
+          "key": "timing/fi/alignment-json",
+          "bytes": 12111,
+          "sha256": "b043a84973f1c629f3a1492b41b37c9127891ca847ea489bfeb5364b34360f82"
+        },
+        {
+          "key": "timing/fi/timeline-json",
+          "bytes": 4096,
+          "sha256": "996c783e2b73d4f1bb721354b25a022637d30f35f4f32baf209885001c3ba42f"
+        },
+        {
+          "key": "text/fi/translations-json",
+          "bytes": 11591,
+          "sha256": "48553dca65d259e59d1774b49225578ca2b847f7ddbbfc8b1cc0c50088e8c74d"
+        },
+        {
+          "key": "audio/ar/narration-mp3",
+          "bytes": 714335,
+          "sha256": "e27510ad4de6433f465ccb1c79b7a349e030d01208df6a34de0ff900d4ed44a9"
+        },
+        {
+          "key": "timing/ar/alignment-json",
+          "bytes": 9427,
+          "sha256": "e6356ec8bc250ea003ee3dd0aaa49e29332c655d016dcfb01108a8bc198e5322"
+        },
+        {
+          "key": "timing/ar/timeline-json",
+          "bytes": 4165,
+          "sha256": "97c4984ac5e11abe154fb2a8aac9c696d8818b8c16d984f6e155d2c548f1aae4"
+        },
+        {
+          "key": "text/ar/translations-json",
+          "bytes": 12689,
+          "sha256": "1062392ff081428a988e0fba6eae45be4785b3b3405b1e369c6768732dfcaed4"
+        },
+        {
+          "key": "audio/hi/narration-mp3",
+          "bytes": 597724,
+          "sha256": "0cfc43da1a6a1ddcb41528d088977dcccb254fd91a8522fd465e793c39f1a7d9"
+        },
+        {
+          "key": "timing/hi/alignment-json",
+          "bytes": 10073,
+          "sha256": "b715bceee4a0ace71ee0eb4b50fd8f8a2f74f17aede75c7c51a59fb8b3ffd0e3"
+        },
+        {
+          "key": "timing/hi/timeline-json",
+          "bytes": 4795,
+          "sha256": "1ba21cdf395071745f1ea333792ba10b2faf81863585916a2b7ac53312e0b432"
+        },
+        {
+          "key": "text/hi/translations-json",
+          "bytes": 15909,
+          "sha256": "bbebf62cefccaf8f35251253aec685ffe766ab10add2835213420566361424c5"
+        },
+        {
+          "key": "audio/sr/narration-mp3",
+          "bytes": 583514,
+          "sha256": "b1a4eaf031bba9dcfb803737732294ebfa3e5af068df81a82e84cfe2580d95e1"
+        },
+        {
+          "key": "timing/sr/alignment-json",
+          "bytes": 10142,
+          "sha256": "f52522ffd2c3b6a92c88633c8073e35101f34beb05894dce318f8708dd7cdf58"
+        },
+        {
+          "key": "timing/sr/timeline-json",
+          "bytes": 3971,
+          "sha256": "e26e79c81d0ea65c59647f63eaa48e0e42db5b056b55128f3a64b958a9c3d0ce"
+        },
+        {
+          "key": "text/sr/translations-json",
+          "bytes": 10904,
+          "sha256": "992a39949d8ad9837fbedd0e7bbe7d63378726657e9d59e794b03095a47862a5"
+        },
+        {
+          "key": "audio/ru/narration-mp3",
+          "bytes": 594798,
+          "sha256": "228409841123f0a4ff1e898d9c4098ed63b4a10ae66bd17613c178172074c214"
+        },
+        {
+          "key": "timing/ru/alignment-json",
+          "bytes": 10051,
+          "sha256": "708678bfc04b31a08d00932c8b161adf23f3ebd166b76ca4bad015cb0d0731d4"
+        },
+        {
+          "key": "timing/ru/timeline-json",
+          "bytes": 4283,
+          "sha256": "f64ad813597c3a5743c827a019227e4cd9cd41b2adc5f4b836cd985867cba8f5"
+        },
+        {
+          "key": "text/ru/translations-json",
+          "bytes": 14022,
+          "sha256": "c521cdebddc41d9b5101673e510a3015daa9c6741953fdf98962a89a84636bdb"
+        },
+        {
+          "key": "audio/ro/narration-mp3",
+          "bytes": 599396,
+          "sha256": "9c8485918e43c4cd76c0a6e2932794bc2fdc451f9af11a7bf9908f1f5cd634bc"
+        },
+        {
+          "key": "timing/ro/alignment-json",
+          "bytes": 10396,
+          "sha256": "62e207b64e7deab1ef9c7b5a21687645a4bb98e67bf2eebaddbc3c7e273d3f07"
+        },
+        {
+          "key": "timing/ro/timeline-json",
+          "bytes": 3930,
+          "sha256": "59f2b84eb543b6795b584a3d5a320040a9deb8ccf4b30a68a17b4f9d2f9433c4"
+        },
+        {
+          "key": "text/ro/translations-json",
+          "bytes": 11053,
+          "sha256": "e8e13956da1264be31e99762257921136144310fab1277fcd6956f9320107cbc"
+        },
+        {
+          "key": "audio/hr/narration-mp3",
+          "bytes": 596052,
+          "sha256": "2f4ea126c3e11dae06abd0582f5fecfa8e09a4fb0dd279b2d1b62836526a1d44"
+        },
+        {
+          "key": "timing/hr/alignment-json",
+          "bytes": 10375,
+          "sha256": "52e859b3507ab67e4801ea9bc646e511b08961e282fd7f88408bd81850fa3388"
+        },
+        {
+          "key": "timing/hr/timeline-json",
+          "bytes": 3885,
+          "sha256": "a0efc3fcbbf1aea8c42ec3274eca1cd0bb63de3d6388a67f26fa8f93bba212b1"
+        },
+        {
+          "key": "text/hr/translations-json",
+          "bytes": 10906,
+          "sha256": "aeb7f2f941116aa405d9c58b866bd5765f4a53616b78ae3f06840c384bc0eede"
+        },
+        {
+          "key": "audio/el/narration-mp3",
+          "bytes": 601486,
+          "sha256": "549ac162e1ee86b3b11d6ed5ac56fd7c3d593d530e26e1758304af0e160f1234"
+        },
+        {
+          "key": "timing/el/alignment-json",
+          "bytes": 11375,
+          "sha256": "db15ca0d720b1dba4856f8b1cdf71bfac54023f403cde7d4112c6a5786ea41d7"
+        },
+        {
+          "key": "timing/el/timeline-json",
+          "bytes": 4498,
+          "sha256": "14d4c73dc38c3a010ea55fc120543b9bd1927005029630ac24aa2f0b4a45a177"
+        },
+        {
+          "key": "text/el/translations-json",
+          "bytes": 14296,
+          "sha256": "0acb2544dd442cb68163b4055ff63e623ccfaf26600473b67e73a60a86aa2914"
+        },
+        {
+          "key": "audio/zh/narration-mp3",
+          "bytes": 669613,
+          "sha256": "7bc37b41fb4bc453772a65b918fdca34c31ab946bf6581903b51dc88e62eee26"
+        },
+        {
+          "key": "timing/zh/alignment-json",
+          "bytes": 4194,
+          "sha256": "18ca73dcdb1f37dc1dfe98841b3c5c37a3b36137a1c4bc695cad7f4e31005e40"
+        },
+        {
+          "key": "timing/zh/timeline-json",
+          "bytes": 3887,
+          "sha256": "35f3a6d6bddc484ff8697fb96a215f91bd42805425cc43fff986fbab2ce40b97"
+        },
+        {
+          "key": "text/zh/translations-json",
+          "bytes": 10318,
+          "sha256": "2b8c0c4794ca35521dfa08e70252f714a2b83528bf36462c07ea5a3e992674cc"
+        }
+      ],
+      "videos": [
+        {
+          "video_id": "trigonometria-en",
+          "language": "en",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 33400,
+          "frames": 1002,
+          "audio_duration_seconds": 30.371701,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "question_read_from_image",
+            "kylo_question": "Think about the unit circle: how often does the sine function return to its maximum value of 1 as you keep rotating?",
+            "kylo_question_sha256": "bb22ae3ccaa4ac94876ba6ebd6f5189b8da2ffae4933a500c92a79b29d02e42d"
+          }
+        },
+        {
+          "video_id": "trigonometria-de",
+          "language": "de",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 43500,
+          "frames": 1305,
+          "audio_duration_seconds": 40.495601,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Denke an die Symmetrie am Einheitskreis: Wenn $\\sin(x) = \\frac{1}{2}$ für $x = \\frac{\\pi}{6}$ gilt, welcher Winkel $\\pi - x$ hat denselben Sinuswert? Berücksichtige außerdem die Periodizität der Sinusfunktion.",
+            "kylo_question_sha256": "5f83972e506540b0db417e90e1d45839c24165e2fcd70aa00e40ec60bd0755ca"
+          }
+        },
+        {
+          "video_id": "trigonometria-nl",
+          "language": "nl",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40200,
+          "frames": 1206,
+          "audio_duration_seconds": 37.198367,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Denk aan de eenheidscirkel: als je een hoek $\\alpha$ hebt met $\\sin(\\alpha) = \\frac{1}{2}$, welke hoek in het tweede kwadrant (via $\\pi - \\alpha$) heeft dan precies dezelfde sinus? En hoe noteer je dat je steeds een hele cirkel ($2\\pi$) kunt ronddraaien?",
+            "kylo_question_sha256": "e09335f65dbeb388e76ac9eeff167dfa66ce5149002bc8dc144dc0d87c02e05d"
+          }
+        },
+        {
+          "video_id": "trigonometria-fr",
+          "language": "fr",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 46067,
+          "frames": 1382,
+          "audio_duration_seconds": 43.049796,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Rappelle-toi que si $\\sin(x) = \\sin(\\alpha)$, alors $x = \\alpha$ ou $x = \\pi - \\alpha$ (à un tour près). Pense aussi à ajouter la périodicité des solutions dans $\\mathbb{R}$.",
+            "kylo_question_sha256": "29d0dfe80432ed786a1edaceba85f7e876dfeb7fc6d5e1e3b0e2fe2cb1b95c9c"
+          }
+        },
+        {
+          "video_id": "trigonometria-ja",
+          "language": "ja",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 43433,
+          "frames": 1303,
+          "audio_duration_seconds": 40.402721,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "2つのポイントを確認してみよう！\n1. 単位円上で $\\sin(x) = \\frac{1}{2}$ となる角は、$0 \\le x < 2\\pi$ の範囲にもう1つないかな？\n2. 問題は「実数の範囲で解きなさい」となっているので、$2\\pi$ ごとの周期（一般解）も表す必要があるよ。整数 $k$ を使って表現してみよう！",
+            "kylo_question_sha256": "9e0979901d80fa8d5b0adaee47c063be4e8886ed17a165e75c364e7c1c0ff516"
+          }
+        },
+        {
+          "video_id": "trigonometria-es",
+          "language": "es",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 41233,
+          "frames": 1237,
+          "audio_duration_seconds": 38.220045,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Recuerda la circunferencia trigonométrica: para un valor positivo de seno, ¿en qué cuadrantes encontramos soluciones? Además, ¿cómo expresamos que estas soluciones se repiten cada vuelta completa?",
+            "kylo_question_sha256": "5c21c9de5fe8123ff6a45212554b601eb501dd67d7b7494a69704915abff6595"
+          }
+        },
+        {
+          "video_id": "trigonometria-pt",
+          "language": "pt",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42167,
+          "frames": 1265,
+          "audio_duration_seconds": 39.148844,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Lembra-te de verificar em que outro quadrante o seno é positivo e como se relacionam esses ângulos. Não te esqueças também de incluir a periodicidade das voltas completas ($+ 2k\\pi$).",
+            "kylo_question_sha256": "6891ff3662ca25f5daf2ae8cc73e5404a648d1d1a2a0f64f8267b39f67b4628f"
+          }
+        },
+        {
+          "video_id": "trigonometria-it",
+          "language": "it",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42167,
+          "frames": 1265,
+          "audio_duration_seconds": 39.148844,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Pensa alla circonferenza goniometrica: in quale altro quadrante il seno è positivo? Quale angolo simmetrico a $\\frac{\\pi}{6}$ ha seno pari a $\\frac{1}{2}$, e come si esprime la soluzione per tutti i giri completi?",
+            "kylo_question_sha256": "62e4d00b51171e41eb756e9b9265b49eac57586622bdd5de1684f155f2cd92f1"
+          }
+        },
+        {
+          "video_id": "trigonometria-ko",
+          "language": "ko",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39300,
+          "frames": 1179,
+          "audio_duration_seconds": 36.269569,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "첫째로, $0 \\le x < 2\\pi$ 범위에서 $\\sin(x) = \\frac{1}{2}$이 되는 각이 제2사분면에도 하나 더 있지 않을까? 둘째로, 문제에서 '실수 범위'라고 했으니 삼각함수의 주기를 고려해서 일반해 형태로 나타내어 볼래?",
+            "kylo_question_sha256": "dbb7d4b096eb417781cf453e77603a6c0af43f5049170fec7de51b3ab7f139ce"
+          }
+        },
+        {
+          "video_id": "trigonometria-pl",
+          "language": "pl",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 36533,
+          "frames": 1096,
+          "audio_duration_seconds": 33.529615,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Przypomnij sobie, w których ćwiartkach układu współrzędnych sinus jest dodatni (oprócz I ćwiartki jest jeszcze jedna). Pamiętaj też o dodaniu okresu funkcji sinus, czyli $+ 2k\\pi$ dla $k \\in \\mathbb{Z}$.",
+            "kylo_question_sha256": "9fbf76461c629eeca865e61a3daa2ae59b5cb4a8b078f428b6fa899112b29ddf"
+          }
+        },
+        {
+          "video_id": "trigonometria-no",
+          "language": "no",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42800,
+          "frames": 1284,
+          "audio_duration_seconds": 39.799002,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Tenk på enhetssirkelen: Hvilken annen vinkel mellom $0$ og $2\\pi$ har samme $y$-verdi som $\\frac{\\pi}{6}$? Husk også å legge til perioden for sinusfunksjonen for å få med alle reelle løsninger.",
+            "kylo_question_sha256": "e8212c82e5a51812be526711d4544e7fabcba986f5c4c93690f4c4689e1be8aa"
+          }
+        },
+        {
+          "video_id": "trigonometria-sv",
+          "language": "sv",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 41067,
+          "frames": 1232,
+          "audio_duration_seconds": 38.034286,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Tänk på enhetscirkeln: om en vinkel $v$ ger $\\sin(v) = \\frac{1}{2}$, finns det en speglad vinkel i andra kvadranten, $\\pi - v$, med samma sinusvärde. Hur påverkar perioden för sinus alla möjliga lösningar?",
+            "kylo_question_sha256": "77aa4b318a22878282656252aa89b169cc63602cfd2b83ce80c9f8ecdfccae88"
+          }
+        },
+        {
+          "video_id": "trigonometria-cs",
+          "language": "cs",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40633,
+          "frames": 1219,
+          "audio_duration_seconds": 37.616327,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Zkus se podívat na jednotkovou kružnici: ve kterém dalším kvadrantu je hodnota funkce sinus kladná a jaký úhel odpovídá hodnotě $\\frac{1}{2}$? A nezapomeň také na periodicitu funkce sinus.",
+            "kylo_question_sha256": "68a477d2a08a9830dd2dd47cccc201f51102a378550475fba689d42d291e7033"
+          }
+        },
+        {
+          "video_id": "trigonometria-tr",
+          "language": "tr",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42433,
+          "frames": 1273,
+          "audio_duration_seconds": 39.427483,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Sinüs fonksiyonunun periyodik olduğunu ($2k\\pi$ eklenmesi gerektiğini) ve ikinci bölgede de sinüsü $\\frac{1}{2}$ olan bir açı ($\"\\pi - \\frac{\\pi}{6}\"$) bulunduğunu hatırlayarak çözümlerini genişletmeyi deneyebilirsin.",
+            "kylo_question_sha256": "321f4cd7afdf7ff7e239d9387062d3fafa8a32c40897655d6344303267aaea21"
+          }
+        },
+        {
+          "video_id": "trigonometria-sk",
+          "language": "sk",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42167,
+          "frames": 1265,
+          "audio_duration_seconds": 39.148844,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Pozri sa na jednotkovú kružnicu: sínus predstavuje $y$-ovú súradnicu. Ktorý ďalší uhol v druhom kvadrante má rovnakú $y$-ovú hodnotu ako $\\frac{\\pi}{6}$? Nezabudni k obom riešeniam pripísať periódu $+ 2k\\pi$.",
+            "kylo_question_sha256": "0104eded14e6c853c1d0088b29025ff61613598201f87b8593b4b551d774309f"
+          }
+        },
+        {
+          "video_id": "trigonometria-sl",
+          "language": "sl",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40733,
+          "frames": 1222,
+          "audio_duration_seconds": 37.709206,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Pomisli na enotsko krožnico: kateri kot v drugem kvadrantu ima enako vrednost sinusa kot $\\frac{\\pi}{6}$? In kaj moramo prišteti kotom, da zajamemo vse rešitve zaradi periodičnosti funkcije sinus?",
+            "kylo_question_sha256": "93ef8bf003dbfe843d41eea26e7dcfe5e06c922ee288c0a3e415963be8549c3e"
+          }
+        },
+        {
+          "video_id": "trigonometria-da",
+          "language": "da",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40767,
+          "frames": 1223,
+          "audio_duration_seconds": 37.755646,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Kig på enhedscirklen: Findes der en anden vinkel mellem $0$ og $2\\pi$, som har den samme sinus-værdi (y-koordinat) som $\\frac{\\pi}{6}$? Husk også, at sinus-funktionen gentager sig selv for hver omgang.",
+            "kylo_question_sha256": "f7dee44dc11ed58b36ce3681592425747d0bc54dfde5ba78ae59c1f89b6fea7e"
+          }
+        },
+        {
+          "video_id": "trigonometria-fi",
+          "language": "fi",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 50333,
+          "frames": 1510,
+          "audio_duration_seconds": 47.322268,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Muistele yksikköympyrää: välillä $[0, 2\\pi]$ on toinenkin kulma, jonka $y$-koordinaatti (eli sini) on $\\frac{1}{2}$. Miten tämä toinen kulma löytyy symmetrian avulla, ja miten otat huomioon sinifunktion jaksollisuuden reaaliluvuissa?",
+            "kylo_question_sha256": "9b2f9fc1336568f86a5034f78b8c65b56813f8863b50d15a35f708a6eb70dc84"
+          }
+        },
+        {
+          "video_id": "trigonometria-ar",
+          "language": "ar",
+          "direction": "rtl",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 47600,
+          "frames": 1428,
+          "audio_duration_seconds": 44.582313,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "تذكر خاصية التناظر لدالة الجيب: إذا كان $\\sin(x) = \\sin(\\alpha)$، فما هي الزاوية الأخرى في الدائرة المثلثية التي لها نفس الجيب؟ ولا تنسَ إضافة دورات الدالة المثلثية ($2k\\pi$ حيث $k \\in \\mathbb{Z}$). هكذا ستحصل على الحل العام كاملاً!",
+            "kylo_question_sha256": "8f1d8812b6d5a88bdd2a309ff21544e3fe7d0f721e47fab8480f6dac74fb519b"
+          }
+        },
+        {
+          "video_id": "trigonometria-hi",
+          "language": "hi",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40300,
+          "frames": 1209,
+          "audio_duration_seconds": 37.291247,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "सोचिए कि क्या $[0, 2\\pi)$ के बीच दूसरे चतुर्थांश (second quadrant) में भी कोई ऐसा कोण है जहाँ $\\sin(x) = 1/2$ होता है? साथ ही, व्यापक हल (general solution) दर्शाने के लिए आवर्तकाल (period) को कैसे जोड़ते हैं?",
+            "kylo_question_sha256": "5f821565adea34f3221bc5747f95bf1b4914871b6fbe838091ab13ec69fca21d"
+          }
+        },
+        {
+          "video_id": "trigonometria-sr",
+          "language": "sr",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39433,
+          "frames": 1183,
+          "audio_duration_seconds": 36.408889,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Priseti se trigonometrijskog kruga: u kom još kvadrantu je sinus pozitivan osim u prvom? Kako glasi taj drugi ugao i šta treba dodati rešenjima da bismo obuhvatili sve realne brojeve (pun krug)?",
+            "kylo_question_sha256": "fd4ece36e5cdf5442566acc126b77fadc5946cb925c71d6216724ba5f926b555"
+          }
+        },
+        {
+          "video_id": "trigonometria-ru",
+          "language": "ru",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40133,
+          "frames": 1204,
+          "audio_duration_seconds": 37.105488,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Вспомни про периодичность функции $\\sin(x)$ (слагаемое с целым числом оборотов) и найди второй угол во второй четверти, где синус тоже положителен и равен $\\frac{1}{2}$.",
+            "kylo_question_sha256": "ab917243f309564f7d1e1b2c43775328b787f98dd83af0db0e8d00b51297c7dd"
+          }
+        },
+        {
+          "video_id": "trigonometria-ro",
+          "language": "ro",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40400,
+          "frames": 1212,
+          "audio_duration_seconds": 37.384127,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Gândește-te în ce alt cadran sinusul este pozitiv (pe lângă primul cadran) și cum exprimi acel unghi folosind $\\pi - \\frac{\\pi}{6}$. De asemenea, ce termen trebuie să adaugi fiecărei soluții pentru a include toate rotațiile posibile pe cercul trigonometric ($+ 2k\\pi$ cu $k \\in \\mathbb{Z}$)?",
+            "kylo_question_sha256": "174e67a7e10b287ed15d7f45ce4b38d5d6a0f659960d1be6d6356df89e053286"
+          }
+        },
+        {
+          "video_id": "trigonometria-hr",
+          "language": "hr",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40200,
+          "frames": 1206,
+          "audio_duration_seconds": 37.198367,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Prisjeti se jedinične kružnice: postoji još jedan kut u drugom kvadrantu čiji je sinus jednak $\\frac{1}{2}$. Osim toga, ne zaboravi dodati period funkcije sinus ($+ 2k\\pi$, $k \\in \\mathbb{Z}$).",
+            "kylo_question_sha256": "90dbcbb529f4daf3908ecbe0d07624313e571a3f2fd294d2702b292e8459cdb9"
+          }
+        },
+        {
+          "video_id": "trigonometria-el",
+          "language": "el",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40533,
+          "frames": 1216,
+          "audio_duration_seconds": 37.523447,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "Θυμήσου τη γενική μορφή των λύσεων για την εξίσωση $\\sin(x) = \\sin(\\theta)$: ποιες δύο κατηγορίες γωνιών στον τριγωνομετρικό κύκλο έχουν το ίδιο ημίτονο και πώς συμπεριλαμβάνουμε την περιοδικότητα ($2k\\pi$);",
+            "kylo_question_sha256": "c13728e1d476b1fadf13aeaa40f3cdf45c77c0e4b8ca83692d780e51c15e7f24"
+          }
+        },
+        {
+          "video_id": "trigonometria-zh",
+          "language": "zh",
+          "direction": "ltr",
+          "topic": "trigonometria",
+          "scene": "school-situation-trigonometria-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 44800,
+          "frames": 1344,
+          "audio_duration_seconds": 41.795918,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "02_trigonometria",
+            "origin": "machine_report",
+            "kylo_question": "想一想，除了第一象限，正弦函数还在哪个象限为正？如何写出该象限中使 $\\sin(x) = \\frac{1}{2}$ 的角？另外，怎样用常数 $k$（$k \\in \\mathbb{Z}$）来表示所有周期的解呢？",
+            "kylo_question_sha256": "03594faacee6dd825ec52643311d4a6d2b2b927a50abf3259dafc7ce7e7b3cd6"
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recipe_id": "school-situation-analizis-zh-i18n",
+      "version": "v1",
+      "renderer": "school-situations-i18n-v1",
+      "series": "other",
+      "languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hi",
+        "hr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sr",
+        "sv",
+        "tr",
+        "zh"
+      ],
+      "files": [
+        {
+          "key": "audio/en/narration-mp3",
+          "bytes": 539628,
+          "sha256": "6edc0cb887cc66b1d71acb9d3f7ee85c9fce763cdc4da5eaf44aaf4e8c599762"
+        },
+        {
+          "key": "timing/en/alignment-json",
+          "bytes": 10024,
+          "sha256": "d3b51fede65a323a1ce65089f2e91c375e86b665cc3db2e305a45db6a712b3ab"
+        },
+        {
+          "key": "timing/en/timeline-json",
+          "bytes": 3895,
+          "sha256": "1aecfaa1482dd1f3a99b2df6a394983533a88a95f4a2b895d05c8f934945f2bd"
+        },
+        {
+          "key": "text/en/translations-json",
+          "bytes": 10280,
+          "sha256": "68f93cd6fb95bb80425f63aa2011573c21ddf110d8ee500a35e3118aeaed66fb"
+        },
+        {
+          "key": "audio/de/narration-mp3",
+          "bytes": 597724,
+          "sha256": "16df719c6d558069c8d4f95357aab74c2a66e2318df2aacd0f76185e64dd4481"
+        },
+        {
+          "key": "timing/de/alignment-json",
+          "bytes": 10840,
+          "sha256": "405c5d2c0e65761bfaea50704f4524c7ef8c3fd84786a092af8aec4fc4a144e7"
+        },
+        {
+          "key": "timing/de/timeline-json",
+          "bytes": 3836,
+          "sha256": "3bd3e312641cb4112a6b2e47f3610f3b22c9a0e47a878def87de658237ad5bae"
+        },
+        {
+          "key": "text/de/translations-json",
+          "bytes": 11197,
+          "sha256": "b0b0566704bcab9391bf4b481040e4be3123e1a3ee04c40d8ec8e4f263ca4e6d"
+        },
+        {
+          "key": "audio/nl/narration-mp3",
+          "bytes": 627399,
+          "sha256": "4504922e637bb7fe27fe661796e69ddb0602cf59ed33cff550b1a52fbdc5ed2d"
+        },
+        {
+          "key": "timing/nl/alignment-json",
+          "bytes": 11452,
+          "sha256": "cfec7531fdb3bbcb9ebd1604116caa84d758a8d9ae572b124b97c92f0ef6bb0e"
+        },
+        {
+          "key": "timing/nl/timeline-json",
+          "bytes": 4045,
+          "sha256": "abf0e5eabb98de18d6914438d920bdf5ed4076ac28e3246027240ddc1681c170"
+        },
+        {
+          "key": "text/nl/translations-json",
+          "bytes": 11239,
+          "sha256": "fd1143997db9ce13a56d4fa6f6b7f6b8507ba6d40f8445bebddc22f24a1cef23"
+        },
+        {
+          "key": "audio/fr/narration-mp3",
+          "bytes": 607337,
+          "sha256": "be3cabc02534cacd72f82c9d05a072c2160a7d6991dce78e40ec6b059a28b7d5"
+        },
+        {
+          "key": "timing/fr/alignment-json",
+          "bytes": 12151,
+          "sha256": "75ca75b418e1f541cb224a0812952b4247f1b91fbb5f2593ec04f9777d1a6dc7"
+        },
+        {
+          "key": "timing/fr/timeline-json",
+          "bytes": 4103,
+          "sha256": "81aad80372c1d504f9b8e409e499a3e364cf056c7b0c31e92fe5d78f73b6ebe7"
+        },
+        {
+          "key": "text/fr/translations-json",
+          "bytes": 12337,
+          "sha256": "0cba554728c51f3150fe7daa899d9bb189a9a2637ff8910a849f4d4753624213"
+        },
+        {
+          "key": "audio/ja/narration-mp3",
+          "bytes": 721022,
+          "sha256": "9b8ae884ec9995377b9b6a91e6687e2e7c01b2da93d6ce8e8e6f7ab68a5c68e8"
+        },
+        {
+          "key": "timing/ja/alignment-json",
+          "bytes": 5136,
+          "sha256": "26313d26b05ed95b8b88a316499aeb14c8f9637be9381b67653d46e25ad20a0d"
+        },
+        {
+          "key": "timing/ja/timeline-json",
+          "bytes": 4087,
+          "sha256": "99c2f8498788475ca3355c41eaffe209a6283c8f0d769ddccaccb3b3a052e8ea"
+        },
+        {
+          "key": "text/ja/translations-json",
+          "bytes": 11280,
+          "sha256": "312683f02e91e69b3ef8f8def842b4333e4c8becb65e0e3052b6d4389c95c6ee"
+        },
+        {
+          "key": "audio/es/narration-mp3",
+          "bytes": 523327,
+          "sha256": "e63a7dc2fb114d15d067aaa583ed4f00149763015a9f12773f17010b6bb66e9b"
+        },
+        {
+          "key": "timing/es/alignment-json",
+          "bytes": 9886,
+          "sha256": "1165faeac198c0ec1bde1ca8cc43bd468c0727012c34a390d7002fd86e0a29d7"
+        },
+        {
+          "key": "timing/es/timeline-json",
+          "bytes": 3784,
+          "sha256": "a3ab2cd8c94c7a839c3f026e3fbd3630ba83af73c2e1b7f20c4ea16d7b84d718"
+        },
+        {
+          "key": "text/es/translations-json",
+          "bytes": 11186,
+          "sha256": "9c015b085ce72e0f700875cb33e67c84b5bfeaa88ea062d8661a27d635ad0a05"
+        },
+        {
+          "key": "audio/pt/narration-mp3",
+          "bytes": 547151,
+          "sha256": "9749ca3961bc382bd6bc57c9d1f40cf1c96a9dea65fccae4f4d40ab9617ec817"
+        },
+        {
+          "key": "timing/pt/alignment-json",
+          "bytes": 9797,
+          "sha256": "dc71e84bbd05a6ef860673a0fe5f7f43d8ebf5c2a5c9a6592eb739eeec810bdd"
+        },
+        {
+          "key": "timing/pt/timeline-json",
+          "bytes": 3829,
+          "sha256": "db8e76d6c6d587e6c3936cd53efdd5857fac61fb88bd173df2c87f75550860f0"
+        },
+        {
+          "key": "text/pt/translations-json",
+          "bytes": 11123,
+          "sha256": "a8afe45a397598e10e2d4719a52368249d34792bae7e4b22a9c067af29726787"
+        },
+        {
+          "key": "audio/it/narration-mp3",
+          "bytes": 689675,
+          "sha256": "b26cc8b79eaf7a79ab4cb2576a8348f280f3399ffbdbd58d8e349b3f117002aa"
+        },
+        {
+          "key": "timing/it/alignment-json",
+          "bytes": 11836,
+          "sha256": "1f965c7f04f7193a1e4ed20a2426c66f7828a4b854172f83bdd0f9c74ef2b77a"
+        },
+        {
+          "key": "timing/it/timeline-json",
+          "bytes": 3750,
+          "sha256": "151c2fee2dded4f2b6dda952f2003dbb86b2dd01bc3f307c6c3e9897e3185e90"
+        },
+        {
+          "key": "text/it/translations-json",
+          "bytes": 11391,
+          "sha256": "5f71515833d0b3b6ad0749f7e9175649ab799193f42b188e1d144c93439f2f0f"
+        },
+        {
+          "key": "audio/ko/narration-mp3",
+          "bytes": 616950,
+          "sha256": "312983b009cea074dfc8a044631e1b05380b3bf0ad661a33024f3be3ed4fa69f"
+        },
+        {
+          "key": "timing/ko/alignment-json",
+          "bytes": 5416,
+          "sha256": "73c566424c2a108ea26eb7341abc31843475618a54be05d2f957279c764f7850"
+        },
+        {
+          "key": "timing/ko/timeline-json",
+          "bytes": 4304,
+          "sha256": "675748a6618977bf5177efa472ee390bd30a11ce326e8077d0c38f8ce6295231"
+        },
+        {
+          "key": "text/ko/translations-json",
+          "bytes": 11757,
+          "sha256": "5af1edf9b01e7c8a71186d9dfd3d3433427ae5ec6572a398fc77ec5ff4736124"
+        },
+        {
+          "key": "audio/pl/narration-mp3",
+          "bytes": 582678,
+          "sha256": "18172573a6f1e97696deadd321f01bd7d30cf05cc71e5e03a31d1a5e46565b96"
+        },
+        {
+          "key": "timing/pl/alignment-json",
+          "bytes": 10465,
+          "sha256": "5cc89977a38e8662ee7acdf69cc3c6aa2a0660cfc4a2f51c08a77169e88d2b32"
+        },
+        {
+          "key": "timing/pl/timeline-json",
+          "bytes": 3942,
+          "sha256": "2a3cf3ca9edfe7ca855e6eda5bb8b39e59ace2e374e47647064299ded692ab27"
+        },
+        {
+          "key": "text/pl/translations-json",
+          "bytes": 11069,
+          "sha256": "88272aec02bb3f3b8850e0fced8591482e5f11238bc4eccd89cd1b0ef527933d"
+        },
+        {
+          "key": "audio/no/narration-mp3",
+          "bytes": 593127,
+          "sha256": "ff236d340872fb4d61c3399f15f2ed1165d80e2e88117fc9a40aebe87f14cf4b"
+        },
+        {
+          "key": "timing/no/alignment-json",
+          "bytes": 10214,
+          "sha256": "d2937778ac909a0337517d84b14e6156cdd6743c31c570c2e41976dcbe0348fd"
+        },
+        {
+          "key": "timing/no/timeline-json",
+          "bytes": 3799,
+          "sha256": "9f09ac2bcded4202e08a317335fb21d2b25dccb6f6598a97f13c7534d9176d60"
+        },
+        {
+          "key": "text/no/translations-json",
+          "bytes": 10918,
+          "sha256": "5dc9709496015b97ed8f89500867fbd9990eac31c7f9b2fb377dcb5fdcf8f238"
+        },
+        {
+          "key": "audio/sv/narration-mp3",
+          "bytes": 691347,
+          "sha256": "d46353eb9791301f52d433a80d6bfeea4daa98c18cac84142698a4c0df1c3a96"
+        },
+        {
+          "key": "timing/sv/alignment-json",
+          "bytes": 11318,
+          "sha256": "4e9fdd47f22d2beaf6d730f7a6371caa01569295eaf52556c8a811d2444bd7c2"
+        },
+        {
+          "key": "timing/sv/timeline-json",
+          "bytes": 3937,
+          "sha256": "0db86f06f31f0421edab77b4dae4830710baf532bed0a20865ae956bec628603"
+        },
+        {
+          "key": "text/sv/translations-json",
+          "bytes": 11198,
+          "sha256": "c82e30ad9d33e56e5e97ace6ec9f6264b020bf6d779dc26043505f8a37ceb56c"
+        },
+        {
+          "key": "audio/cs/narration-mp3",
+          "bytes": 596888,
+          "sha256": "d70710195852e4cffdb65b9e23f20a6ee12339999fa6c30033681fe2a7bb6423"
+        },
+        {
+          "key": "timing/cs/alignment-json",
+          "bytes": 10275,
+          "sha256": "8dcb34b6e7cd52a1c07b1a09af0573ecf4b3efc0fecc095271d01fda11179c49"
+        },
+        {
+          "key": "timing/cs/timeline-json",
+          "bytes": 3787,
+          "sha256": "1c52ad51d657759828de1de5a54c0e0047db0d583b99ccb4d29e919b48130421"
+        },
+        {
+          "key": "text/cs/translations-json",
+          "bytes": 10846,
+          "sha256": "8eb8d872468b1ff8f469550f6e7d758064be800d39ba4ba02183a0935622d738"
+        },
+        {
+          "key": "audio/tr/narration-mp3",
+          "bytes": 610263,
+          "sha256": "b94b86675bedf9d765221f60dc580f727af1b49bf5ad141754438ca12fba21d7"
+        },
+        {
+          "key": "timing/tr/alignment-json",
+          "bytes": 10290,
+          "sha256": "a26bb5100997f53e839885ff188a5798fd3985b8fa5607bc554be29b3d02a039"
+        },
+        {
+          "key": "timing/tr/timeline-json",
+          "bytes": 3925,
+          "sha256": "b4e2ead007b9f7f0a194420cbb9fc8db8936e41dd08b0a58bacc6fc517ad9fd8"
+        },
+        {
+          "key": "text/tr/translations-json",
+          "bytes": 11290,
+          "sha256": "b0b9392236d0690f4421c6daff8ac3650ef0ce9af5bdc4e026fcb83a2533d620"
+        },
+        {
+          "key": "audio/sk/narration-mp3",
+          "bytes": 631161,
+          "sha256": "063348e10a6e2341a5d6fbbd20d4fbaa6f5923654e257bf04a1a2a32a24bf53a"
+        },
+        {
+          "key": "timing/sk/alignment-json",
+          "bytes": 10756,
+          "sha256": "72bfe46b8bb80d9c7773a32da36c504d2b7652287464c26971284345ea190f58"
+        },
+        {
+          "key": "timing/sk/timeline-json",
+          "bytes": 3939,
+          "sha256": "f6ccc896a04f8c53e9df394d062f07c502bfbccd52480c5a054d44af5d75c049"
+        },
+        {
+          "key": "text/sk/translations-json",
+          "bytes": 10751,
+          "sha256": "7f34208abb40d19c3833af1f21ca5bc421948c594eef3303149491954fd61b53"
+        },
+        {
+          "key": "audio/sl/narration-mp3",
+          "bytes": 582678,
+          "sha256": "ace60594332fa03038353624d4944ea53f6e571d527b422f1aa482ad3fcbcbaa"
+        },
+        {
+          "key": "timing/sl/alignment-json",
+          "bytes": 9715,
+          "sha256": "746271cb9f40282c960083799f9c48d26fdc2e5bf393bb023faf99b14cb395c3"
+        },
+        {
+          "key": "timing/sl/timeline-json",
+          "bytes": 3677,
+          "sha256": "e3499b401abeb5fe108926a826f5c32a2eb632f227becc66f727ac11889b25ec"
+        },
+        {
+          "key": "text/sl/translations-json",
+          "bytes": 10790,
+          "sha256": "7f03bb28ca3ec728e0b47f26c684986e00d1cdc38d54ebfd00bf4244371631b9"
+        },
+        {
+          "key": "audio/da/narration-mp3",
+          "bytes": 599396,
+          "sha256": "83f7605ef3dadcc210f48b0f347653157f97308b11d53621c37d1fb82bb169fe"
+        },
+        {
+          "key": "timing/da/alignment-json",
+          "bytes": 10205,
+          "sha256": "31e1f4ecbb8e9109c063dd94665c42419496bc799667d92c9b6c8a454c9e1998"
+        },
+        {
+          "key": "timing/da/timeline-json",
+          "bytes": 3779,
+          "sha256": "696c63d2881af12e2b977abba737ea6946f7a1036a0a59aae9594d621df35e94"
+        },
+        {
+          "key": "text/da/translations-json",
+          "bytes": 10999,
+          "sha256": "e7456b0ecc30dc3790fe4299bceeba31df5242b5761dd25719c3e598e9ca2c38"
+        },
+        {
+          "key": "audio/fi/narration-mp3",
+          "bytes": 639938,
+          "sha256": "7b28f6bad3097cd97cdd420940c56997c27f48fcb3cd9a0934ba73e83943b3f8"
+        },
+        {
+          "key": "timing/fi/alignment-json",
+          "bytes": 11297,
+          "sha256": "b1c0c71e817d2915d5212f9e9edf06928de0af2b69355fcb9972f73561833110"
+        },
+        {
+          "key": "timing/fi/timeline-json",
+          "bytes": 3898,
+          "sha256": "6bf1903a3055fed03e19f71e7f011cca9bddb933beb9ec01b63649e16e1d9ee1"
+        },
+        {
+          "key": "text/fi/translations-json",
+          "bytes": 11591,
+          "sha256": "48553dca65d259e59d1774b49225578ca2b847f7ddbbfc8b1cc0c50088e8c74d"
+        },
+        {
+          "key": "audio/ar/narration-mp3",
+          "bytes": 618622,
+          "sha256": "7cb215f0fdcf3d862682bb1867494456f3c9d46fc57568ca9b6a3f791edda01b"
+        },
+        {
+          "key": "timing/ar/alignment-json",
+          "bytes": 8858,
+          "sha256": "f156e6200b2b6ae5848696e79fcc16949506ce12837cefe66210fc480b12bd01"
+        },
+        {
+          "key": "timing/ar/timeline-json",
+          "bytes": 4015,
+          "sha256": "f5970794a4a35c056ad686a6e33f19e2d3e5d1a38cfbde20bc79aabedb36006d"
+        },
+        {
+          "key": "text/ar/translations-json",
+          "bytes": 12689,
+          "sha256": "1062392ff081428a988e0fba6eae45be4785b3b3405b1e369c6768732dfcaed4"
+        },
+        {
+          "key": "audio/hi/narration-mp3",
+          "bytes": 562616,
+          "sha256": "596ee33c2c0565557d9e28d6ccb55d6477b45f6a8e299a9a94dc280b71b97e66"
+        },
+        {
+          "key": "timing/hi/alignment-json",
+          "bytes": 9720,
+          "sha256": "6af0bd0a89e9c6e18984ed6c860bfcb37121bbb8331aa84530c909158d1dea23"
+        },
+        {
+          "key": "timing/hi/timeline-json",
+          "bytes": 4635,
+          "sha256": "da85e29ddf279cb8514cd7058d2c49e0d55e0de58ac433823d729b5a90da31da"
+        },
+        {
+          "key": "text/hi/translations-json",
+          "bytes": 15909,
+          "sha256": "bbebf62cefccaf8f35251253aec685ffe766ab10add2835213420566361424c5"
+        },
+        {
+          "key": "audio/sr/narration-mp3",
+          "bytes": 601486,
+          "sha256": "4112a4cf83f14837c3c10c4e38e7c72a11b5387d4ca6331a73cb01bf63e04f72"
+        },
+        {
+          "key": "timing/sr/alignment-json",
+          "bytes": 10206,
+          "sha256": "9b17e4bedcd74b4f85cb07ffc5559c28d340aea7481c621c758ede15db61cd97"
+        },
+        {
+          "key": "timing/sr/timeline-json",
+          "bytes": 3636,
+          "sha256": "6c445aae0cd2a004f434823e10d1f61d19dadef7d9f86262228c7001d4041079"
+        },
+        {
+          "key": "text/sr/translations-json",
+          "bytes": 10904,
+          "sha256": "992a39949d8ad9837fbedd0e7bbe7d63378726657e9d59e794b03095a47862a5"
+        },
+        {
+          "key": "audio/ru/narration-mp3",
+          "bytes": 598560,
+          "sha256": "27d76d4dcbac45684a7ec688a565f33a8bcaf157eafd2c7acc3c3e0d0fcbf2ff"
+        },
+        {
+          "key": "timing/ru/alignment-json",
+          "bytes": 10781,
+          "sha256": "d870d0f527c386d78873e503ad8a8611842b64e98cec742e7a5dfae193a8bbc4"
+        },
+        {
+          "key": "timing/ru/timeline-json",
+          "bytes": 4045,
+          "sha256": "e069c4d5ed0426336b6cbc407c4907ae684d4592936d451432c6d194db93e02c"
+        },
+        {
+          "key": "text/ru/translations-json",
+          "bytes": 14022,
+          "sha256": "c521cdebddc41d9b5101673e510a3015daa9c6741953fdf98962a89a84636bdb"
+        },
+        {
+          "key": "audio/ro/narration-mp3",
+          "bytes": 686332,
+          "sha256": "25162c0894a6f027221e52f1ddde2aa6dfbf9929c4d8cafb0ef007898e1083f4"
+        },
+        {
+          "key": "timing/ro/alignment-json",
+          "bytes": 12357,
+          "sha256": "9a5bc4cf3e6150271967e30c0d509c9d0362126bc249729196ca0bb55d0fd90a"
+        },
+        {
+          "key": "timing/ro/timeline-json",
+          "bytes": 4045,
+          "sha256": "48ac21fb0e49d8b329fec6527e0d7638d373cb64fd5f173898bda5fac4a6a7fd"
+        },
+        {
+          "key": "text/ro/translations-json",
+          "bytes": 11053,
+          "sha256": "e8e13956da1264be31e99762257921136144310fab1277fcd6956f9320107cbc"
+        },
+        {
+          "key": "audio/hr/narration-mp3",
+          "bytes": 606501,
+          "sha256": "7478ef8803c18212a768f373a921310f953f06d3c50cfe322d3442d285f706d5"
+        },
+        {
+          "key": "timing/hr/alignment-json",
+          "bytes": 10099,
+          "sha256": "65174ee6f67bb08e9d4b43a9f37e21042e742b86659094e1a6ccd79e26b45a69"
+        },
+        {
+          "key": "timing/hr/timeline-json",
+          "bytes": 3815,
+          "sha256": "d9f40578c945260ce8622bf64617ddb805a4399f9284314312053371bc93bd9c"
+        },
+        {
+          "key": "text/hr/translations-json",
+          "bytes": 10906,
+          "sha256": "aeb7f2f941116aa405d9c58b866bd5765f4a53616b78ae3f06840c384bc0eede"
+        },
+        {
+          "key": "audio/el/narration-mp3",
+          "bytes": 539628,
+          "sha256": "f46c45950f97625395e69ed369260ffbb80ce809e4abcddacedfff37102cbfa3"
+        },
+        {
+          "key": "timing/el/alignment-json",
+          "bytes": 9820,
+          "sha256": "92deb9a1d3930ba237c335549cfdd605ea32a9517144689134536a768e07d1ba"
+        },
+        {
+          "key": "timing/el/timeline-json",
+          "bytes": 4099,
+          "sha256": "5139368c5b6608530fee39c3d30365a3914366619320c56845067a3e817cc1a0"
+        },
+        {
+          "key": "text/el/translations-json",
+          "bytes": 14296,
+          "sha256": "0acb2544dd442cb68163b4055ff63e623ccfaf26600473b67e73a60a86aa2914"
+        },
+        {
+          "key": "audio/zh/narration-mp3",
+          "bytes": 585185,
+          "sha256": "86eabf1b92f39b01ad24ef81e48d6a2df67184f6372713d12b216f9f4bd16e22"
+        },
+        {
+          "key": "timing/zh/alignment-json",
+          "bytes": 4103,
+          "sha256": "8d8781348d60a47e165dbf1acb8adf80837c0e58aeaf599cdfb76b59bb67d15e"
+        },
+        {
+          "key": "timing/zh/timeline-json",
+          "bytes": 3739,
+          "sha256": "19778d5f9bd39b2d28d14b1feda8c0f854fabed064c75e16d53cbb60f2f180cb"
+        },
+        {
+          "key": "text/zh/translations-json",
+          "bytes": 10318,
+          "sha256": "2b8c0c4794ca35521dfa08e70252f714a2b83528bf36462c07ea5a3e992674cc"
+        }
+      ],
+      "videos": [
+        {
+          "video_id": "analizis-zh-en",
+          "language": "en",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 36700,
+          "frames": 1101,
+          "audio_duration_seconds": 33.668934,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "question_read_from_image",
+            "kylo_question": "Remember the chain rule: when differentiating a composite function like f(g(x)), you must multiply by the derivative of the inside function, g′(x). What are the derivatives of 1 + 3x and 2x?",
+            "kylo_question_sha256": "5919309e6c8ec2f69fcc3e293415166358eca77180345e19a3b8bb4502b95750"
+          }
+        },
+        {
+          "video_id": "analizis-zh-de",
+          "language": "de",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40300,
+          "frames": 1209,
+          "audio_duration_seconds": 37.291247,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Erinnere dich an die Kettenregel: Wie lautet die innere Ableitung von $1 + 3x$ und von $2x$?",
+            "kylo_question_sha256": "38a2ab526554326621ec165bf56b6297b07d4a6ef1df2dabb0e6807ba3cb3c27"
+          }
+        },
+        {
+          "video_id": "analizis-zh-nl",
+          "language": "nl",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42167,
+          "frames": 1265,
+          "audio_duration_seconds": 39.148844,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Denk aan de kettingregel: vergeet niet te vermenigvuldigen met de afgeleide van de 'binnenste' functie (zoals $1 + 3x$ en $2x$).",
+            "kylo_question_sha256": "8f634d119770b58915d8417d54d56c589af603f3d145473d5708d27dae1c6d8a"
+          }
+        },
+        {
+          "video_id": "analizis-zh-fr",
+          "language": "fr",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40900,
+          "frames": 1227,
+          "audio_duration_seconds": 37.894966,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Calcule séparément la valeur du numérateur $\\ln(1 + 3x)$ et celle du dénominateur $\\sin(2x)$ lorsque $x$ tend vers $0$. Quelle forme indéterminée obtiens-tu ?",
+            "kylo_question_sha256": "bafdc41888b567caa2d428a1ea43ea3b125a271823f8e0abacc30d0e8593cd0e"
+          }
+        },
+        {
+          "video_id": "analizis-zh-ja",
+          "language": "ja",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 48033,
+          "frames": 1441,
+          "audio_duration_seconds": 45.000272,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "$\\ln(1 + 3x)$ の分母には何があれば公式の形になるでしょうか？同様に $\\sin(2x)$ にも注目して、$x$ を使った項を掛けたり割ったりしてバランスをとってみてください。",
+            "kylo_question_sha256": "c2aa585f7b9884c6ba85e0f2a2586050c1700c179605194cac49ed9299c840d5"
+          }
+        },
+        {
+          "video_id": "analizis-zh-es",
+          "language": "es",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 35667,
+          "frames": 1070,
+          "audio_duration_seconds": 32.647256,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Recuerda aplicar la regla de la cadena: al derivar una función compuesta $f(g(x))$, necesitas multiplicar por la derivada interna $g'(x)$.",
+            "kylo_question_sha256": "69619d1ae468244e686c139bbf2eb8e17b8940c72ed01400c3b6915462726753"
+          }
+        },
+        {
+          "video_id": "analizis-zh-pt",
+          "language": "pt",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 37133,
+          "frames": 1114,
+          "audio_duration_seconds": 34.133333,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Lembra-te da regra da cadeia para funções compostas: quando derivas $f(g(x))$, precisas de multiplicar pela derivada da função interior, $g'(x)$. O que falta multiplicar em cada uma das tuas derivadas?",
+            "kylo_question_sha256": "bde8161ce7c26254bb43478133eb6e2c171b44cc78245744aa3751d21c1d1064"
+          }
+        },
+        {
+          "video_id": "analizis-zh-it",
+          "language": "it",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 46067,
+          "frames": 1382,
+          "audio_duration_seconds": 43.049796,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Prova a sostituire direttamente $x = 0$ nel numeratore $\\ln(1 + 3x)$ e nel denominatore $\\sin(2x)$. Quali valori ottieni?",
+            "kylo_question_sha256": "a6eb40975550d3100030eeb84036b444efc85bf70f7e45935eaf8cb12dff0c02"
+          }
+        },
+        {
+          "video_id": "analizis-zh-ko",
+          "language": "ko",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 41500,
+          "frames": 1245,
+          "audio_duration_seconds": 38.498685,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "기본 공식인 $\\lim_{u \\to 0} \\frac{\\ln(1+u)}{u} = 1$과 $\\lim_{v \\to 0} \\frac{\\sin v}{v} = 1$을 쓰려면, $\\ln(1+3x)$의 분모에는 어떤 식이 필요하고 $\\sin(2x)$의 분자에는 어떤 식이 필요할지 생각해 보세요.",
+            "kylo_question_sha256": "b90197d28e2844db17687c698639d464eea685aff25c7a2ce95cb45ee2600a78"
+          }
+        },
+        {
+          "video_id": "analizis-zh-pl",
+          "language": "pl",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39367,
+          "frames": 1181,
+          "audio_duration_seconds": 36.362449,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Przypomnij sobie wzór na pochodną funkcji złożonej: $(h(u(x)))' = h'(u(x)) \\cdot u'(x)$. Przez co musisz jeszcze pomnożyć pochodne zewnętrznych funkcji, uwzględniając pochodną wnętrza?",
+            "kylo_question_sha256": "7ac0f40eebe79a468b6f592eb52a40c890e685a3028f0bf4eaef6352ad135d95"
+          }
+        },
+        {
+          "video_id": "analizis-zh-no",
+          "language": "no",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40033,
+          "frames": 1201,
+          "audio_duration_seconds": 37.012608,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Husk å bruke kjerneregelen når du deriverer. Hva er den deriverte av kjernen (det som står inne i parentesene) i henholdsvis telleren og nevneren?",
+            "kylo_question_sha256": "cbf51bcead6fc44c8354a8f1b47817791cecad01f40fc8dc9a4aa27e7856fba4"
+          }
+        },
+        {
+          "video_id": "analizis-zh-sv",
+          "language": "sv",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 46167,
+          "frames": 1385,
+          "audio_duration_seconds": 43.142676,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Fundera på vad som saknas under $\\ln(1 + 3x)$ och över $\\sin(2x)$ för att de ska matcha standardgränsvärdena $\\frac{\\ln(1+u)}{u}$ och $\\frac{v}{\\sin(v)}$. Vad kan du förlänga och multiplicera med?",
+            "kylo_question_sha256": "9b8b5e85f6d62b7f8c65290293c926f10ed2ffed11ed46e7325e0f18f55c0030"
+          }
+        },
+        {
+          "video_id": "analizis-zh-cs",
+          "language": "cs",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40267,
+          "frames": 1208,
+          "audio_duration_seconds": 37.244807,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Vzpomeň si na pravidlo pro derivaci složené funkce: kromě vnější funkce potřebujeme výsledek ještě přenásobit derivací vnitřku, tedy výrazu $(1 + 3x)'$.",
+            "kylo_question_sha256": "8104e2591565bef3921d978228d1541d02a64cddcdfd45234a6107f083775579"
+          }
+        },
+        {
+          "video_id": "analizis-zh-tr",
+          "language": "tr",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 41100,
+          "frames": 1233,
+          "audio_duration_seconds": 38.080726,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Bileşke fonksiyonların türevini alırken zincir kuralını ($[f(g(x))]' = f'(g(x)) \\cdot g'(x)$) hatırlayalım. İç kısımlardaki $3x$ ve $2x$ ifadelerinin türevlerini de hesaba katmayı dener misin?",
+            "kylo_question_sha256": "c41af8fb92fd88593608fdad4ea4e22f9d55af8427177bcd2990d41ffbd2dd4a"
+          }
+        },
+        {
+          "video_id": "analizis-zh-sk",
+          "language": "sk",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42400,
+          "frames": 1272,
+          "audio_duration_seconds": 39.381043,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Pripomeň si pravidlo pre deriváciu zloženej funkcie: $(f(g(x)))' = f'(g(x)) \\cdot g'(x)$. Aká je derivácia vnútra $(1+3x)'$ a vnútra $(2x)'$?",
+            "kylo_question_sha256": "a741de81b902d76902ad7ba315dd61431d229b52c11956f29df9a64e5cb3eacc"
+          }
+        },
+        {
+          "video_id": "analizis-zh-sl",
+          "language": "sl",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39367,
+          "frames": 1181,
+          "audio_duration_seconds": 36.362449,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Spomni se verižnega pravila za odvajanje: $(f(g(x)))' = f'(g(x)) \\cdot g'(x)$. Koliko znašata odvoda notranjih funkcij $(1 + 3x)'$ in $(2x)'$?",
+            "kylo_question_sha256": "a797d29cba828b9c8877b8b0ea9c932561edd021d33250b29f1c3b6c2b6687bb"
+          }
+        },
+        {
+          "video_id": "analizis-zh-da",
+          "language": "da",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40400,
+          "frames": 1212,
+          "audio_duration_seconds": 37.384127,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Husk kædereglen, når du differentierer sammensatte funktioner som $f(g(x))$. Hvad er den indre afledede for henholdsvis $1 + 3x$ og $2x$?",
+            "kylo_question_sha256": "d3003db6ae15ebc9041a57604cb1fac8fa68508d593124a49aa48ff9823bf3f0"
+          }
+        },
+        {
+          "video_id": "analizis-zh-fi",
+          "language": "fi",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 42967,
+          "frames": 1289,
+          "audio_duration_seconds": 39.938322,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Muistatko ketjusäännön? Mitä pitää tehdä, kun derivoit yhdistetyn funktion, jossa on sisäfunktio (kuten $1 + 3x$ tai $2x$)?",
+            "kylo_question_sha256": "0bf5b5c400f6f1676ebefd04944c0484f1c37bd16016c80640505592e9c6bd4e"
+          }
+        },
+        {
+          "video_id": "analizis-zh-ar",
+          "language": "ar",
+          "direction": "rtl",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 41600,
+          "frames": 1248,
+          "audio_duration_seconds": 38.591565,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "تذكر تطبيق \"قاعدة السلسلة\" (Chain Rule) للاشتقاق؛ لا تنسَ ضرب كل مشتقة في مشتقة الدالة الداخلية (ما بداخل القوسين).",
+            "kylo_question_sha256": "2ac987b39a773f507b3a9ceace0056a67725bc3251f7e65b9216da6908be4eec"
+          }
+        },
+        {
+          "video_id": "analizis-zh-hi",
+          "language": "hi",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 38133,
+          "frames": 1144,
+          "audio_duration_seconds": 35.108571,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "याद कीजिए कि जब हम $f(g(x))$ का अवकलन करते हैं, तो हमें $g'(x)$ से भी गुणा करना होता है। $1+3x$ और $2x$ का $x$ के सापेक्ष अवकलन क्या होगा?",
+            "kylo_question_sha256": "fecc9e26a3e292de2b17b8526f2bff0fbf809500c1b7e8e55eda9905e808c019"
+          }
+        },
+        {
+          "video_id": "analizis-zh-sr",
+          "language": "sr",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40533,
+          "frames": 1216,
+          "audio_duration_seconds": 37.523447,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Pogledaj formule: ako $\\ln(1+t) \\sim t$ kada $t \\to 0$, šta dobijaš ako umesto $t$ staviš $3x$?",
+            "kylo_question_sha256": "6331a33209a5269260730cf034341539dd8cdac3f24ba0f58db01ee78f0351be"
+          }
+        },
+        {
+          "video_id": "analizis-zh-ru",
+          "language": "ru",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40367,
+          "frames": 1211,
+          "audio_duration_seconds": 37.337687,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Вспомни базовые эквивалентности: чему равны $\\ln(1 + u)$ и $\\sin(u)$ при $u \\to 0$?",
+            "kylo_question_sha256": "48d574eda433fe6837ace828db045161968654d397f04ed874a44bf92c8941ac"
+          }
+        },
+        {
+          "video_id": "analizis-zh-ro",
+          "language": "ro",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 45833,
+          "frames": 1375,
+          "audio_duration_seconds": 42.817596,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Gândește-te ce numitori ar trebui să aibă $\\ln(1 + 3x)$ și $\\sin(2x)$ pentru a semăna cu $\\frac{\\ln(1+u)}{u}$ și $\\frac{\\sin(v)}{v}$. Ce factori putem introduce și simplifica simultan?",
+            "kylo_question_sha256": "6082175b8e9941c058018d2e19d1144454e9a54c0e031003ce08d343a194b451"
+          }
+        },
+        {
+          "video_id": "analizis-zh-hr",
+          "language": "hr",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 40867,
+          "frames": 1226,
+          "audio_duration_seconds": 37.848526,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Prisjeti se lančanog pravila za deriviranje složenih funkcija: $[f(g(x))]' = f'(g(x)) \\cdot g'(x)$. Što su u ovim izrazima unutarnje funkcije i kolike su njihove derivacije?",
+            "kylo_question_sha256": "97fee1e85327f544d78a190529024897ab3ae64ddf4c6dc81a2ce9f89dd9c8ff"
+          }
+        },
+        {
+          "video_id": "analizis-zh-el",
+          "language": "el",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 36700,
+          "frames": 1101,
+          "audio_duration_seconds": 33.668934,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "Θυμήσου τον κανόνα της αλυσίδας για την παραγώγιση: ποια είναι η παράγωγος του εσωτερικού τμήματος $1 + 3x$ και ποια του $2x$;",
+            "kylo_question_sha256": "73ee154ddb4642a301636f419ef582b8c0e4138252aa6cdbdef234d96c66ddf1"
+          }
+        },
+        {
+          "video_id": "analizis-zh-zh",
+          "language": "zh",
+          "direction": "ltr",
+          "topic": "analizis-zh",
+          "scene": "school-situation-analizis-zh-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 39533,
+          "frames": 1186,
+          "audio_duration_seconds": 36.501769,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "03_analizis_hatarertek",
+            "origin": "machine_report",
+            "kylo_question": "不妨试着直接套用引导中的公式：当 $u \\to 0$ 时，$\\ln(1 + u) \\sim u$ 且 $\\sin(u) \\sim u$。这里的 $u$ 分别是 $3x$ 和 $2x$，试着把它们代进去看看？",
+            "kylo_question_sha256": "dec1bbe821af92aee6c05f6bd226483720efd43064f9160ed97ae37acdfed278"
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "recipe_id": "school-situation-hidrosztatikai-nyomas-i18n",
+      "version": "v1",
+      "renderer": "school-situations-i18n-v1",
+      "series": "other",
+      "languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hi",
+        "hr",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sr",
+        "sv",
+        "tr",
+        "zh"
+      ],
+      "files": [
+        {
+          "key": "audio/en/narration-mp3",
+          "bytes": 659582,
+          "sha256": "b504b978aa5b852de7575b7053cb1907b5f4c8027f4dfbe213b817ceee6470b3"
+        },
+        {
+          "key": "timing/en/alignment-json",
+          "bytes": 12629,
+          "sha256": "6ca8caa367de2f66864ffd1f1af5f3d32f8bcd83c34e661ab08cfb1bc83ee372"
+        },
+        {
+          "key": "timing/en/timeline-json",
+          "bytes": 4312,
+          "sha256": "cef2830549b5e79df056473640acc988e516280346bd702c57fe8671b9a89838"
+        },
+        {
+          "key": "text/en/translations-json",
+          "bytes": 10280,
+          "sha256": "68f93cd6fb95bb80425f63aa2011573c21ddf110d8ee500a35e3118aeaed66fb"
+        },
+        {
+          "key": "audio/de/narration-mp3",
+          "bytes": 726456,
+          "sha256": "902bafc31cecd17b55dfa8cd5d9738c163cdc550fbcbb91ff5d2d636378267ea"
+        },
+        {
+          "key": "timing/de/alignment-json",
+          "bytes": 14130,
+          "sha256": "6d867aed54a4291a67a4d2a13376c1629a6d9dc94461bd4168c977a238ef1e8b"
+        },
+        {
+          "key": "timing/de/timeline-json",
+          "bytes": 4687,
+          "sha256": "59a768c68e62938c2c222f8e9e699ad941593e9bc265132865bc6154b2ab527e"
+        },
+        {
+          "key": "text/de/translations-json",
+          "bytes": 11197,
+          "sha256": "b0b0566704bcab9391bf4b481040e4be3123e1a3ee04c40d8ec8e4f263ca4e6d"
+        },
+        {
+          "key": "audio/nl/narration-mp3",
+          "bytes": 778283,
+          "sha256": "31c0f2ab79226de2abbbcf7be137c0aa26b0032bd811909e0c853536eb27cd4f"
+        },
+        {
+          "key": "timing/nl/alignment-json",
+          "bytes": 14303,
+          "sha256": "abd702aae9cd5206e1aab1dc127ba35aa08ba5ae464d42cbf5e91649f5a7741d"
+        },
+        {
+          "key": "timing/nl/timeline-json",
+          "bytes": 4523,
+          "sha256": "b079463771597675abe26c82b2eb8283d75683035f55ab0986db0973367ed311"
+        },
+        {
+          "key": "text/nl/translations-json",
+          "bytes": 11239,
+          "sha256": "fd1143997db9ce13a56d4fa6f6b7f6b8507ba6d40f8445bebddc22f24a1cef23"
+        },
+        {
+          "key": "audio/fr/narration-mp3",
+          "bytes": 757385,
+          "sha256": "d748b7920a3bf1c88309daeb91adad17d31e8df246a907d96f5def85e536d244"
+        },
+        {
+          "key": "timing/fr/alignment-json",
+          "bytes": 16223,
+          "sha256": "a2f6bec4331dea6d8117049e64bad231472791bd55c5e4b9f82e195f25b8bb5b"
+        },
+        {
+          "key": "timing/fr/timeline-json",
+          "bytes": 4975,
+          "sha256": "34d059c0e6249cc120a654d9fe76e56cc6809a23da1433d1bff26e924fedf18b"
+        },
+        {
+          "key": "text/fr/translations-json",
+          "bytes": 12337,
+          "sha256": "0cba554728c51f3150fe7daa899d9bb189a9a2637ff8910a849f4d4753624213"
+        },
+        {
+          "key": "audio/ja/narration-mp3",
+          "bytes": 840558,
+          "sha256": "6e6a41bfada493840be9d2866655750d1564f98813330c38924e03d336048f06"
+        },
+        {
+          "key": "timing/ja/alignment-json",
+          "bytes": 6283,
+          "sha256": "b6350769ac50af72ec5640a74f4123c91429429bc677c6fe95ba96be5e826f6f"
+        },
+        {
+          "key": "timing/ja/timeline-json",
+          "bytes": 4399,
+          "sha256": "91693c44c5df4f1e7586cb9a5228c7d559c2168e2c8b9e34c06c25b22fc81f44"
+        },
+        {
+          "key": "text/ja/translations-json",
+          "bytes": 11280,
+          "sha256": "312683f02e91e69b3ef8f8def842b4333e4c8becb65e0e3052b6d4389c95c6ee"
+        },
+        {
+          "key": "audio/es/narration-mp3",
+          "bytes": 771595,
+          "sha256": "e8a6fdfae7ebc757740c779a1ef40435e4b145fb69680fbebb2d472edc528769"
+        },
+        {
+          "key": "timing/es/alignment-json",
+          "bytes": 14827,
+          "sha256": "eeed505b03034e501db69c5d9a61752e62f29004597d4b513f989e2bb01e5214"
+        },
+        {
+          "key": "timing/es/timeline-json",
+          "bytes": 4664,
+          "sha256": "4b726342c26ca4df4c13ffcbca88c5e4bf9c04c5c054abaadacf4a23f5d002ed"
+        },
+        {
+          "key": "text/es/translations-json",
+          "bytes": 11186,
+          "sha256": "9c015b085ce72e0f700875cb33e67c84b5bfeaa88ea062d8661a27d635ad0a05"
+        },
+        {
+          "key": "audio/pt/narration-mp3",
+          "bytes": 784970,
+          "sha256": "8b1e2da669dc318a33bb040a93e96378a87d545d5b9ca98eebfe4400f3eafa09"
+        },
+        {
+          "key": "timing/pt/alignment-json",
+          "bytes": 14767,
+          "sha256": "66fcd7bcae083a4c967a1c0d96cbe54d0fd14eea19afdfdbd423cdc1d269fbee"
+        },
+        {
+          "key": "timing/pt/timeline-json",
+          "bytes": 4718,
+          "sha256": "e4b93a726f0be69856bf01d02e3e8323b715040aae821e5c098345f60256a0b0"
+        },
+        {
+          "key": "text/pt/translations-json",
+          "bytes": 11123,
+          "sha256": "a8afe45a397598e10e2d4719a52368249d34792bae7e4b22a9c067af29726787"
+        },
+        {
+          "key": "audio/it/narration-mp3",
+          "bytes": 891132,
+          "sha256": "aabefb278d441240f15f68bbf15c09bdcfe39e638c5e5f4207992e4ca0c7160d"
+        },
+        {
+          "key": "timing/it/alignment-json",
+          "bytes": 15760,
+          "sha256": "b0e36dee52b85777f4b91bda95a8bb2cb648e013383a549d833216e82f4c9a91"
+        },
+        {
+          "key": "timing/it/timeline-json",
+          "bytes": 4590,
+          "sha256": "51931552e5945e53e62fc151b668b20bfdafad229181b4814586fa6f2b408a46"
+        },
+        {
+          "key": "text/it/translations-json",
+          "bytes": 11391,
+          "sha256": "5f71515833d0b3b6ad0749f7e9175649ab799193f42b188e1d144c93439f2f0f"
+        },
+        {
+          "key": "audio/ko/narration-mp3",
+          "bytes": 666687,
+          "sha256": "8291ac1524a3f748e986b7f7846b9394c77470a33ad6e4b08ff2fd03158891bb"
+        },
+        {
+          "key": "timing/ko/alignment-json",
+          "bytes": 5953,
+          "sha256": "1c22ca399c2e351fd4deac60131c2d7b75d0160303c301dfd70e872ddea10b09"
+        },
+        {
+          "key": "timing/ko/timeline-json",
+          "bytes": 4606,
+          "sha256": "aa8b2185d83156799da8e63271bb672750273b111821bcbffae539e834db1a3f"
+        },
+        {
+          "key": "text/ko/translations-json",
+          "bytes": 11757,
+          "sha256": "5af1edf9b01e7c8a71186d9dfd3d3433427ae5ec6572a398fc77ec5ff4736124"
+        },
+        {
+          "key": "audio/pl/narration-mp3",
+          "bytes": 745682,
+          "sha256": "f3d325d792135ee4475afd2bc363731a259ffd69c12f6132ac5c7f3a4f602b52"
+        },
+        {
+          "key": "timing/pl/alignment-json",
+          "bytes": 14848,
+          "sha256": "2f5ffdc553fb0951f3efc7409fa4a45b712e297dc3c30d189fe02da9f2289658"
+        },
+        {
+          "key": "timing/pl/timeline-json",
+          "bytes": 4544,
+          "sha256": "a4bd8e994e992f0c93ec7f0d1d43f7bdd8c90f3ba5bd0da2cac378517ae7195c"
+        },
+        {
+          "key": "text/pl/translations-json",
+          "bytes": 11069,
+          "sha256": "88272aec02bb3f3b8850e0fced8591482e5f11238bc4eccd89cd1b0ef527933d"
+        },
+        {
+          "key": "audio/no/narration-mp3",
+          "bytes": 771595,
+          "sha256": "2f75f60ee150d1aa0bbc75b2d62ffa1e1060e270cb47b66e1ab1567ea0a8dfdb"
+        },
+        {
+          "key": "timing/no/alignment-json",
+          "bytes": 13798,
+          "sha256": "c4d2af3ab3288394da8ba9684278ede4f34759a196aa49090288a16066d68697"
+        },
+        {
+          "key": "timing/no/timeline-json",
+          "bytes": 4487,
+          "sha256": "3f469ca03ac4ecb2ea8724877c366fcf5e9a8c5da53493c83b435c635b00dfa0"
+        },
+        {
+          "key": "text/no/translations-json",
+          "bytes": 10918,
+          "sha256": "5dc9709496015b97ed8f89500867fbd9990eac31c7f9b2fb377dcb5fdcf8f238"
+        },
+        {
+          "key": "audio/sv/narration-mp3",
+          "bytes": 782044,
+          "sha256": "56379f0ed70840ca33333ce79776a0321b3b114c95b0fec55207aa4768a02b49"
+        },
+        {
+          "key": "timing/sv/alignment-json",
+          "bytes": 13809,
+          "sha256": "c4f99b785eebe22ba6bd660209420b04e415f771c240ba18b12e27dc78d37a34"
+        },
+        {
+          "key": "timing/sv/timeline-json",
+          "bytes": 4463,
+          "sha256": "88587b504d200dc6940241f70434e2c59cef8cf9403bf7ea2ef8a99aa591b08a"
+        },
+        {
+          "key": "text/sv/translations-json",
+          "bytes": 11198,
+          "sha256": "c82e30ad9d33e56e5e97ace6ec9f6264b020bf6d779dc26043505f8a37ceb56c"
+        },
+        {
+          "key": "audio/cs/narration-mp3",
+          "bytes": 715171,
+          "sha256": "29c64fb9f291009713769f4c5546b0ee682156de75938375a563ba4dc974c6b0"
+        },
+        {
+          "key": "timing/cs/alignment-json",
+          "bytes": 13557,
+          "sha256": "94cd7687f0d2fb8ae3ae717d0b267295be41e32ea7e1d29f30943b767aec133d"
+        },
+        {
+          "key": "timing/cs/timeline-json",
+          "bytes": 4498,
+          "sha256": "df80384cb794f01617cb148d9cd57e7977016452529e7080d3ee01cc33a861b1"
+        },
+        {
+          "key": "text/cs/translations-json",
+          "bytes": 10846,
+          "sha256": "8eb8d872468b1ff8f469550f6e7d758064be800d39ba4ba02183a0935622d738"
+        },
+        {
+          "key": "audio/tr/narration-mp3",
+          "bytes": 776193,
+          "sha256": "43007565faba9de1797936abecc6a01e86bb478b0ad6759c2277e78d61d33108"
+        },
+        {
+          "key": "timing/tr/alignment-json",
+          "bytes": 13767,
+          "sha256": "e6f1271583c3de01cb7e1e42d126645263ddc63cc8f18f661a7b1c3680c3ddb1"
+        },
+        {
+          "key": "timing/tr/timeline-json",
+          "bytes": 4547,
+          "sha256": "3585261ba757d380d666129a331c0e51e1f3ad0b24b982fe74f41f00171b5b96"
+        },
+        {
+          "key": "text/tr/translations-json",
+          "bytes": 11290,
+          "sha256": "b0b9392236d0690f4421c6daff8ac3650ef0ce9af5bdc4e026fcb83a2533d620"
+        },
+        {
+          "key": "audio/sk/narration-mp3",
+          "bytes": 687585,
+          "sha256": "2197d772fdd9a3384dd0f12658ba3deb1e3564183f0496817dbeb5f712722932"
+        },
+        {
+          "key": "timing/sk/alignment-json",
+          "bytes": 12736,
+          "sha256": "c2d077e90d714f49ece927db6948d93e5bf9310949dbfaa76d31be9e46aad766"
+        },
+        {
+          "key": "timing/sk/timeline-json",
+          "bytes": 4350,
+          "sha256": "a58999e6f31c3d6ff80437f8e052d92a36b85b93247ef94fc692a25adf2baede"
+        },
+        {
+          "key": "text/sk/translations-json",
+          "bytes": 10751,
+          "sha256": "7f34208abb40d19c3833af1f21ca5bc421948c594eef3303149491954fd61b53"
+        },
+        {
+          "key": "audio/sl/narration-mp3",
+          "bytes": 740248,
+          "sha256": "43ee0fefa35f7a46767c0f4ab593c100aaf088814302454c1edadfcac66314b8"
+        },
+        {
+          "key": "timing/sl/alignment-json",
+          "bytes": 12966,
+          "sha256": "97e15fdd3d3aec803332b5c60ed612a4d55d8031ee39dea6af42ba4336af2d9b"
+        },
+        {
+          "key": "timing/sl/timeline-json",
+          "bytes": 4657,
+          "sha256": "e03e471f1a43a071924e75e34656a91d5958f6a92a0d3761b574b6ba157fde91"
+        },
+        {
+          "key": "text/sl/translations-json",
+          "bytes": 10790,
+          "sha256": "7f03bb28ca3ec728e0b47f26c684986e00d1cdc38d54ebfd00bf4244371631b9"
+        },
+        {
+          "key": "audio/da/narration-mp3",
+          "bytes": 740248,
+          "sha256": "1d3fd63b366fd78e16ed59a2bcd5b5a130b321d3b4bcafde2c3c84e4994ff159"
+        },
+        {
+          "key": "timing/da/alignment-json",
+          "bytes": 13810,
+          "sha256": "a7d505713871d1fd6499508f2bc0fc4b0fb559ad547b0c39040c40bbf54b49bb"
+        },
+        {
+          "key": "timing/da/timeline-json",
+          "bytes": 4341,
+          "sha256": "7450729ce969937bb654ac1ddf3681b8bd93ef65628a436978685b9c049b51ac"
+        },
+        {
+          "key": "text/da/translations-json",
+          "bytes": 10999,
+          "sha256": "e7456b0ecc30dc3790fe4299bceeba31df5242b5761dd25719c3e598e9ca2c38"
+        },
+        {
+          "key": "audio/fi/narration-mp3",
+          "bytes": 937943,
+          "sha256": "03f90cffe1cbd6121058798fd4de0e15a2244c8623170e01c88908e79f7a1e6c"
+        },
+        {
+          "key": "timing/fi/alignment-json",
+          "bytes": 14843,
+          "sha256": "40ad69f0ab93fa56b7888ea30544813e7f2bf7f462c9f018164da2834ab41d91"
+        },
+        {
+          "key": "timing/fi/timeline-json",
+          "bytes": 4642,
+          "sha256": "3215b5448d234470a77b71351c825890c69663b6f61dbc6920b9691271c775b6"
+        },
+        {
+          "key": "text/fi/translations-json",
+          "bytes": 11591,
+          "sha256": "48553dca65d259e59d1774b49225578ca2b847f7ddbbfc8b1cc0c50088e8c74d"
+        },
+        {
+          "key": "audio/ar/narration-mp3",
+          "bytes": 902416,
+          "sha256": "f2b164641d9bea7f69f1cf40aea3cff5f185d0dd5e34f0a4bfa67c60b4e6d504"
+        },
+        {
+          "key": "timing/ar/alignment-json",
+          "bytes": 11983,
+          "sha256": "0eb02e3a8a8414f4de00ce2456a5eda939e9c5161b36eda3cf68009b2b96ddf8"
+        },
+        {
+          "key": "timing/ar/timeline-json",
+          "bytes": 4865,
+          "sha256": "73b701cf8589fe6010f7d24a4c428d9ca676652df8231d800008f2e76a2e5eb7"
+        },
+        {
+          "key": "text/ar/translations-json",
+          "bytes": 12689,
+          "sha256": "1062392ff081428a988e0fba6eae45be4785b3b3405b1e369c6768732dfcaed4"
+        },
+        {
+          "key": "audio/hi/narration-mp3",
+          "bytes": 744010,
+          "sha256": "2ccc7c7d67b2a2e29b9a9217452ed8fe6bd449a40dbad1b732e7d583caf30f20"
+        },
+        {
+          "key": "timing/hi/alignment-json",
+          "bytes": 11914,
+          "sha256": "159def59b299eaaf1b3a3a64580257c232587b277b077019e8ad4b71ba894ad1"
+        },
+        {
+          "key": "timing/hi/timeline-json",
+          "bytes": 5222,
+          "sha256": "36ed20a7008802437eb6fccd5d27cc7bcd1cc7b5a08944410431c10573306d84"
+        },
+        {
+          "key": "text/hi/translations-json",
+          "bytes": 15909,
+          "sha256": "bbebf62cefccaf8f35251253aec685ffe766ab10add2835213420566361424c5"
+        },
+        {
+          "key": "audio/sr/narration-mp3",
+          "bytes": 790821,
+          "sha256": "6af7cf210f4a092e2bdca51b224ec15f708c10e57adb8a5dfb04a3ca6351e471"
+        },
+        {
+          "key": "timing/sr/alignment-json",
+          "bytes": 13815,
+          "sha256": "12c47044b647eb33ed1fa2770bccddd35f627afb1e4071359b53e30e007cce5c"
+        },
+        {
+          "key": "timing/sr/timeline-json",
+          "bytes": 4753,
+          "sha256": "fb510c1a3d3703d8b611f833377b2db47592c9ccf9cc9b720051ca6b82cc616f"
+        },
+        {
+          "key": "text/sr/translations-json",
+          "bytes": 10904,
+          "sha256": "992a39949d8ad9837fbedd0e7bbe7d63378726657e9d59e794b03095a47862a5"
+        },
+        {
+          "key": "audio/ru/narration-mp3",
+          "bytes": 843484,
+          "sha256": "34afac97061dc2e3180fa658488c13f0bea20f941316e8c63a3f13f01cdbf70b"
+        },
+        {
+          "key": "timing/ru/alignment-json",
+          "bytes": 15825,
+          "sha256": "99f1d3745376adf12d8ffd378cacfb2f87d6321a0cec87d964cf9f69c83ae3fe"
+        },
+        {
+          "key": "timing/ru/timeline-json",
+          "bytes": 5224,
+          "sha256": "bc5caf82b77c391ed157a3e8dcd5e909f0c0f629767a1236c846a6b56741777e"
+        },
+        {
+          "key": "text/ru/translations-json",
+          "bytes": 14022,
+          "sha256": "c521cdebddc41d9b5101673e510a3015daa9c6741953fdf98962a89a84636bdb"
+        },
+        {
+          "key": "audio/ro/narration-mp3",
+          "bytes": 726456,
+          "sha256": "c1c0e33bfabb0db5139d7e536fab34ee2f966216813ebda36a8243c340d57919"
+        },
+        {
+          "key": "timing/ro/alignment-json",
+          "bytes": 13382,
+          "sha256": "83df1f2f3d186e27bc00b9ca4935f733eef21b396b4448384306d33dfb4b8e71"
+        },
+        {
+          "key": "timing/ro/timeline-json",
+          "bytes": 4492,
+          "sha256": "806b7b26cbf5af2f2310e92b250de4276c45a653b214a6861aa1ec9e17c16470"
+        },
+        {
+          "key": "text/ro/translations-json",
+          "bytes": 11053,
+          "sha256": "e8e13956da1264be31e99762257921136144310fab1277fcd6956f9320107cbc"
+        },
+        {
+          "key": "audio/hr/narration-mp3",
+          "bytes": 753623,
+          "sha256": "a996aa62557e92bebbf104edc506525776a912554f3558b0037f8d233f496d24"
+        },
+        {
+          "key": "timing/hr/alignment-json",
+          "bytes": 13169,
+          "sha256": "a3e105055f290a02552e8207291cc012f83b5b7942f05d26136b9f5e8f81a07f"
+        },
+        {
+          "key": "timing/hr/timeline-json",
+          "bytes": 4514,
+          "sha256": "de1f667d895ebffce5a811a8e978194c7af5890b014b0676998bf415f8589b26"
+        },
+        {
+          "key": "text/hr/translations-json",
+          "bytes": 10906,
+          "sha256": "aeb7f2f941116aa405d9c58b866bd5765f4a53616b78ae3f06840c384bc0eede"
+        },
+        {
+          "key": "audio/el/narration-mp3",
+          "bytes": 796255,
+          "sha256": "b35930ee59317397e29ed76c663a90a9fafda310ad5c197a552fbaad47c98cef"
+        },
+        {
+          "key": "timing/el/alignment-json",
+          "bytes": 15076,
+          "sha256": "e9918ec9f5dd5ec5714084c9cdbda37016d6af405f7883591feb9a5526db02e7"
+        },
+        {
+          "key": "timing/el/timeline-json",
+          "bytes": 5260,
+          "sha256": "ca6ecc2871d9be2b2a9da20713f76643bc12d53cc90165f9658792f2c4033d4e"
+        },
+        {
+          "key": "text/el/translations-json",
+          "bytes": 14296,
+          "sha256": "0acb2544dd442cb68163b4055ff63e623ccfaf26600473b67e73a60a86aa2914"
+        },
+        {
+          "key": "audio/zh/narration-mp3",
+          "bytes": 782044,
+          "sha256": "e71c19ce1a774eb1d681be5081614955f232222ceeccd8f7ae3306c90b7e809d"
+        },
+        {
+          "key": "timing/zh/alignment-json",
+          "bytes": 4889,
+          "sha256": "d3f70e5dab03715f7959474b0bd71e43d1861f4d8ddb71d76afa6ca4b3a629cb"
+        },
+        {
+          "key": "timing/zh/timeline-json",
+          "bytes": 4176,
+          "sha256": "e9d46ae45e94b10d87b87301a63cfb2cb0c23d7c2a0890f43e23474ab6b788e8"
+        },
+        {
+          "key": "text/zh/translations-json",
+          "bytes": 10318,
+          "sha256": "2b8c0c4794ca35521dfa08e70252f714a2b83528bf36462c07ea5a3e992674cc"
+        }
+      ],
+      "videos": [
+        {
+          "video_id": "hidrosztatikai-nyomas-en",
+          "language": "en",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 44167,
+          "frames": 1325,
+          "audio_duration_seconds": 41.14576,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "question_read_from_image",
+            "kylo_question": "When you plug in standard SI units (kg/m³, m/s², and m), the resulting pressure comes out in Pascals (Pa), not kilopascals (kPa). How do you convert Pa to kPa?",
+            "kylo_question_sha256": "d8a0a1b59dab3bac8ef780725e92d8270bcc7ce35fdb4bdbb7b5d86a7a086c0f"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-de",
+          "language": "de",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 48333,
+          "frames": 1450,
+          "audio_duration_seconds": 45.325351,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Wenn du die Grundgrößen in SI-Einheiten ($\text{kg/m}^3$, $\text{m/s}^2$ und $\text{m}$) einsetzt, erhältst du das Ergebnis zuerst in Pascal ($\text{Pa}$). Wie viel ist das dann in Kilopascal ($\text{kPa}$)?",
+            "kylo_question_sha256": "21a004dce1270222cd5038a6727f234a65017e339e087ea35643002a1677b177"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-nl",
+          "language": "nl",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 51600,
+          "frames": 1548,
+          "audio_duration_seconds": 48.576145,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Als je standaard SI-eenheden invult (zoals $\\text{kg/m}^3$, $\\text{m/s}^2$ en $\\text{m}$), is de uitkomst van de druk dan direct in $\\text{kPa}$ of in $\\text{Pa}$?",
+            "kylo_question_sha256": "4ffa1f9fc2e8fadfa939f2012c5a42f2583a68917bebf3855d0f5ae7e3766e57"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-fr",
+          "language": "fr",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 50300,
+          "frames": 1509,
+          "audio_duration_seconds": 47.275828,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Lorsque tu multiplies des grandeurs exprimées dans les unités de base du Système International ($\text{kg/m}^3$, $\text{m/s}^2$ et $\text{m}$), quelle unité de pression obtiens-tu directement : des pascals ($\text{Pa}$) ou des kilopascals ($\text{kPa}$) ?",
+            "kylo_question_sha256": "43d587294cd227accf13a4336b58df9b57d86a8fa7690f05840545b99ff00d8f"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-ja",
+          "language": "ja",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 55500,
+          "frames": 1665,
+          "audio_duration_seconds": 52.477098,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "密度を $\\text{kg/m}^3$、重力加速度を $\\text{m/s}^2$、深さを $\\text{m}$ の基本単位のまま計算したときに出てくる圧力の単位は $\\text{Pa}$ かな、それとも $\\text{kPa}$ かな？",
+            "kylo_question_sha256": "ac35662a56894815ce51feba69b5d1b36747bba3b1dfbe47d4d02c9de4e6303f"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-es",
+          "language": "es",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 51167,
+          "frames": 1535,
+          "audio_duration_seconds": 48.158186,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Al multiplicar densidades en $\\text{kg/m}^3$, gravedad en $\\text{m/s}^2$ y profundidad en $\\text{m}$, el resultado se obtiene directamente en pascales ($\\text{Pa}$). Recuerda la relación entre $\\text{Pa}$ y $\\text{kPa}$ para expresar correctamente el valor.",
+            "kylo_question_sha256": "e5a24a22ab4491a487b3fd225bb8988bfaff4727e17e3a5786b9999e4687940a"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-pt",
+          "language": "pt",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 52000,
+          "frames": 1560,
+          "audio_duration_seconds": 48.994104,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Ao multiplicar unidades do Sistema Internacional ($\text{kg/m}^3$, $\text{m/s}^2$ e $\text{m}$), o resultado da pressão sai diretamente em Pascal ($\text{Pa}$). Como podes converter esse valor para quilopascal ($\text{kPa}$), sabendo que $1\\text{ kPa} = 1000\\text{ Pa}$?",
+            "kylo_question_sha256": "8910c0674dbc155f29c04d30a2d994fff1d6c8f12bfd05d8b24b9670e797e96e"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-it",
+          "language": "it",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 58667,
+          "frames": 1760,
+          "audio_duration_seconds": 55.635011,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Fai attenzione all'unità di misura: quando usi le grandezze nel Sistema Internazionale ($\text{kg/m}^3$, $\text{m/s}^2$, $\text{m}$), il risultato ottenuto è in Pascal ($\text{Pa}$) o in kiloPascal ($\text{kPa}$)? Come puoi convertirlo correttamente?",
+            "kylo_question_sha256": "630d1e9aaba148137b9e3af0825437e130d1ba49abcff4efdf5b2525cce5d0f6"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-ko",
+          "language": "ko",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 44633,
+          "frames": 1339,
+          "audio_duration_seconds": 41.610159,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "밀도($\text{kg/m}^3$), 중력가속도($\text{m/s}^2$), 깊이($\text{m}$)를 SI 기본 단위로 곱하면 압력의 기본 단위인 파스칼($\text{Pa}$)이 나와. 구한 값을 $\text{kPa}$로 바꾸려면 어떻게 해야 할까?",
+            "kylo_question_sha256": "0b1b403f8df83d75aee3b440786065bd53677a32b13a0b7f26a6829a96a9fa54"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-pl",
+          "language": "pl",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 49533,
+          "frames": 1486,
+          "audio_duration_seconds": 46.532789,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "W jakiej jednostce otrzymujemy ciśnienie, gdy używamy standardowych jednostek SI? Jak przelicza się tę jednostkę na kilopaskale ($\text{kPa}$)?",
+            "kylo_question_sha256": "0aa468bf78140866abe3fddc8c17e6346ee95e9c886dfb4e542316f991e82bf6"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-no",
+          "language": "no",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 51167,
+          "frames": 1535,
+          "audio_duration_seconds": 48.158186,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Når du bruker SI-enhetene $\\text{kg/m}^3$, $\\text{m/s}^2$ og $\\text{m}$, hva slags enhet for trykk får du da ut som standard? Er det pascal ($\\text{Pa}$) eller kilopascal ($\\text{kPa}$)?",
+            "kylo_question_sha256": "f2d92ad6e71f4a3e0c774b40537d4899deb7204308a97f9f5db5108d5ebf8777"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-sv",
+          "language": "sv",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 51833,
+          "frames": 1555,
+          "audio_duration_seconds": 48.808345,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "När du multiplicerar densiteten i $\\text{kg/m}^3$, tyngdaccelerationen i $\\text{m/s}^2$ och djupet i $\\text{m}$, vilken grundenhet för tryck får du då ut ur formeln innan du gör om till kilo-?",
+            "kylo_question_sha256": "13e2ac4399040857ed6e21fe444457a588112abf59e26e4b0b0f0e389b454679"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-cs",
+          "language": "cs",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 47633,
+          "frames": 1429,
+          "audio_duration_seconds": 44.628753,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Když dosadíš hustotu v $\\text{kg/m}^3$, tíhové zrychlení v $\\text{m/s}^2$ a hloubku v metrech, v jaké základní jednotce ti vyjde tlak? Zkus své číslo správně převést na kilopaskaly ($\\text{kPa}$).",
+            "kylo_question_sha256": "ae9baa0942fc39269a8f45f243f180a56c553b04b91f0dde16ee57a110b57775"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-tr",
+          "language": "tr",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 51467,
+          "frames": 1544,
+          "audio_duration_seconds": 48.436825,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "SI birim sisteminde temel birimleri ($\text{kg/m}^3$, $\text{m/s}^2$, $\text{m}$) birbiriyle çarptığında çıkan sonuç doğrudan Pascal ($\text{Pa}$) cinsindedir. Bulduğun bu değeri $\text{kPa}$ cinsine çevirmek için ne yapman gerekir?",
+            "kylo_question_sha256": "1c63ec21b69438f82d7dd4e2ebf8862ecd562139a627a99a5593152d9d197a89"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-sk",
+          "language": "sk",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 45933,
+          "frames": 1378,
+          "audio_duration_seconds": 42.910476,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Keď dosadíš základné jednotky SI ($\text{kg/m}^3$, $\text{m/s}^2$, $\text{m}$), v akej jednotke ti vyjde tlak? Ako potom túto hodnotu správne prevedieš na kilopascaly ($\text{kPa}$)?",
+            "kylo_question_sha256": "f44c60de444b7807b16bf210f5ce03998159310a9b6b3f26a0c698ed5da8d2e7"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-sl",
+          "language": "sl",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 49233,
+          "frames": 1477,
+          "audio_duration_seconds": 46.20771,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Katera je osnovna enota SI za tlak, ki jo dobiš z množenjem teh enot? Kako to vrednost potem pretvoriš v kilopaskale ($\\text{kPa}$), če želiš?",
+            "kylo_question_sha256": "565b43570062bf270c0bdaa8ef75b1ff258162310220dc1b101a860452969ae2"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-da",
+          "language": "da",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 49233,
+          "frames": 1477,
+          "audio_duration_seconds": 46.20771,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Når du ganger grundlæggende SI-enheder som $\\text{kg/m}^3$, $\\text{m/s}^2$ og $\\text{m}$ sammen, får du resultatet i $\\text{Pa}$ (Pascal) og ikke $\\text{kPa}$. Hvordan ser tallet ud, hvis du omregner de $251.381{,}25\\text{ Pa}$ til $\\text{kPa}$?",
+            "kylo_question_sha256": "5cabc380c081038d0192b91ee4e4a022fbd5ffaccadeb40d87ba48d737574d20"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-fi",
+          "language": "fi",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 61567,
+          "frames": 1847,
+          "audio_duration_seconds": 58.560726,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Kun laskutoimituksessa käytetään perusyksiköitä ($\\text{kg/m}^3$, $\\text{m/s}^2$ ja $\\text{m}$), missä yksikössä saatu paine on suoraan: pascaleina ($\\text{Pa}$) vai kilopascaleina ($\\text{kPa}$)?",
+            "kylo_question_sha256": "0555e29ba930b477afc9975c8f317dfb17e8268d5ad4dc836756400b6b3055aa"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-ar",
+          "language": "ar",
+          "direction": "rtl",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 59333,
+          "frames": 1780,
+          "audio_duration_seconds": 56.33161,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "ما هي وحدة قياس الضغط في النظام الدولي للوحدات (SI) عندما نستخدم هذه الوحدات الأساسية؟ هل الناتج مباشرة يكون بالباسكال (${\\text{Pa}}$) أم بالكيلوباسكال (${\\text{kPa}}$)؟",
+            "kylo_question_sha256": "b6f21ecb355b01fac733869d479868656af7dbc8cc6dd014a788ac7e9d2f1f53"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-hi",
+          "language": "hi",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 49467,
+          "frames": 1484,
+          "audio_duration_seconds": 46.439909,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "सूत्र $P = \\rho g h$ से मिलने वाला मान पास्कल ($\\text{Pa}$) में होता है। सोचिए, पास्कल ($\\text{Pa}$) को किलोपास्कल ($\\text{kPa}$) में बदलने के लिए आपको क्या करना होगा?",
+            "kylo_question_sha256": "29029ccce4b5faf4c1aeef61a87e9141bf2c9be54be16f8bff2c89cadcc73b59"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-sr",
+          "language": "sr",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 52367,
+          "frames": 1571,
+          "audio_duration_seconds": 49.365624,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Kada koristiš osnovne SI jedinice, rezultat dobijaš u paskalima ($\text{Pa}$). Kako taj broj pretvaraš u kilopaskale ($\text{kPa}$)?",
+            "kylo_question_sha256": "89378d4109e4f4bba6cc05906cd4bdd036a4b21a0ecb9f582cd3a240cb5a2267"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-ru",
+          "language": "ru",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 55667,
+          "frames": 1670,
+          "audio_duration_seconds": 52.662857,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Когда мы подставляем плотность в $\\text{кг/м}^3$, ускорение в $\\text{м/с}^2$ и глубину в $\\text{м}$, в каких единицах (СИ) получается давление изначально — в паскалях (Па) или килопаскалях (кПа)?",
+            "kylo_question_sha256": "899f8f4abdd858e792934344909aa518a42e7c2d6b70510a4bef792f2509b26b"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-ro",
+          "language": "ro",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 48333,
+          "frames": 1450,
+          "audio_duration_seconds": 45.325351,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Când înmulțești densitatea în $\\text{kg/m}^3$, accelerația gravitațională în $\\text{m/s}^2$ și adâncimea în $\\text{m}$, rezultatul se obține în Pascali ($\\text{Pa}$), nu în kilopascali. Cum se transformă această valoare în $\\text{kPa}$?",
+            "kylo_question_sha256": "ef6d36069e226c9a9fa8e14649b3763b59181e01d655ba20d9a3754d54210352"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-hr",
+          "language": "hr",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 50067,
+          "frames": 1502,
+          "audio_duration_seconds": 47.043628,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Kada množiš osnovne SI jedinice, rezultat za tlak dobivaš u paskalima ($\text{Pa}$), a ne u kilopaskalima ($\text{kPa}$). Kako taj broj izgleda pretvoren u $\text{kPa}$?",
+            "kylo_question_sha256": "fbf9239261bd18a2f7986050915f08960f08e7402a4e7e73efad796ec86eee8b"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-el",
+          "language": "el",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 52700,
+          "frames": 1581,
+          "audio_duration_seconds": 49.690703,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "Όταν πολλαπλασιάζεις μονάδες του SI (δηλαδή $\\text{kg/m}^3$, $\\text{m/s}^2$ και $\\text{m}$), η πίεση προκύπτει αρχικά σε $\\text{Pa}$ και όχι σε $\\text{kPa}$. Πώς μετατρέπονται τα $\\text{Pa}$ σε $\\text{kPa}$;",
+            "kylo_question_sha256": "a7c3d9ce3e4f41526f7f60b8906fd338cef13162173ffe01f72f487bddac25b4"
+          }
+        },
+        {
+          "video_id": "hidrosztatikai-nyomas-zh",
+          "language": "zh",
+          "direction": "ltr",
+          "topic": "hidrosztatikai-nyomas",
+          "scene": "school-situation-hidrosztatikai-nyomas-i18n-v1",
+          "width": 1080,
+          "height": 1920,
+          "duration_ms": 51833,
+          "frames": 1555,
+          "audio_duration_seconds": 48.808345,
+          "screen": {
+            "index_sha256": "fbb1fc548ec19a43e6eeb655139c24d9e36034655861f12bcaf1b54f5f96537e",
+            "screen_topic": "04_hidrosztatikai_nyomas",
+            "origin": "machine_report",
+            "kylo_question": "回想一下，直接相乘得到的标准单位是帕斯卡（$\\text{Pa}$）还是千帕（$\\text{kPa}$）？它们之间应该如何换算呢？",
+            "kylo_question_sha256": "437667db8e48522e7792e622467c564a8dc02ebad55809100f8c04612fe81d33"
+          }
+        }
+      ]
+    }
+  ],
+  "order": [
+    "upload+readback",
+    "register 4 recipes",
+    "aggregate preflight 104 inputs + ACK",
+    "single trial: tortes-egyenlet/en",
+    "owner review",
+    "series"
+  ],
+  "trial": {
+    "recipe_id": "school-situation-tortes-egyenlet-i18n",
+    "video_id": "tortes-egyenlet-en"
+  },
+  "start_series": false,
+  "publish": false,
+  "tts_calls": 0,
+  "render_started": false,
+  "renderer_installed": false
+}
