@@ -24,22 +24,40 @@ def video(topic):
 
 class SchoolSituationsV2(unittest.TestCase):
     def test_three_ready_trials_validate_and_route_to_v2(self):
-        self.assertEqual(sc.READY, ("tortes-egyenlet", "analizis-zh", "hidrosztatikai-nyomas"))
+        self.assertEqual(sc.READY, sc.TOPICS)
         for t in sc.READY:
             r = sc.template(t)
             self.assertEqual((r["version"], r["renderer"]), ("v2", "school-situations-hu-v2"))
             self.assertEqual(sc.diagnose(r), [])
             validate_recipe(r)
 
-    def test_trig_pending_owner_audio(self):
-        r = v1.template("trigonometria")
-        r.update(version="v2", renderer=sc.RENDERER)
-        self.assertIn("school_v2_audio_pending_owner_review", [e["code"] for e in sc.diagnose(r)])
-        with self.assertRaisesRegex(ValueError, "school_trial_invalid"):
-            validate_command({"operation": "trial", "payload": {"recipe_id": sc.recipe_id("trigonometria"), "version": "v2"}})
+    def test_trig_ready_from_pinned_addendum_only(self):
+        r = sc.template("trigonometria")
+        self.assertEqual(sc.diagnose(r), [])
+        self.assertEqual(r["files"][0], {"key": "audio/narration-wav", "bytes": 3088524,
+            "sha256": "e0beff6aa75d3b9b02d73a6a0a7305ab843fd0f6a9fe51e44badbef8f6105d2b"})
+        self.assertEqual(r["videos"][0]["timeline"]["owner_approval"]["approved_at"], "2026-12-01T12:26:00Z")
+        self.assertIs(r["videos"][0]["timeline"]["owner_approval"]["publish"], False)
+        validate_recipe(r)
+        # A trial for trig still needs the completed törtes trial first (state gate unchanged).
+        self.assertEqual(sc.FIRST_TRIAL, "tortes-egyenlet")
+
+    def test_trig_overlay_mounts_only_for_exact_trig_recipe(self):
+        import school2_trig_runtime as rt
+        entry = {"reviewed": True, "scenes": sc.SCENES, "image": "sha256:" + "0" * 64}
+        self.assertEqual(rt.validator_mounts(sc.template("tortes-egyenlet"), entry), [])
+        self.assertEqual(rt.validator_mounts(v1.template("trigonometria"), entry), [])
+        with self.assertRaisesRegex(ValueError, "school_trig_overlay_review_required"):
+            rt.validator_mounts(sc.template("trigonometria"), {**entry, "reviewed": False})
+        self.assertEqual(rt.VALIDATOR_SHA256, hashlib.sha256((HERE / "school_situations_v2.py").read_bytes()).hexdigest())
+        self.assertEqual(rt.OVERLAYS["school-situations-v2-trig-approved.json"][1], sc.TRIG_ADDENDUM_SHA256)
 
     def test_audio_and_timing_identical_to_v1(self):
         for t in sc.READY:
+            if t == "trigonometria":
+                # Owner-approved re-recorded trig audio replaces the rejected v1 audio (2026-12-01).
+                self.assertNotEqual(sc.APPROVED["topics"][t]["files"][0]["sha256"], v1.APPROVED["topics"][t]["files"][0]["sha256"])
+                continue
             self.assertEqual(sc.APPROVED["topics"][t]["files"], v1.APPROVED["topics"][t]["files"])
             self.assertEqual(sc.APPROVED["topics"][t]["timeline"], v1.APPROVED["topics"][t]["timeline"])
 
@@ -97,14 +115,18 @@ class SchoolSituationsV2(unittest.TestCase):
                 self.assertEqual(sc.APPROVED["screenshots_sha256"][s["source"]], s["source_sha256"])
 
     def test_renderer_copies_sums_and_wiring(self):
-        for name in ("school_situations_v2.py", "school_situations_v2_media.py", "school-situations-v2-approved.json"):
+        for name in ("school_situations_v2_media.py", "school-situations-v2-approved.json"):
             self.assertEqual((HERE / name).read_bytes(), (HERE / "school-situations-v2-renderer/validation" / name).read_bytes())
+        # The reviewed image keeps its original validator; trig uses the pinned read-only overlay.
+        self.assertEqual(hashlib.sha256((HERE / "school-situations-v2-renderer/validation/school_situations_v2.py").read_bytes()).hexdigest(),
+            "07b2a39dea5ebfbc326ce275fc5dc29be9e73be947b73c5b9b39d6a0a862f5b8")
         for line in (HERE / "school-situations-v2-renderer/SHA256SUMS").read_text().splitlines():
             digest, name = line.split("  ", 1)
             self.assertEqual(hashlib.sha256((HERE / "school-situations-v2-renderer" / name).read_bytes()).hexdigest(), digest, name)
         self.assertIn('ALLOWED_EXTRA["school-situations-hu-v2"]', (HERE / "activate-manager.sh").read_text())
         for script in ("install.sh", "activate-manager.sh"):
-            for name in ("school_situations_v2.py", "school_situations_v2_media.py", "school_situations_v2_preflight.py", "school-situations-v2-approved.json"):
+            for name in ("school_situations_v2.py", "school_situations_v2_media.py", "school_situations_v2_preflight.py", "school-situations-v2-approved.json",
+                    "school-situations-v2-trig-approved.json", "school2_trig_runtime.py"):
                 self.assertIn(name, (HERE / script).read_text())
 
     def test_v1_files_untouched(self):

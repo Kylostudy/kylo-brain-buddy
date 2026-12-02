@@ -330,7 +330,9 @@ class Runner:
             from piggy_v2_runtime import validator_mounts
             from exam_sim_caption import caption_mounts
             from seven_audio_runtime import audio_mounts
-            validation_mounts = validator_mounts(manifest, renderer) + caption_mounts(manifest, renderer) + audio_mounts(manifest, renderer)
+            from school2_trig_runtime import validator_mounts as school_trig_mounts
+            validation_mounts = (validator_mounts(manifest, renderer) + caption_mounts(manifest, renderer) + audio_mounts(manifest, renderer)
+                + school_trig_mounts(manifest, renderer))
             docker_command = ["/usr/bin/docker", "run", "--rm", "--name", "kylo-video-factory-render",
                 "--network", "none", "--cpus", str(self.config["cpus"]), "--memory", self.config["memory"],
                 "--memory-swap", self.config["memory"], "--pids-limit", "256", "--read-only", "--cap-drop", "ALL",

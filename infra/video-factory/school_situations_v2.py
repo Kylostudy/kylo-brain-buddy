@@ -1,7 +1,7 @@
 """Additive v2 contract for the Hungarian school-situation trials (readable phone crops, clean gold outro).
 
 v1 (school_situations.py), its image, recipes and archived receipts stay immutable.
-Trigonometria has no v2 recipe until the owner approves its re-recorded narration.
+Trigonometria gets its v2 recipe only from the separate pinned owner-approved addendum.
 
 Törtes egyenlet, trigonometria, analízis ZH and hidrosztatikai nyomás.
 Approved MP3/WAV/alignment/timeline bytes and the cropped real-screen assets are
@@ -18,6 +18,24 @@ RENDERER = "school-situations-hu-v2"
 CONTRACT_ID = "kylo-school-situations-hu-v2"
 APPROVED_PATH = Path(__file__).parent / "school-situations-v2-approved.json"
 APPROVED = json.loads(APPROVED_PATH.read_text())
+# Separate checksum-pinned trig addendum (owner-approved re-recorded audio, 2026-12-01); the
+# v2 approved JSON above stays byte-identical. Without the exact addendum trig stays pending.
+TRIG_ADDENDUM_PATH = Path(__file__).parent / "school-situations-v2-trig-approved.json"
+TRIG_ADDENDUM_SHA256 = "13b0aafef966f5518b17b55737d41d70aa953189b68e06408c24142f8910538c"
+TRIG_ADDENDUM = None
+if TRIG_ADDENDUM_PATH.is_file():
+    if hashlib.sha256(TRIG_ADDENDUM_PATH.read_bytes()).hexdigest() == TRIG_ADDENDUM_SHA256:
+        TRIG_ADDENDUM = json.loads(TRIG_ADDENDUM_PATH.read_text())
+        _trig = APPROVED["topics"]["trigonometria"]
+        if (TRIG_ADDENDUM.get("base_approved_inputs_sha256") == hashlib.sha256(APPROVED_PATH.read_bytes()).hexdigest()
+                and TRIG_ADDENDUM.get("topic") == "trigonometria"):
+            _trig.pop("pending", None)
+            _trig["files"] = TRIG_ADDENDUM["files"]
+            _trig["timeline"] = TRIG_ADDENDUM["timeline"]
+        else:
+            _trig["pending"] = {"code": "school_v2_trig_addendum_mismatch"}
+    else:
+        APPROVED["topics"]["trigonometria"]["pending"] = {"code": "school_v2_trig_addendum_mismatch"}
 TOPICS = ("tortes-egyenlet", "trigonometria", "analizis-zh", "hidrosztatikai-nyomas")
 FIRST_TRIAL = "tortes-egyenlet"
 SCENES = ["school-situation-%s-hu-v2" % t for t in TOPICS]
@@ -179,6 +197,7 @@ def contract_export():
     pending = {t: APPROVED["topics"][t]["pending"] for t in TOPICS if t not in READY}
     return {"contract_id": CONTRACT_ID, "schema_version": 1, "renderer": RENDERER, "scenes": SCENES, "topics": list(TOPICS),
         "approved_inputs_sha256": hashlib.sha256(APPROVED_PATH.read_bytes()).hexdigest(),
+        "trig_addendum_sha256": TRIG_ADDENDUM_SHA256 if TRIG_ADDENDUM else None,
         "contract_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "recipes": [template(t) for t in READY], "pending_topics": pending, "languages": ["hu"], "versions": [VERSION],
         "operations": ["register_recipe", "trial", "status", "preview", "pause", "resume", "retry"],

@@ -32,7 +32,7 @@ for file in contract.py piggy.py piggy_i18n.py piggy_v2_runtime.py exam_simulato
   fi
 done
 CONFIG_BEFORE="$(sha256sum "$ETC/config.json" | cut -d' ' -f1)"
-for file in exam_situations_i18n.py exam_situations_i18n_media.py exam_situations_i18n_preflight.py exam_situations_i18n_state.py exam-situations-i18n-approved.json exam_situations.py exam_situations_media.py exam_situations_preflight.py exam-situations-approved.json school_situations.py school_situations_media.py school_situations_preflight.py school-situations-approved.json school_situations_v2.py school_situations_v2_media.py school_situations_v2_preflight.py school-situations-v2-approved.json seven_series.py seven_series_media.py seven_series_preflight.py seven_series_state.py monitoring.py failure_report.py renderer_error_codes.json renderer_error_codes_v2.json; do
+for file in exam_situations_i18n.py exam_situations_i18n_media.py exam_situations_i18n_preflight.py exam_situations_i18n_state.py exam-situations-i18n-approved.json exam_situations.py exam_situations_media.py exam_situations_preflight.py exam-situations-approved.json school_situations.py school_situations_media.py school_situations_preflight.py school-situations-approved.json school_situations_v2.py school_situations_v2_media.py school_situations_v2_preflight.py school-situations-v2-approved.json school-situations-v2-trig-approved.json school2_trig_runtime.py seven_series.py seven_series_media.py seven_series_preflight.py seven_series_state.py monitoring.py failure_report.py renderer_error_codes.json renderer_error_codes_v2.json; do
   if [ -e "$REL/$file" ]; then
     cmp -s "$SRC/$file" "$REL/$file" || exit 3
   else

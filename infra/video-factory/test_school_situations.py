@@ -56,7 +56,7 @@ class SchoolSituations(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "trial_only_recipe"):
             validate_command({"operation": "start_series", "payload": {"recipe_id": sc.recipe_id("trigonometria"), "version": "v1"}})
         with self.assertRaisesRegex(ValueError, "school_trial_invalid"):
-            validate_command({"operation": "trial", "payload": {"recipe_id": sc.recipe_id("trigonometria"), "version": "v2"}})
+            validate_command({"operation": "trial", "payload": {"recipe_id": sc.recipe_id("trigonometria"), "version": "v3"}})
         self.assertEqual(sc.FIRST_TRIAL, "tortes-egyenlet")
         self.assertIn("school_first_trial_required", (HERE / "state.py").read_text())
 

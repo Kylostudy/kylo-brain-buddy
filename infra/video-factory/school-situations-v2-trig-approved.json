@@ -1,0 +1,172 @@
+{
+ "contract_id": "kylo-school-situations-hu-v2-trig",
+ "topic": "trigonometria",
+ "scope": "single_hu_trial",
+ "base_approved_inputs_sha256": "029ba75cf4ad93fd767aebd3b504963b73cec3c659734e47149209ff0601d250",
+ "source_package_sha256": "eca87e01569f4cd1e2ee1ef3ad7ad1da8329a5ef522203bd65b713015d4f69cb",
+ "source_timeline_sha256": "e1183f2ae3b90d0a4aaebb05945ffe82ee735944fa1e332ff1c2580aeba7e542",
+ "owner_audio_approval_sha256": "ebf33357394e67316e4a7e25a8006dab8cd03f47b8001b3b9c3de7698107a8f0",
+ "owner_approved_at": "2026-12-01T12:26:00Z",
+ "replaces_pending_audio_sha256": "ef850d9d177ba4bf49f8999c645320c69c95c2920d794f7286d31d9b60f3ce54",
+ "files": [
+  {
+   "key": "audio/narration-wav",
+   "bytes": 3088524,
+   "sha256": "e0beff6aa75d3b9b02d73a6a0a7305ab843fd0f6a9fe51e44badbef8f6105d2b"
+  },
+  {
+   "key": "timing/alignment-json",
+   "bytes": 17136,
+   "sha256": "55fdbb8f45fc917734a65f24b64c5da2890193c97020596a07519a61396fa495"
+  },
+  {
+   "key": "timing/timeline-json",
+   "bytes": 2949,
+   "sha256": "e99781e0131a51f57063e0e30d677f082d46036c58c7a3d6989bd322eb9c9933"
+  }
+ ],
+ "timeline": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "sceneFrames": [
+   189,
+   157,
+   468,
+   327
+  ],
+  "duration_ms": 38033,
+  "timing": [
+   {
+    "start_ms": 0,
+    "end_ms": 6300
+   },
+   {
+    "start_ms": 6300,
+    "end_ms": 11533
+   },
+   {
+    "start_ms": 11533,
+    "end_ms": 27133
+   },
+   {
+    "start_ms": 27133,
+    "end_ms": 38033
+   }
+  ],
+  "outro": {
+   "gold_start_frame": 814,
+   "black_start_frame": 1081,
+   "end_frame": 1141
+  },
+  "audio_policy": {
+   "playback_rate": 1,
+   "start_ms": 0,
+   "trim": false,
+   "regenerate": false,
+   "speed_filters": []
+  },
+  "subtitles": [
+   {
+    "start_ms": 0,
+    "end_ms": 3808,
+    "text": "Trigonometrikus egyenlet az érettségin. Megvan a pí"
+   },
+   {
+    "start_ms": 3878,
+    "end_ms": 5364,
+    "text": "per hat, és kész?"
+   },
+   {
+    "start_ms": 6316,
+    "end_ms": 10112,
+    "text": "Még nem. Két dolog szokott lemaradni: a másik szög"
+   },
+   {
+    "start_ms": 10194,
+    "end_ms": 11320,
+    "text": "és a periódus."
+   },
+   {
+    "start_ms": 11564,
+    "end_ms": 14082,
+    "text": "A Kylo észreveszi, hogy hiányos a válaszod, és"
+   },
+   {
+    "start_ms": 14164,
+    "end_ms": 17450,
+    "text": "rákérdez: melyik másik síknegyedben pozitív még a"
+   },
+   {
+    "start_ms": 17496,
+    "end_ms": 20166,
+    "text": "szinusz? És mit kell hozzáadni, hogy minden"
+   },
+   {
+    "start_ms": 20224,
+    "end_ms": 24567,
+    "text": "megoldást megkapj? Így te magad találod meg az öt pí"
+   },
+   {
+    "start_ms": 24625,
+    "end_ms": 26541,
+    "text": "per hatot és a periódust is."
+   },
+   {
+    "start_ms": 27145,
+    "end_ms": 29896,
+    "text": "Próbáld ki tizennégy napig ingyen a kylo.study"
+   },
+   {
+    "start_ms": 29954,
+    "end_ms": 32752,
+    "text": "oldalon! Melyik témakörtől félsz a legjobban az"
+   },
+   {
+    "start_ms": 32810,
+    "end_ms": 35016,
+    "text": "érettségin? Írd meg kommentben!"
+   }
+  ],
+  "safe_zone": {
+   "left": 65,
+   "right": 950,
+   "top": 231,
+   "bottom": 1459
+  },
+  "task_region": {
+   "left": 85,
+   "right": 930,
+   "top": 400,
+   "bottom": 1120
+  },
+  "caption_region": {
+   "left": 85,
+   "right": 930,
+   "top": 1170,
+   "bottom": 1400
+  },
+  "protected_windows_ms": [
+   {
+    "start_ms": 0,
+    "end_ms": 38033
+   }
+  ],
+  "topic": "trigonometria",
+  "language": "hu",
+  "source_draft_only": true,
+  "audio_filename": "narration.wav",
+  "audio_sha256": "e0beff6aa75d3b9b02d73a6a0a7305ab843fd0f6a9fe51e44badbef8f6105d2b",
+  "audio_bytes": 3088524,
+  "audio_duration_seconds": 35.016395,
+  "owner_approval": {
+   "approved_audio_sha256": "e0beff6aa75d3b9b02d73a6a0a7305ab843fd0f6a9fe51e44badbef8f6105d2b",
+   "approved_at": "2026-12-01T12:26:00Z",
+   "scope": "single_hu_trial_per_topic",
+   "publish": false
+  }
+ },
+ "render_started": false,
+ "publish": false,
+ "tts_calls": 0
+}
