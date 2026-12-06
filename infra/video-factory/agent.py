@@ -597,6 +597,8 @@ def main():
                         reason = str(e)
                     except ValueError:
                         reason = "invalid_missing_file_detail"
+                elif isinstance(e, ValueError) and str(e).split(":", 1)[0] in {"fep_recipe_invalid", "sci_recipe_invalid", "exi_recipe_invalid"}:
+                    reason = str(e).split(":", 1)[0]
                 elif isinstance(e, ValueError) and str(e).replace("_", "").isalnum() and len(str(e)) < 60:
                     reason = str(e)
                 else:

@@ -34,8 +34,31 @@ def validate_recipe(raw):
     return legacy(raw)
 
 
+def _same_json_value(value, expected):
+    """JSON equality where 5 and 5.0 are one number (JS senders drop .0); bools stay distinct."""
+    if isinstance(expected, bool) or isinstance(value, bool):
+        return type(value) is type(expected) and value == expected
+    if isinstance(expected, (int, float)) and isinstance(value, (int, float)):
+        return value == expected
+    if isinstance(expected, dict):
+        return isinstance(value, dict) and set(value) == set(expected) and all(_same_json_value(value[k], expected[k]) for k in expected)
+    if isinstance(expected, list):
+        return isinstance(value, list) and len(value) == len(expected) and all(_same_json_value(a, b) for a, b in zip(value, expected))
+    return type(value) is type(expected) and value == expected
+
+
+def canonical_poster_registration(raw):
+    """Swap a numerically identical poster recipe for the exact pinned contract copy, in place."""
+    if isinstance(raw, dict) and raw.get('operation') == 'register_recipe' and isinstance(raw.get('payload'), dict):
+        exact = posters.RECIPES.get(raw['payload'].get('recipe_id'))
+        if exact is not None and _same_json_value(raw['payload'], exact):
+            raw['payload'] = posters.template(int(exact['recipe_id'][-2:]))
+    return raw
+
+
 def validate_command(raw):
     from contract import keys
+    canonical_poster_registration(raw)
     if isinstance(raw, dict) and (posters.targeted(raw.get('payload')) or (raw.get('operation') == 'self_check' and isinstance(raw.get('payload'), dict) and raw['payload'].get('contract_id') == posters.CONTRACT_ID)):
         return posters.validate_command(raw)
     if isinstance(raw, dict) and (sci.targeted(raw.get('payload')) or (raw.get('operation') == 'self_check' and isinstance(raw.get('payload'), dict) and raw['payload'].get('contract_id') == sci.CONTRACT_ID)):

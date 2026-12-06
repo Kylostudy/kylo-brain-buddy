@@ -123,3 +123,22 @@ class FrameTests(unittest.TestCase):
 
 
 if __name__ == "__main__": unittest.main()
+
+
+class JsSenderRegistrationTests(unittest.TestCase):
+    def test_js_whole_number_floats_register_as_exact_contract_copy(self):
+        import copy, uuid, recipe_runtime
+        import free_exam_posters as fep
+        for exact in fep.CONTRACT["recipes"]:
+            sent = json.loads(json.dumps(exact).replace(".0,", ",").replace(".0}", "}"))
+            cmd = {"schema_version": 1, "delivery_id": str(uuid.uuid4()), "operation": "register_recipe", "payload": sent}
+            recipe_runtime.validate_command(cmd)
+            self.assertEqual(json.dumps(cmd["payload"], sort_keys=True), json.dumps(exact, sort_keys=True))
+
+    def test_changed_value_still_rejected(self):
+        import copy, uuid, recipe_runtime
+        import free_exam_posters as fep
+        bad = copy.deepcopy(fep.CONTRACT["recipes"][0])
+        bad["videos"][0]["scenes"][0]["audio_duration_seconds"] += 0.5
+        with self.assertRaises(ValueError):
+            recipe_runtime.validate_command({"schema_version": 1, "delivery_id": str(uuid.uuid4()), "operation": "register_recipe", "payload": bad})
