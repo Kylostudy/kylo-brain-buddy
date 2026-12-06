@@ -124,6 +124,9 @@ def tight_cut(path, video):
                     "[0:a]atrim=start=%.9f:end=%.9f,asetpts=PTS-STARTPTS[a%d]" % (a / es.FPS, b / es.FPS, i)]
     filters.append("".join("[v%d][a%d]" % (i, i) for i in range(len(keep))) + "concat=n=%d:v=1:a=1[v][a]" % len(keep))
     out = Path(path).with_name(Path(path).stem + ".cut.mp4")
+    # ffmpeg >= 6 exits 0 with -n without overwriting, so a leftover cut from an earlier attempt would be reused.
+    if out.exists() or out.is_symlink():
+        out.unlink()
     subprocess.run(["/usr/bin/ffmpeg", "-nostdin", "-v", "error", "-n", "-i", str(path), "-filter_complex", ";".join(filters),
                     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-r", "30",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True, capture_output=True, timeout=1800)
