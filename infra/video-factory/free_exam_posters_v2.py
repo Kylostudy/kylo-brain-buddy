@@ -12,7 +12,7 @@ CONTRACT_ID = "kylo-free-exam-posters-20261207-v2"
 VERSION = "v2"
 HERE = Path(__file__).parent
 CONTRACT_PATH = HERE / "free-exam-posters-v2-contract.json"
-CONTRACT_SHA256 = "65203b1c402fe163a8e9055937e185f99e125cdc419f1bf76d0e0a0785c7b83c"
+CONTRACT_SHA256 = "047ce2febe270fd0a4274f1a0a681d3e800b61efeee627258c4dd76dc45f5bcc"
 if hashlib.sha256(CONTRACT_PATH.read_bytes()).hexdigest() != CONTRACT_SHA256:
     raise RuntimeError("fep_contract_checksum")
 CONTRACT = json.loads(CONTRACT_PATH.read_text())

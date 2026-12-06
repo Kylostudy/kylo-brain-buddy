@@ -190,7 +190,7 @@
           "official_exam_score": false,
           "publish": false,
           "overlay_human_reviewed": false,
-          "brand_slogan": "AI magántanárod",
+          "brand_slogan": "az AI magántanárod",
           "poster_identity": "hu"
         }
       ],
@@ -253,7 +253,7 @@
       780,
       110
     ],
-    "brand_slogan": "AI magántanárod",
+    "brand_slogan": "az AI magántanárod",
     "identity_source_sha256": "739d84c554a7d6ec3f8337b77454109288506c371871dfd67b40e07c49f27bbb"
   },
   "campaign_followup": {
