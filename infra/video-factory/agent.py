@@ -209,6 +209,28 @@ def record_failure(config, job, code, detail):
         print("render failure record unavailable (%s)" % type(e).__name__, flush=True)
 
 
+def poster_reference(media, recipe_root, video, scratch):
+    """Build each poster video's waveform reference in its own fresh directory.
+
+    ffmpeg >= 6 exits 0 without overwriting an existing output when -y/-n are
+    absent, so the shared job-level reference path silently reused the previous
+    video's (longer) reference and reported fep_audio_truncated.
+    """
+    import array
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="kylo-poster-ref-", dir=scratch) as directory:
+        path = Path(directory) / "reference.s16le"
+        media.audio_graph([safe_path(recipe_root, s["audio"]) for s in video["scenes"]], [s["frames"] for s in video["scenes"]], path)
+        if not path.is_file() or path.is_symlink():
+            raise ValueError("fep_reference_length")
+        reference = array.array("h")
+        reference.frombytes(path.read_bytes())
+    # Every clip is padded to its scene, so the reference is exactly the video's frame time at 48 kHz.
+    if len(reference) != sum(s["frames"] for s in video["scenes"]) * 1600 or len(reference) != video["frames"] * 1600:
+        raise ValueError("fep_reference_length")
+    return reference
+
+
 def render_process(command, image, started, *, scratch_root, timeout=7200):
     """Observe the approved live container, not merely a successful Docker client spawn."""
     import re
@@ -461,17 +483,21 @@ class Runner:
             media_receipt = verify_video(checked, video)
             import seven_stories
             if is_poster_week_v4:
-                from free_exam_posters_v4_media import verify as verify_poster_week_v4
-                media_receipt["free_exam_poster_v4"] = verify_poster_week_v4(checked, recipe_root, work / "layout.jsonl", video)
+                import free_exam_posters_v4_media as poster_media_v4
+                media_receipt["free_exam_poster_v4"] = poster_media_v4.verify(checked, recipe_root, work / "layout.jsonl", video,
+                    reference_pcm=poster_reference(poster_media_v4, recipe_root, video, work.parent))
             elif is_poster_week_v3:
-                from free_exam_posters_v3_media import verify as verify_poster_week_v3
-                media_receipt["free_exam_poster_v3"] = verify_poster_week_v3(checked, recipe_root, work / "layout.jsonl", video)
+                import free_exam_posters_v3_media as poster_media_v3
+                media_receipt["free_exam_poster_v3"] = poster_media_v3.verify(checked, recipe_root, work / "layout.jsonl", video,
+                    reference_pcm=poster_reference(poster_media_v3, recipe_root, video, work.parent))
             elif is_poster_week_v2:
-                from free_exam_posters_v2_media import verify as verify_poster_week_v2
-                media_receipt["free_exam_poster_v2"] = verify_poster_week_v2(checked, recipe_root, work / "layout.jsonl", video)
+                import free_exam_posters_v2_media as poster_media_v2
+                media_receipt["free_exam_poster_v2"] = poster_media_v2.verify(checked, recipe_root, work / "layout.jsonl", video,
+                    reference_pcm=poster_reference(poster_media_v2, recipe_root, video, work.parent))
             elif is_poster_week:
-                from free_exam_posters_media import verify as verify_poster_week
-                media_receipt['free_exam_poster'] = verify_poster_week(checked, recipe_root, work / 'layout.jsonl', video)
+                import free_exam_posters_media as poster_media_v1
+                media_receipt['free_exam_poster'] = poster_media_v1.verify(checked, recipe_root, work / 'layout.jsonl', video,
+                    reference_pcm=poster_reference(poster_media_v1, recipe_root, video, work.parent))
             elif is_series:
                 from seven_series_media import verify as verify_series
                 media_receipt["seven_stories"] = verify_series(checked, safe_path(recipe_root, video["audio"]["vo"]), work / "layout.jsonl", video)

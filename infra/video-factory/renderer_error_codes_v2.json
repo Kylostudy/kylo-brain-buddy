@@ -78,6 +78,7 @@
   "fep_recipe_hash",
   "fep_recipe_invalid",
   "fep_recipe_missing",
+  "fep_reference_length",
   "fep_region_violation",
   "fep_render_input_check_failed",
   "fep_renderer_binding",
