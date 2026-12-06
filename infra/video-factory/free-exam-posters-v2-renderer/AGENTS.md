@@ -1,0 +1,5 @@
+- Additive v2 trial-only renderer: v1 contracts, inputs, images, receipts and archives remain immutable.
+- Only the exact Hungarian IELTS v2 recipe validates; the full 189-video campaign requires a separate pinned contract, new image-bound preflight and owner approval.
+- Display only pinned campaign text, standalone exam title, domain and the exact non-phonetic local slogan; never import old identity samples.
+- Local checksum-pinned Playfair Display and Archivo fonts load before every-frame measurements. Host QA rechecks font evidence, safe bounds, collisions and x=540 domain/slogan boxes.
+- Audio graph, narration clips, timing and full waveform verification stay unchanged. Installation never starts a trial.

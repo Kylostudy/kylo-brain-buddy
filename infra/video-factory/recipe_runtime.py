@@ -9,9 +9,12 @@ import school_situations as school
 import school_situations_v2 as school2
 import school_situations_i18n as sci
 import free_exam_posters as posters
+import free_exam_posters_v2 as posters_v2
 
 
 def validate_recipe(raw):
+    if posters_v2.targeted(raw):
+        return posters_v2.validate(raw)
     if posters.targeted(raw):
         return posters.validate(raw)
     if sci.targeted(raw):
@@ -50,15 +53,18 @@ def _same_json_value(value, expected):
 def canonical_poster_registration(raw):
     """Swap a numerically identical poster recipe for the exact pinned contract copy, in place."""
     if isinstance(raw, dict) and raw.get('operation') == 'register_recipe' and isinstance(raw.get('payload'), dict):
-        exact = posters.RECIPES.get(raw['payload'].get('recipe_id'))
+        module = posters_v2 if posters_v2.targeted(raw['payload']) else posters
+        exact = module.RECIPES.get(raw['payload'].get('recipe_id'))
         if exact is not None and _same_json_value(raw['payload'], exact):
-            raw['payload'] = posters.template(int(exact['recipe_id'][-2:]))
+            raw['payload'] = module.template(exact['day_index'])
     return raw
 
 
 def validate_command(raw):
     from contract import keys
     canonical_poster_registration(raw)
+    if isinstance(raw, dict) and (posters_v2.targeted(raw.get("payload")) or (raw.get("operation") == "self_check" and isinstance(raw.get("payload"), dict) and raw["payload"].get("contract_id") == posters_v2.CONTRACT_ID)):
+        return posters_v2.validate_command(raw)
     if isinstance(raw, dict) and (posters.targeted(raw.get('payload')) or (raw.get('operation') == 'self_check' and isinstance(raw.get('payload'), dict) and raw['payload'].get('contract_id') == posters.CONTRACT_ID)):
         return posters.validate_command(raw)
     if isinstance(raw, dict) and (sci.targeted(raw.get('payload')) or (raw.get('operation') == 'self_check' and isinstance(raw.get('payload'), dict) and raw['payload'].get('contract_id') == sci.CONTRACT_ID)):

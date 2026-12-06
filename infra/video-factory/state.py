@@ -33,6 +33,8 @@ class State:
             school_i18n_tables(db)
             from free_exam_posters_state import tables as poster_week_tables
             poster_week_tables(db)
+            from free_exam_posters_v2_state import tables as poster_week_v2_tables
+            poster_week_v2_tables(db)
             from monitoring import tables as monitor_tables
             monitor_tables(db)
 
@@ -78,6 +80,9 @@ class State:
                 result = {"status": "registered", "recipe_sha256": digest(p)}
             elif op == "self_check":
                 result = {"status": "self_check_requested", "contract_id": p["contract_id"]}
+            elif op in {'trial','start_series'} and __import__('free_exam_posters_v2').targeted(p):
+                from free_exam_posters_v2_state import start as poster_week_v2_start
+                result = poster_week_v2_start(self, db, p, 'trial' if op == 'trial' else 'series')
             elif op in {'trial','start_series'} and __import__('free_exam_posters').targeted(p):
                 from free_exam_posters_state import start as poster_week_start
                 result = poster_week_start(self, db, p, 'trial' if op == 'trial' else 'series')

@@ -1,0 +1,351 @@
+{
+  "source_project": "Logic",
+  "source_commit": "5d293f20",
+  "source_file": "src/data/posterIdentities.ts",
+  "source_sha256": "119d41c09891429200a6390d0b11b731300ed20e889d374fff7423335fec5444",
+  "identities": {
+    "de": {
+      "title": "Deutsch — „Bauhaus Editorial”",
+      "theme": {
+        "ink": "#131313",
+        "paper": "#F1EFEA",
+        "muted": "#9C9A94",
+        "accent": "#D0332B",
+        "line": "rgba(241,239,234,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "ja": {
+      "title": "日本語 — „Tokyo Precision”",
+      "theme": {
+        "ink": "#11100F",
+        "paper": "#F3EFE7",
+        "muted": "#AAA49A",
+        "accent": "#D84B32",
+        "line": "rgba(243,239,231,0.18)",
+        "serif": "'Noto Serif JP', serif",
+        "sans": "'Noto Sans JP', sans-serif",
+        "verticalKicker": true,
+        "plusGlyph": "＋"
+      }
+    },
+    "nl": {
+      "title": "Nederlands — „Amsterdam Grid”",
+      "theme": {
+        "ink": "#F2F1EC",
+        "paper": "#15181B",
+        "muted": "#6B7076",
+        "accent": "#1B4FD8",
+        "line": "rgba(21,24,27,0.16)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "fr": {
+      "title": "Français — „Paris Éditorial”",
+      "theme": {
+        "ink": "#101A2B",
+        "paper": "#F4ECDE",
+        "muted": "#9AA3B2",
+        "accent": "#C9A227",
+        "line": "rgba(244,236,222,0.18)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "es": {
+      "title": "Español — „Madrid Solar”",
+      "theme": {
+        "ink": "#2B1410",
+        "paper": "#F6E9D8",
+        "muted": "#B29C8A",
+        "accent": "#E4622A",
+        "line": "rgba(246,233,216,0.18)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "it": {
+      "title": "Italiano — „Milano Tipografico”",
+      "theme": {
+        "ink": "#12231C",
+        "paper": "#F2EDE2",
+        "muted": "#93A398",
+        "accent": "#E2574B",
+        "line": "rgba(242,237,226,0.18)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "pt": {
+      "title": "Português — „Lisboa Azulejo”",
+      "theme": {
+        "ink": "#0F2742",
+        "paper": "#F4F1E8",
+        "muted": "#8FA3B8",
+        "accent": "#F2A93B",
+        "line": "rgba(244,241,232,0.18)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "pl": {
+      "title": "Polski — „Warszawa Konstrukt”",
+      "theme": {
+        "ink": "#17191C",
+        "paper": "#F4F4F2",
+        "muted": "#93979C",
+        "accent": "#DC143C",
+        "line": "rgba(244,244,242,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "ru": {
+      "title": "Русский — „Москва Конструктив”",
+      "theme": {
+        "ink": "#101010",
+        "paper": "#F2EFE9",
+        "muted": "#98948D",
+        "accent": "#C81E2B",
+        "line": "rgba(242,239,233,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "zh": {
+      "title": "中文 — „上海朱印”",
+      "theme": {
+        "ink": "#14110F",
+        "paper": "#F4F0E6",
+        "muted": "#A8A29A",
+        "accent": "#C8102E",
+        "line": "rgba(244,240,230,0.18)",
+        "serif": "'Noto Serif SC', serif",
+        "sans": "'Noto Sans SC', sans-serif",
+        "verticalKicker": true,
+        "plusGlyph": "＋"
+      }
+    },
+    "hu": {
+      "title": "Magyar — „Budapest Szecesszió”",
+      "theme": {
+        "ink": "#2A1118",
+        "paper": "#F5EDE0",
+        "muted": "#B29A93",
+        "accent": "#2E8B67",
+        "line": "rgba(245,237,224,0.18)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "cs": {
+      "title": "Čeština — „Praha Funkcionalismus”",
+      "theme": {
+        "ink": "#1B2024",
+        "paper": "#F3F5F6",
+        "muted": "#8E969C",
+        "accent": "#2E7FD6",
+        "line": "rgba(243,245,246,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "sk": {
+      "title": "Slovenčina — „Bratislava Modern”",
+      "theme": {
+        "ink": "#131C2E",
+        "paper": "#F1F3F7",
+        "muted": "#8B94A6",
+        "accent": "#4EA8DE",
+        "line": "rgba(241,243,247,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "ro": {
+      "title": "Română — „București Clasic”",
+      "theme": {
+        "ink": "#241A14",
+        "paper": "#F4EBDC",
+        "muted": "#AD9C8B",
+        "accent": "#C9752B",
+        "line": "rgba(244,235,220,0.18)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "tr": {
+      "title": "Türkçe — „İstanbul Geometri”",
+      "theme": {
+        "ink": "#0E2A2C",
+        "paper": "#F3F1E9",
+        "muted": "#8DA3A2",
+        "accent": "#E03A3A",
+        "line": "rgba(243,241,233,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "sv": {
+      "title": "Svenska — „Stockholm Ljus”",
+      "theme": {
+        "ink": "#EFEDE6",
+        "paper": "#1A1E1C",
+        "muted": "#6E7472",
+        "accent": "#2F6B4F",
+        "line": "rgba(26,30,28,0.16)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "da": {
+      "title": "Dansk — „København Rolig”",
+      "theme": {
+        "ink": "#EDE7DC",
+        "paper": "#241C16",
+        "muted": "#7A6F63",
+        "accent": "#B24B34",
+        "line": "rgba(36,28,22,0.16)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "no": {
+      "title": "Norsk — „Oslo Fjord”",
+      "theme": {
+        "ink": "#14242C",
+        "paper": "#F0F4F5",
+        "muted": "#86999F",
+        "accent": "#E8723C",
+        "line": "rgba(240,244,245,0.18)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "fi": {
+      "title": "Suomi — „Helsinki Sisu”",
+      "theme": {
+        "ink": "#F5F7F9",
+        "paper": "#101B2C",
+        "muted": "#6C7787",
+        "accent": "#1E6FB8",
+        "line": "rgba(16,27,44,0.16)",
+        "serif": "'Archivo', 'Helvetica Neue', sans-serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "el": {
+      "title": "Ελληνικά — „Αθήνα Κλασικό”",
+      "theme": {
+        "ink": "#F4F2EC",
+        "paper": "#13314F",
+        "muted": "#7E8EA0",
+        "accent": "#1E7BB8",
+        "line": "rgba(19,49,79,0.16)",
+        "serif": "'Playfair Display', Georgia, serif",
+        "sans": "'Archivo', 'Helvetica Neue', sans-serif"
+      }
+    },
+    "ar": {
+      "title": "العربية — „Dubai Kufi”",
+      "theme": {
+        "ink": "#101B24",
+        "paper": "#F3ECDD",
+        "muted": "#93A0AA",
+        "accent": "#C9A227",
+        "line": "rgba(243,236,221,0.18)",
+        "serif": "'Noto Naskh Arabic', serif",
+        "sans": "'Noto Sans Arabic', sans-serif",
+        "rtl": true
+      }
+    },
+    "ko": {
+      "title": "한국어 — „Seoul Clean”",
+      "theme": {
+        "ink": "#F6F6F4",
+        "paper": "#15161A",
+        "muted": "#6F7278",
+        "accent": "#3A4FCB",
+        "line": "rgba(21,22,26,0.16)",
+        "serif": "'Noto Serif KR', serif",
+        "sans": "'Noto Sans KR', sans-serif"
+      }
+    },
+    "hi": {
+      "title": "हिन्दी — „Delhi Indigo”",
+      "theme": {
+        "ink": "#191B47",
+        "paper": "#F5EEDD",
+        "muted": "#9096B8",
+        "accent": "#E8912A",
+        "line": "rgba(245,238,221,0.18)",
+        "serif": "'Noto Serif Devanagari', serif",
+        "sans": "'Noto Sans Devanagari', sans-serif"
+      }
+    },
+    "en": {
+      "title": "English — Kylo Minimal",
+      "layout_family": "minimal",
+      "theme": {
+        "base": "#090E12",
+        "text": "#F6F9FC",
+        "accent": "#36ACFF",
+        "scrim": "rgba(9,14,18,0.78)",
+        "panel": "rgba(31,37,43,0.72)",
+        "headerFont": "JetBrains Mono",
+        "bodyFont": "Inter",
+        "uppercaseHeader": true
+      },
+      "direction": "ltr"
+    },
+    "hr": {
+      "title": "Hrvatski — Editorial",
+      "layout_family": "editorial",
+      "theme": {
+        "base": "#0F1B24",
+        "text": "#F4F1EA",
+        "accent": "#D7263D",
+        "scrim": "rgba(15,27,36,0.8)",
+        "panel": "rgba(215,38,61,0.16)",
+        "headerFont": "Playfair Display",
+        "bodyFont": "Archivo",
+        "uppercaseHeader": false
+      },
+      "direction": "ltr"
+    },
+    "sl": {
+      "title": "Slovenščina — Editorial",
+      "layout_family": "editorial",
+      "theme": {
+        "base": "#10181F",
+        "text": "#F1F4F6",
+        "accent": "#2F8FCB",
+        "scrim": "rgba(16,24,31,0.8)",
+        "panel": "rgba(47,143,203,0.16)",
+        "headerFont": "Playfair Display",
+        "bodyFont": "Archivo",
+        "uppercaseHeader": false
+      },
+      "direction": "ltr"
+    },
+    "sr": {
+      "title": "Srpski (latinica) — Editorial",
+      "layout_family": "editorial",
+      "theme": {
+        "base": "#171A24",
+        "text": "#F3F1EC",
+        "accent": "#C6363C",
+        "scrim": "rgba(23,26,36,0.8)",
+        "panel": "rgba(198,54,60,0.16)",
+        "headerFont": "Playfair Display",
+        "bodyFont": "Archivo",
+        "uppercaseHeader": false
+      },
+      "direction": "ltr"
+    }
+  },
+  "missing": [],
+  "supplement_sha256": "a91c15a3bf9ca13a3016ab986810fb017c19dae48f5385e1508cd20fa8493107"
+}

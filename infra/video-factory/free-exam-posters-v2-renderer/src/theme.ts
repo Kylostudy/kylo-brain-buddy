@@ -1,0 +1,10 @@
+export type PosterScene = {line:string; audio:string; alignment:string; display:string; spoken:string; start_frame:number; frames:number;
+ visual:'exam-poster'|'gold-dog-cta'|'black-brand-outro'; overlay:string[]|null; audio_duration_seconds:number};
+export type MasterProps = {video_id:string; language:string; direction:'ltr'|'rtl'; exam:string; opening_display_name:string;
+ scenes:PosterScene[]; sceneFrames:number[]; dogAsset:string; domain:'kylo.study'; brandSlogan:string};
+export const SAFE = {left:65,right:950,top:231,bottom:1459};
+export const BODY = {left:85,right:930,top:250,bottom:1370};
+export const OVERLAY = {left:85,right:930,top:1000,bottom:1370};
+export const FONT = "'Archivo','Noto Sans','Noto Sans Arabic','Noto Sans Devanagari','Noto Sans CJK JP','Noto Sans CJK KR','Noto Sans CJK SC',sans-serif";
+export const colors = {navy:'#071426',gold:'#E9B44C',goldLight:'#FFE3A3',white:'#F7FAFC',black:'#000000'};
+export const identity={ink:'#2A1118',paper:'#F5EDE0',muted:'#B29A93',accent:'#2E8B67',line:'rgba(245,237,224,0.18)',serif:"'Playfair Display',serif",sans:FONT};
