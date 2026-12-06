@@ -136,6 +136,36 @@ class ApprovalAuditTests(unittest.TestCase):
         self.assertFalse(missing_archive.exists())
         self.assertEqual(self.path.read_bytes(), before)
 
+    def test_actual_vps_receipt_reproduces_sent_hash_only_after_number_reformatting(self):
+        original = (Path(__file__).parent / 'poster-v3-approved-receipt-test.json').read_bytes()
+        receipt = json.loads(original)
+        self.assertEqual(digest(receipt), 'feb2b130a58878efbd208b6df69be8e26a1c3d98fe4038df17eb6581cd956d8c')
+        self.assertEqual(canonical(receipt), original)
+        self.assertEqual(receipt['media']['free_exam_poster_v3']['speech_speed'], 1.0)
+        receipt['media']['free_exam_poster_v3']['speech_speed'] = 1
+        self.assertEqual(digest(receipt), '8a743b15b3fe4682e67c88507eb791e6503139c14e8b9ead45aed32f6268f3db')
+
+    def test_actual_original_receipt_binding_passes_all_seven_installed_approval_checks(self):
+        original = (Path(__file__).parent / 'poster-v3-approved-receipt-test.json').read_text()
+        with self.state.transaction() as db:
+            db.execute("UPDATE jobs SET trial_receipt=? WHERE id='trial-id'", (original,))
+        before = self.path.read_bytes()
+        with patch.object(audit, 'SENT_RECEIPT', 'feb2b130a58878efbd208b6df69be8e26a1c3d98fe4038df17eb6581cd956d8c'):
+            result = self.read()
+        self.assertEqual(len(result['days']), 7)
+        self.assertTrue(all(d['installed_approval_check']['ok'] for d in result['days']))
+        self.assertTrue(all(not d['all_failed_conditions'] for d in result['days']))
+        self.assertEqual(result['trial']['original_stored_json'], original)
+        self.assertEqual(self.path.read_bytes(), before)
+
+    def test_actual_wrong_receipt_binding_is_rejected_for_every_day(self):
+        original = (Path(__file__).parent / 'poster-v3-approved-receipt-test.json').read_text()
+        with self.state.transaction() as db:
+            db.execute("UPDATE jobs SET trial_receipt=? WHERE id='trial-id'", (original,))
+        result = self.read()
+        self.assertTrue(all(d['all_failed_conditions'] == ['trial_receipt_sha256_matches'] for d in result['days']))
+        self.assertTrue(all(d['installed_approval_check']['code'] == 'fep_owner_trial_approval_required' for d in result['days']))
+
 
 if __name__ == '__main__':
     unittest.main()
