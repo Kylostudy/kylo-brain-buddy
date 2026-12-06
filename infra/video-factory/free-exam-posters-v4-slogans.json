@@ -1,0 +1,145 @@
+{
+ "schema": "free-exam-posters-brand-slogans-v1",
+ "domain": "kylo.study",
+ "human_review": {
+  "hu": true,
+  "others": false
+ },
+ "slogans": {
+  "hu": {
+   "brand_slogan": "az AI magántanárod",
+   "source": "owner_approved_2026-12-06",
+   "spoken_brand_line_display": "Kylo. AI magántanárod."
+  },
+  "ar": {
+   "brand_slogan": "معلّمك بالذكاء الاصطناعي",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. معلّمك بالذكاء الاصطناعي."
+  },
+  "cs": {
+   "brand_slogan": "Tvůj AI lektor",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tvůj AI lektor."
+  },
+  "da": {
+   "brand_slogan": "Din AI-underviser",
+   "source": "kylogic_short_form_of_spoken_brand_line_machine_only",
+   "spoken_brand_line_display": "Kylo er din underviser baseret på kunstig intelligens."
+  },
+  "de": {
+   "brand_slogan": "Dein KI-Tutor",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Dein KI-Tutor."
+  },
+  "el": {
+   "brand_slogan": "Ο καθηγητής σου με τεχνητή νοημοσύνη",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Ο καθηγητής σου με τεχνητή νοημοσύνη."
+  },
+  "en": {
+   "brand_slogan": "Your AI tutor",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Your AI tutor."
+  },
+  "es": {
+   "brand_slogan": "Tu tutor de inteligencia artificial",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tu tutor de inteligencia artificial."
+  },
+  "fi": {
+   "brand_slogan": "Tekoälytutorisi",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tekoälytutorisi."
+  },
+  "fr": {
+   "brand_slogan": "Ton tuteur IA",
+   "source": "kylogic_short_form_of_spoken_brand_line_machine_only",
+   "spoken_brand_line_display": "Kylo est ton tuteur qui utilise l’intelligence artificielle."
+  },
+  "hi": {
+   "brand_slogan": "तुम्हारा एआई ट्यूटर",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. तुम्हारा एआई ट्यूटर।"
+  },
+  "hr": {
+   "brand_slogan": "Tvoj tutor s umjetnom inteligencijom",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tvoj tutor s umjetnom inteligencijom."
+  },
+  "it": {
+   "brand_slogan": "Il tuo tutor basato sull’intelligenza artificiale",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Il tuo tutor basato sull’intelligenza artificiale."
+  },
+  "ja": {
+   "brand_slogan": "あなたのAIチューター",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo。あなたのAIチューター。"
+  },
+  "ko": {
+   "brand_slogan": "너의 AI 튜터",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. 너의 AI 튜터."
+  },
+  "nl": {
+   "brand_slogan": "Jouw AI-tutor",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Jouw AI-tutor."
+  },
+  "no": {
+   "brand_slogan": "Din AI-lærer",
+   "source": "kylogic_short_form_of_spoken_brand_line_machine_only",
+   "spoken_brand_line_display": "Kylo er læreren din som er basert på kunstig intelligens."
+  },
+  "pl": {
+   "brand_slogan": "Twój korepetytor AI",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Twój korepetytor AI."
+  },
+  "pt": {
+   "brand_slogan": "O teu tutor de inteligência artificial",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. O teu tutor de inteligência artificial."
+  },
+  "ro": {
+   "brand_slogan": "Tutorele tău AI",
+   "source": "kylogic_short_form_of_spoken_brand_line_machine_only",
+   "spoken_brand_line_display": "Kylo este tutorul tău bazat pe inteligență artificială."
+  },
+  "ru": {
+   "brand_slogan": "Твой ИИ-репетитор",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Твой ИИ-репетитор."
+  },
+  "sk": {
+   "brand_slogan": "Tvoj tútor s umelou inteligenciou",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tvoj tútor s umelou inteligenciou."
+  },
+  "sl": {
+   "brand_slogan": "Tvoj inštruktor z umetno inteligenco",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tvoj inštruktor z umetno inteligenco."
+  },
+  "sr": {
+   "brand_slogan": "Tvoj tutor sa veštačkom inteligencijom",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Tvoj tutor sa veštačkom inteligencijom."
+  },
+  "sv": {
+   "brand_slogan": "Din AI-lärare",
+   "source": "kylogic_short_form_of_spoken_brand_line_machine_only",
+   "spoken_brand_line_display": "Kylo är din lärare som bygger på artificiell intelligens."
+  },
+  "tr": {
+   "brand_slogan": "Yapay zekâ öğretmenin",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo. Yapay zekâ öğretmenin."
+  },
+  "zh": {
+   "brand_slogan": "你的 AI 导师",
+   "source": "spoken_brand_line_display_text",
+   "spoken_brand_line_display": "Kylo。你的 AI 导师。"
+  }
+ }
+}

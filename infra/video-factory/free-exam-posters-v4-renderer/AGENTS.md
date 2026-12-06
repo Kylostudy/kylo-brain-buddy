@@ -1,0 +1,5 @@
+- Additive v4 campaign renderer: v1/v2/v3 contracts, inputs, images, receipts and archives remain immutable.
+- Only the seven exact v4 recipes validate; Monday's first video is the archived v3 HU trial and must never be rendered again.
+- Each language uses its pinned identity colours and font stacks; system faces load through local() so a missing family fails instead of falling back silently.
+- The slogan renders on one line or fails with fep_slogan_not_one_line; never wrap or shorten it silently.
+- Audio graph, narration clips, timing and full waveform verification stay unchanged. Installation never starts a series.
