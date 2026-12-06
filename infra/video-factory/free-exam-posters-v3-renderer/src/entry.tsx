@@ -1,0 +1,8 @@
+import React from 'react';import {Composition,registerRoot} from 'remotion';import {Master} from './Master';import {sceneAt} from './timing';import type {MasterProps} from './theme';
+const defaults:MasterProps={video_id:'preview',language:'en',direction:'ltr',exam:'IELTS',opening_display_name:'IELTS',sceneFrames:[90,90,150,90,96],dogAsset:'brand/kylo-dog.png',domain:'kylo.study',brandSlogan:'az AI magántanárod',scenes:[
+ {line:'exam-01',audio:'',alignment:'',display:'IELTS practice exam',spoken:'',start_frame:0,frames:90,visual:'exam-poster',overlay:null,audio_duration_seconds:1},
+ {line:'value-01',audio:'',alignment:'',display:'Free 15-minute practice exam',spoken:'',start_frame:90,frames:90,visual:'exam-poster',overlay:null,audio_duration_seconds:1},
+ {line:'value-03',audio:'',alignment:'',display:'Feedback on your answers',spoken:'',start_frame:180,frames:150,visual:'exam-poster',overlay:['Practice result as a percentage','Not an official exam score'],audio_duration_seconds:1},
+ {line:'cta-01',audio:'',alignment:'',display:'Start your free practice exam!',spoken:'',start_frame:330,frames:90,visual:'gold-dog-cta',overlay:null,audio_duration_seconds:1},
+ {line:'brand-01',audio:'',alignment:'',display:'Kylo',spoken:'',start_frame:420,frames:96,visual:'black-brand-outro',overlay:null,audio_duration_seconds:1}]};
+function Root(){return <Composition id="FreeExamPosters" component={Master} width={1080} height={1920} fps={30} durationInFrames={516} defaultProps={defaults} calculateMetadata={({props})=>{sceneAt(0,props.sceneFrames);return{durationInFrames:props.sceneFrames.reduce((a,b)=>a+b,0),props};}}/>;}registerRoot(Root);
