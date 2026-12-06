@@ -31,6 +31,8 @@ class State:
             exam_i18n_tables(db)
             from school_situations_i18n_state import tables as school_i18n_tables
             school_i18n_tables(db)
+            from free_exam_posters_state import tables as poster_week_tables
+            poster_week_tables(db)
             from monitoring import tables as monitor_tables
             monitor_tables(db)
 
@@ -76,6 +78,9 @@ class State:
                 result = {"status": "registered", "recipe_sha256": digest(p)}
             elif op == "self_check":
                 result = {"status": "self_check_requested", "contract_id": p["contract_id"]}
+            elif op in {'trial','start_series'} and __import__('free_exam_posters').targeted(p):
+                from free_exam_posters_state import start as poster_week_start
+                result = poster_week_start(self, db, p, 'trial' if op == 'trial' else 'series')
             elif op in {'trial','start_series'} and __import__('school_situations_i18n').targeted(p):
                 from school_situations_i18n_state import start as school_i18n_start
                 result = school_i18n_start(self, db, p, 'trial' if op == 'trial' else 'series')
@@ -183,7 +188,7 @@ class State:
                 self.emit(db, "final_error" if status == "failed" else "lease_recovered", stale["id"], {"code": "lease_expired", "attempts": attempts})
             if db.execute("SELECT 1 FROM jobs WHERE lease IS NOT NULL").fetchone():
                 return None
-            row = db.execute("SELECT j.*,r.manifest,r.hash FROM jobs j JOIN recipes r ON r.id=j.recipe AND r.version=j.version WHERE j.status='queued' AND (json_extract(r.manifest,'$.renderer') != 'seven-stories-i18n-safe-v1' OR NOT EXISTS (SELECT 1 FROM jobs s JOIN recipes sr ON sr.id=s.recipe AND sr.version=s.version WHERE json_extract(sr.manifest,'$.renderer')='seven-stories-i18n-safe-v1' AND s.status IN ('failed','blocked','paused'))) AND (json_extract(r.manifest,'$.renderer') != 'exam-situations-i18n-v1' OR NOT EXISTS (SELECT 1 FROM jobs s JOIN recipes sr ON sr.id=s.recipe AND sr.version=s.version WHERE json_extract(sr.manifest,'$.renderer')='exam-situations-i18n-v1' AND s.status IN ('failed','blocked','paused'))) ORDER BY j.rowid LIMIT 1").fetchone()
+            row = db.execute("SELECT j.*,r.manifest,r.hash FROM jobs j JOIN recipes r ON r.id=j.recipe AND r.version=j.version WHERE j.status='queued' AND (json_extract(r.manifest,'$.renderer') != 'seven-stories-i18n-safe-v1' OR NOT EXISTS (SELECT 1 FROM jobs s JOIN recipes sr ON sr.id=s.recipe AND sr.version=s.version WHERE json_extract(sr.manifest,'$.renderer')='seven-stories-i18n-safe-v1' AND s.status IN ('failed','blocked','paused'))) AND (json_extract(r.manifest,'$.renderer') != 'exam-situations-i18n-v1' OR NOT EXISTS (SELECT 1 FROM jobs s JOIN recipes sr ON sr.id=s.recipe AND sr.version=s.version WHERE json_extract(sr.manifest,'$.renderer')='exam-situations-i18n-v1' AND s.status IN ('failed','blocked','paused'))) AND (json_extract(r.manifest,'$.renderer') != 'free-exam-posters-v1' OR NOT EXISTS (SELECT 1 FROM jobs s JOIN recipes sr ON sr.id=s.recipe AND sr.version=s.version WHERE json_extract(sr.manifest,'$.renderer')='free-exam-posters-v1' AND s.status IN ('failed','blocked','paused'))) ORDER BY j.rowid LIMIT 1").fetchone()
             if not row:
                 return None
             lease = str(uuid.uuid4())

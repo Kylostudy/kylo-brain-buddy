@@ -1,0 +1,6 @@
+- This renderer is additive and exact-pinned to `free-exam-posters-v1-contract.json`; all existing renderers, recipes, media and receipts stay immutable.
+- Only `free-exam-posters-20261207-v1-01-hu` is trial-eligible. Seven daily series require an ACKed aggregate preflight, the verified archived Hungarian trial and explicit owner approval; Monday reuses that trial.
+- Display text comes only from the pinned scene data. Never show phonetic speech spellings, invented percentages, official scores, fake Kylo screens or fake exam tasks.
+- Preserve every source clip from zero with no tempo change or trimming. Pad with silence to scene frames, mux from zero and verify decoded waveform against the same concatenated references.
+- Measure every frame in the renderer and again on the host. The feedback overlay remains at least 150 frames and the black outro at least 96 frames; no overlay appears in either dog outro.
+- Russian and Chinese are authorized only inside this exact campaign. No SocialPilot or other publication is authorized.
