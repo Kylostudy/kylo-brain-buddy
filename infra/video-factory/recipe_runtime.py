@@ -12,9 +12,12 @@ import free_exam_posters as posters
 import free_exam_posters_v2 as posters_v2
 import free_exam_posters_v3 as posters_v3
 import free_exam_posters_v4 as posters_v4
+import poster_topics as poster_topics
 
 
 def validate_recipe(raw):
+    if poster_topics.targeted(raw):
+        return poster_topics.validate(raw)
     if posters_v4.targeted(raw):
         return posters_v4.validate(raw)
     if posters_v3.targeted(raw):
@@ -58,6 +61,11 @@ def _same_json_value(value, expected):
 
 def canonical_poster_registration(raw):
     """Swap a numerically identical poster recipe for the exact pinned contract copy, in place."""
+    if isinstance(raw, dict) and raw.get('operation') == 'register_recipe' and isinstance(raw.get('payload'), dict) and poster_topics.targeted(raw['payload']):
+        exact = poster_topics.RECIPES.get(raw['payload'].get('recipe_id'))
+        if exact is not None and _same_json_value(raw['payload'], exact):
+            raw['payload'] = poster_topics.template(exact['recipe_id'])
+        return raw
     if isinstance(raw, dict) and raw.get('operation') == 'register_recipe' and isinstance(raw.get('payload'), dict):
         module = posters_v4 if posters_v4.targeted(raw['payload']) else posters_v3 if posters_v3.targeted(raw['payload']) else posters_v2 if posters_v2.targeted(raw['payload']) else posters
         exact = module.RECIPES.get(raw['payload'].get('recipe_id'))
@@ -69,6 +77,8 @@ def canonical_poster_registration(raw):
 def validate_command(raw):
     from contract import keys
     canonical_poster_registration(raw)
+    if isinstance(raw, dict) and (poster_topics.targeted(raw.get("payload")) or (raw.get("operation") == "self_check" and isinstance(raw.get("payload"), dict) and raw["payload"].get("contract_id") == poster_topics.CONTRACT_ID)):
+        return poster_topics.validate_command(raw)
     if isinstance(raw, dict) and (posters_v4.targeted(raw.get("payload")) or (raw.get("operation") == "self_check" and isinstance(raw.get("payload"), dict) and raw["payload"].get("contract_id") == posters_v4.CONTRACT_ID)):
         return posters_v4.validate_command(raw)
     if isinstance(raw, dict) and (posters_v3.targeted(raw.get("payload")) or (raw.get("operation") == "self_check" and isinstance(raw.get("payload"), dict) and raw["payload"].get("contract_id") == posters_v3.CONTRACT_ID)):

@@ -134,6 +134,18 @@ def refresh_poster_week_v2_renderer(config, config_path=Path('/etc/kylo-video-fa
     config.setdefault('renderers',{})[posters.RENDERER]=copy.deepcopy(r)
 
 
+def refresh_poster_topics_renderer(config, config_path=Path('/etc/kylo-video-factory/config.json'), reviewed_path=Path('/etc/kylo-video-factory/reviewed-renderers.json')):
+    """Read only the exact additive poster-topics binding; never replace an existing pin."""
+    import copy,re
+    import poster_topics as posters
+    disk=json.loads(config_path.read_text());reviewed=json.loads(reviewed_path.read_text())
+    r=disk.get('renderers',{}).get(posters.RENDERER)
+    if not isinstance(r,dict) or r!=reviewed.get(posters.RENDERER) or r.get('reviewed') is not True or r.get('scenes')!=posters.SCENES or not re.fullmatch(r'sha256:[a-f0-9]{64}',str(r.get('image',''))): raise ValueError('renderer_review_required')
+    old=config.get('renderers',{}).get(posters.RENDERER)
+    if old is not None and old!=r: raise ValueError('immutable_renderer_conflict')
+    config.setdefault('renderers',{})[posters.RENDERER]=copy.deepcopy(r)
+
+
 def refresh_poster_week_v4_renderer(config, config_path=Path('/etc/kylo-video-factory/config.json'), reviewed_path=Path('/etc/kylo-video-factory/reviewed-renderers.json')):
     """Read only the exact additive poster-week binding; never replace an existing pin."""
     import copy,re
@@ -352,6 +364,11 @@ class Runner:
     def render(self, job):
         manifest = job["manifest"]
         import free_exam_posters as posters
+        is_poster_topics = __import__("poster_topics").targeted(manifest)
+        if is_poster_topics:
+            refresh_poster_topics_renderer(self.config)
+            from poster_topics_state import before_render as before_poster_topics
+            before_poster_topics(self.state, job, self.config)
         is_poster_week_v4 = __import__("free_exam_posters_v4").targeted(manifest)
         if is_poster_week_v4:
             refresh_poster_week_v4_renderer(self.config)
@@ -482,7 +499,11 @@ class Runner:
         else:
             media_receipt = verify_video(checked, video)
             import seven_stories
-            if is_poster_week_v4:
+            if is_poster_topics:
+                import poster_topics_media as poster_topics_media
+                media_receipt["poster_topics"] = poster_topics_media.verify(checked, recipe_root, work / "layout.jsonl", video,
+                    reference_pcm=poster_reference(poster_topics_media, recipe_root, video, work.parent))
+            elif is_poster_week_v4:
                 import free_exam_posters_v4_media as poster_media_v4
                 media_receipt["free_exam_poster_v4"] = poster_media_v4.verify(checked, recipe_root, work / "layout.jsonl", video,
                     reference_pcm=poster_reference(poster_media_v4, recipe_root, video, work.parent))
@@ -579,7 +600,15 @@ def main():
                             import exam_situations_i18n as exi
                             import school_situations_i18n as sci
                             import free_exam_posters as posters
-                            if command['payload']['contract_id'] == __import__('free_exam_posters_v4').CONTRACT_ID:
+                            if command['payload']['contract_id'] == __import__('poster_topics').CONTRACT_ID:
+                                from poster_topics_preflight import run as poster_topics_preflight
+                                from poster_topics_state import record as record_poster_topics
+                                refresh_poster_topics_renderer(config, config_path)
+                                report = poster_topics_preflight(config, state)
+                                target = Path(config['work_root']).parent / 'poster-topics-preflight.json'
+                                temp = target.with_suffix('.tmp'); temp.write_bytes(canonical(report)); os.chmod(temp, 0o600); os.replace(temp, target)
+                                record_poster_topics(state, report)
+                            elif command['payload']['contract_id'] == __import__('free_exam_posters_v4').CONTRACT_ID:
                                 from free_exam_posters_v4_preflight import run as poster_v4_preflight
                                 from free_exam_posters_v4_state import record as record_posters_v4
                                 refresh_poster_week_v4_renderer(config, config_path)
@@ -637,7 +666,10 @@ def main():
                             import seven_stories
                             import seven_series
                             import exam_situations_i18n as exi
-                            if __import__('free_exam_posters_v4').targeted(command['payload']):
+                            if __import__('poster_topics').targeted(command['payload']):
+                                refresh_poster_topics_renderer(config, config_path)
+                                check_result = {'ok':False,'registered':True,'aggregate_self_check_required':True,'contract_id':__import__('poster_topics').CONTRACT_ID}
+                            elif __import__('free_exam_posters_v4').targeted(command['payload']):
                                 refresh_poster_week_v4_renderer(config, config_path)
                                 check_result = {'ok':False,'registered':True,'aggregate_self_check_required':True,'contract_id':__import__('free_exam_posters_v4').CONTRACT_ID}
                             elif __import__('free_exam_posters_v3').targeted(command['payload']):

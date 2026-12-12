@@ -522,6 +522,18 @@ if [ -f /var/lib/kylo-video-factory/exam-situations-renderer-status.json ] && [ 
     echo 'FEP: elkülönített 189 videós v4 poszterkampány-készítő telepítése kérve; nincs recept, hanggenerálás, gyártás vagy közzététel'
   fi
 fi
+if [ -f /var/lib/kylo-video-factory/exam-situations-renderer-status.json ] && [ -f '$VF_SRC/prepare-poster-topics-renderer.sh' ]; then
+  if systemctl is-active --quiet kylo-poster-topics-renderer-prepare.service; then
+    echo PT: poszter-témák készítőjének előkészítése folyamatban
+  else
+    systemd-run --unit=kylo-poster-topics-renderer-prepare --collect --property=Type=exec --property=Restart=no \
+      --property=RuntimeMaxSec=10000 --property=KillMode=process \
+      --property=StandardOutput=append:/var/log/kylo-poster-topics-renderer-install.log \
+      --property=StandardError=append:/var/log/kylo-poster-topics-renderer-install.log \
+      /bin/bash -c \"/bin/bash '$VF_SRC/prepare-poster-topics-renderer.sh' '$VF_SRC' '$VF_VER' && /bin/bash '$VF_SRC/activate-manager.sh' '$VF_VER'\"
+    echo 'PT: elkülönített 260 videós poszter-téma készítő telepítése kérve; nincs recept, hanggenerálás, gyártás vagy közzététel'
+  fi
+fi
 if [ -f /var/lib/kylo-video-factory/seven-stories-renderer-status.json ] && [ -f '$VF_SRC/prepare-seven-series-renderer.sh' ]; then
   if systemctl is-active --quiet kylo-seven-series-renderer-prepare.service; then
     echo SEVEN-I18N: sorozatkészítő előkészítése folyamatban

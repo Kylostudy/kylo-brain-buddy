@@ -1,0 +1,5 @@
+- Additive poster-topics renderer (10 topics, 26 languages, Chinese held back); every v1-v4 poster contract, image, receipt and archive stays immutable.
+- Only the ten exact recipes validate; the single HU ielts-iras trial renders first and is never rendered again in its series.
+- Exam-poster scenes show headline, highlight, the scene caption and footer; short_title is never drawn. The percentage overlay appears only where the recipe sets it (IELTS topics).
+- The slogan renders on one line or fails with pt_slogan_not_one_line; never wrap or shorten it silently.
+- Audio clips play unchanged from zero with padding only; full waveform and every-frame layout are verified in browser and on host.
