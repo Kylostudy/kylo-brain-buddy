@@ -19,6 +19,15 @@ if [ ! -d "$REL" ]; then
     install -m 644 "$SRC/$file" "$REL/$file"
   done
 fi
+# The same checksum-listed correction inventory is used in staging and activation.
+while IFS= read -r file; do
+  [[ "$file" =~ ^poster_topics_text_fix(_media)?\.py$ ]] || exit 3
+  if [ -e "$REL/$file" ]; then
+    cmp -s "$SRC/$file" "$REL/$file" || exit 3
+  else
+    install -m 644 "$SRC/$file" "$REL/$file"
+  fi
+done < "$SRC/poster-text-fix-runtime.txt"
 mkdir -p /var/lib/kylo-video-factory/work /var/lib/kylo-video-factory/recipes /etc/kylo-video-factory
 chmod 700 /etc/kylo-video-factory /var/lib/kylo-video-factory
 if [ ! -e /etc/kylo-video-factory/config.json ]; then

@@ -456,8 +456,9 @@ class Runner:
             from exam_sim_caption import caption_mounts
             from seven_audio_runtime import audio_mounts
             from school2_trig_runtime import validator_mounts as school_trig_mounts
+            from poster_topics_text_fix import validator_mounts as poster_text_mounts
             validation_mounts = (validator_mounts(manifest, renderer) + caption_mounts(manifest, renderer) + audio_mounts(manifest, renderer)
-                + school_trig_mounts(manifest, renderer))
+                + school_trig_mounts(manifest, renderer) + poster_text_mounts(manifest, video, renderer))
             docker_command = ["/usr/bin/docker", "run", "--rm", "--name", "kylo-video-factory-render",
                 "--network", "none", "--cpus", str(self.config["cpus"]), "--memory", self.config["memory"],
                 "--memory-swap", self.config["memory"], "--pids-limit", "256", "--read-only", "--cap-drop", "ALL",
@@ -501,6 +502,10 @@ class Runner:
             import seven_stories
             if is_poster_topics:
                 import poster_topics_media as poster_topics_media
+                from poster_topics_text_fix import targeted as text_fix_targeted, validator_mounts as text_fix_mounts
+                if text_fix_targeted(manifest, video):
+                    text_fix_mounts(manifest, video, renderer)
+                    import poster_topics_text_fix_media as poster_topics_media
                 media_receipt["poster_topics"] = poster_topics_media.verify(checked, recipe_root, work / "layout.jsonl", video,
                     reference_pcm=poster_reference(poster_topics_media, recipe_root, video, work.parent))
             elif is_poster_week_v4:

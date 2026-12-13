@@ -39,6 +39,15 @@ for file in exam_situations_i18n.py exam_situations_i18n_media.py exam_situation
     install -m 644 "$SRC/$file" "$REL/$file"
   fi
 done
+# The same checksum-listed correction inventory is used in staging and activation.
+while IFS= read -r file; do
+  [[ "$file" =~ ^poster_topics_text_fix(_media)?\.py$ ]] || exit 3
+  if [ -e "$REL/$file" ]; then
+    cmp -s "$SRC/$file" "$REL/$file" || exit 3
+  else
+    install -m 644 "$SRC/$file" "$REL/$file"
+  fi
+done < "$SRC/poster-text-fix-runtime.txt"
 python3 - "$ETC" <<'PY'
 import json, os, sys
 from pathlib import Path
