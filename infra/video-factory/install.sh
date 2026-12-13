@@ -30,7 +30,7 @@ while IFS= read -r file; do
 done < "$SRC/poster-text-fix-runtime.txt"
 # New exact campaigns share one verified inventory; installation never produces.
 while IFS= read -r file; do
-  [[ "$file" =~ ^poster_additions(_[a-z]+)?\.py$|^poster-topics-(zh|batch2)-v2-contract\.json$ ]] || exit 3
+  [[ "$file" =~ ^poster_additions(_[a-z]+)?\.py$|^poster-topics-(zh-v2|batch2-v2|zh-v3)-contract\.json$ ]] || exit 3
   if [ -e "$REL/$file" ]; then
     cmp -s "$SRC/$file" "$REL/$file" || exit 3
   else

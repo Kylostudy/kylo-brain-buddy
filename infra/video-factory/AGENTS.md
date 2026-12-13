@@ -32,3 +32,4 @@
 - New poster overlays use the same verified mount inventory in preflight and production, with full-image and overlay digests in gates; private function namespaces reuse readback checks without modifying legacy globals.
 - Additive poster recovery first verifies an already archived receipt and advances without needing render-only inputs or overlays, because a crash after archival must not trigger regeneration or block safe completion.
 - Poster-addition contract scene audio_duration_seconds must come from decoded PCM samples (the package campaign-draft value), never container duration; zh-v3 supersedes zh-v2 for exactly that reason and zh-v2 stays pinned unchanged.
+- The poster-additions inventory filename regex in install.sh and activate-manager.sh must admit every name in poster-additions-runtime.txt (tested), because a rejected name aborts staging after the checksum check and silently keeps the old release.

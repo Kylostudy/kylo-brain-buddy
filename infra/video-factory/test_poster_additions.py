@@ -224,3 +224,13 @@ def test_zh_v3_durations_match_kylogic_decoded_samples():
                 assert abs(s['audio_duration_seconds'] - report[(v['video_id'], s['audio'])]) <= .000001
                 seen += 1
     assert seen == len(report) == 44
+
+
+def test_install_allowlist_accepts_every_inventory_entry():
+    import re
+    names=(ROOT/'poster-additions-runtime.txt').read_text().splitlines()
+    for script in ('install.sh','activate-manager.sh'):
+        text=(ROOT/script).read_text()
+        pattern=re.search(r'\[\[ "\$file" =~ (\^poster_additions\S+) \]\]',text).group(1)
+        for name in names:
+            assert re.fullmatch(pattern,name), (script,name)
