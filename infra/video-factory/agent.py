@@ -364,7 +364,8 @@ class Runner:
     def render(self, job):
         manifest = job["manifest"]
         import free_exam_posters as posters
-        is_poster_topics = __import__("poster_topics").targeted(manifest)
+        is_poster_addition = __import__("poster_additions").targeted(manifest)
+        is_poster_topics = not is_poster_addition and __import__("poster_topics").targeted(manifest)
         if is_poster_topics:
             refresh_poster_topics_renderer(self.config)
             from poster_topics_state import before_render as before_poster_topics
@@ -422,6 +423,10 @@ class Runner:
                 raise ValueError("archive_readback_failed")
             self.state.finish_video(job, key, old)
             return
+        if is_poster_addition:
+            refresh_poster_topics_renderer(self.config)
+            from poster_additions_state import before_render as before_addition
+            before_addition(self.state, job, self.config)
         # Renderer configuration is root-reviewed local configuration, never remote recipe data.
         renderer = self.config.get("renderers", {}).get(manifest["renderer"])
         if not renderer or not renderer.get("reviewed") or not renderer.get("image", "").startswith("sha256:") or video["scene"] not in renderer.get("scenes", []):
@@ -459,6 +464,9 @@ class Runner:
             from poster_topics_text_fix import validator_mounts as poster_text_mounts
             validation_mounts = (validator_mounts(manifest, renderer) + caption_mounts(manifest, renderer) + audio_mounts(manifest, renderer)
                 + school_trig_mounts(manifest, renderer) + poster_text_mounts(manifest, video, renderer))
+            if is_poster_addition:
+                from poster_additions_runtime import validator_mounts as addition_mounts
+                validation_mounts += addition_mounts(manifest, renderer, video)
             docker_command = ["/usr/bin/docker", "run", "--rm", "--name", "kylo-video-factory-render",
                 "--network", "none", "--cpus", str(self.config["cpus"]), "--memory", self.config["memory"],
                 "--memory-swap", self.config["memory"], "--pids-limit", "256", "--read-only", "--cap-drop", "ALL",
@@ -500,7 +508,11 @@ class Runner:
         else:
             media_receipt = verify_video(checked, video)
             import seven_stories
-            if is_poster_topics:
+            if is_poster_addition:
+                import poster_additions_media as addition_media
+                media_receipt["poster_addition"] = addition_media.verify(checked, recipe_root, work / "layout.jsonl", video,
+                    reference_pcm=poster_reference(addition_media, recipe_root, video, work.parent))
+            elif is_poster_topics:
                 import poster_topics_media as poster_topics_media
                 from poster_topics_text_fix import targeted as text_fix_targeted, validator_mounts as text_fix_mounts
                 if text_fix_targeted(manifest, video):
@@ -590,7 +602,7 @@ def main():
             try:
                 if time.time() - last_claim >= 20:
                     phase = 'claim'
-                    response = client.request("claim", {"schema_version": 1, "capabilities": ["data-recipes-v1", "verified-inputs-v1", "ielts-continuation-v1", "partial-continuation-v1", "recipe-font-v1", "universal-exam-v2", "series-run-v2", "layout-qa-v2", "seven-stories-hu-v1", "seven-stories-hu-caption-v2", "seven-stories-i18n-v1", "exam-situations-hu-v1", "exam-situations-i18n-v1", "school-situations-i18n-v1", "free-exam-posters-v1", "free-exam-posters-v2", "free-exam-posters-v3"], "batch_size": 5, "concurrency": 1})
+                    response = client.request("claim", {"schema_version": 1, "capabilities": ["data-recipes-v1", "verified-inputs-v1", "ielts-continuation-v1", "partial-continuation-v1", "recipe-font-v1", "universal-exam-v2", "series-run-v2", "layout-qa-v2", "seven-stories-hu-v1", "seven-stories-hu-caption-v2", "seven-stories-i18n-v1", "exam-situations-hu-v1", "exam-situations-i18n-v1", "school-situations-i18n-v1", "free-exam-posters-v1", "free-exam-posters-v2", "free-exam-posters-v3", "poster-topics-zh-v2", "poster-topics-batch2-v2"], "batch_size": 5, "concurrency": 1})
                     command = response.get("command")
                     if command is not None:
                         from recipe_runtime import validate_command
@@ -605,7 +617,17 @@ def main():
                             import exam_situations_i18n as exi
                             import school_situations_i18n as sci
                             import free_exam_posters as posters
-                            if command['payload']['contract_id'] == __import__('poster_topics').CONTRACT_ID:
+                            if command['payload']['contract_id'] in __import__('poster_additions').SCOPES:
+                                from poster_additions import scope_for
+                                from poster_additions_preflight import run as addition_preflight
+                                from poster_additions_state import record as record_addition
+                                scope = scope_for(command['payload'])
+                                refresh_poster_topics_renderer(config, config_path)
+                                report = addition_preflight(config, state, scope)
+                                target = Path(config['work_root']).parent / (scope.CONTRACT_ID + '-preflight.json')
+                                temp = target.with_suffix('.tmp'); temp.write_bytes(canonical(report)); os.chmod(temp, 0o600); os.replace(temp, target)
+                                record_addition(state, report)
+                            elif command['payload']['contract_id'] == __import__('poster_topics').CONTRACT_ID:
                                 from poster_topics_preflight import run as poster_topics_preflight
                                 from poster_topics_state import record as record_poster_topics
                                 refresh_poster_topics_renderer(config, config_path)
@@ -671,7 +693,11 @@ def main():
                             import seven_stories
                             import seven_series
                             import exam_situations_i18n as exi
-                            if __import__('poster_topics').targeted(command['payload']):
+                            if __import__('poster_additions').targeted(command['payload']):
+                                from poster_additions import scope_for
+                                refresh_poster_topics_renderer(config, config_path)
+                                check_result = {'ok':False,'registered':True,'aggregate_self_check_required':True,'contract_id':scope_for(command['payload']).CONTRACT_ID}
+                            elif __import__('poster_topics').targeted(command['payload']):
                                 refresh_poster_topics_renderer(config, config_path)
                                 check_result = {'ok':False,'registered':True,'aggregate_self_check_required':True,'contract_id':__import__('poster_topics').CONTRACT_ID}
                             elif __import__('free_exam_posters_v4').targeted(command['payload']):

@@ -27,3 +27,7 @@
 - Poster topics (2026-12-14 week) ship as additive renderer poster-topics-v1 (poster_topics*.py, own exact contract, 10 topic recipes, 26 languages, zh held back); exam-poster scenes show headline/highlight/caption/footer and a percentage overlay only where the recipe sets it, one HU ielts-iras trial precedes owner-approved series, because v1–v4 poster approvals and receipts must keep their meaning.
 - Poster topic 9 ar/ja uses a checksum-pinned read-only media-check overlay on the existing reviewed image binding; exact expected text multiplicities replace a blanket uniqueness ban, while source validators, contracts, ACK evidence and archived outputs stay immutable.
 - Poster text-fix corrective runtime files use one checksum-listed inventory in staging and activation, so neither deployment path can omit them.
+
+- Chinese supplement and batch-2 poster contracts use independent checksum-pinned admission, ACK namespaces and trial anchors on the full existing reviewed poster image; read-only container overlays provide exact validators/identities/media checks without changing old source, contracts, image pins or receipts.
+- New poster overlays use the same verified mount inventory in preflight and production, with full-image and overlay digests in gates; private function namespaces reuse readback checks without modifying legacy globals.
+- Additive poster recovery first verifies an already archived receipt and advances without needing render-only inputs or overlays, because a crash after archival must not trigger regeneration or block safe completion.

@@ -41,6 +41,8 @@ class State:
             poster_week_v4_tables(db)
             from poster_topics_state import tables as poster_topics_tables
             poster_topics_tables(db)
+            from poster_additions_state import tables as additions_tables
+            additions_tables(db)
             from monitoring import tables as monitor_tables
             monitor_tables(db)
 
@@ -86,6 +88,9 @@ class State:
                 result = {"status": "registered", "recipe_sha256": digest(p)}
             elif op == "self_check":
                 result = {"status": "self_check_requested", "contract_id": p["contract_id"]}
+            elif op in {'trial','start_series'} and __import__('poster_additions').targeted(p):
+                from poster_additions_state import start as additions_start
+                result = additions_start(self, db, p, 'trial' if op == 'trial' else 'series')
             elif op in {'trial','start_series'} and __import__('poster_topics').targeted(p):
                 from poster_topics_state import start as poster_topics_start
                 result = poster_topics_start(self, db, p, 'trial' if op == 'trial' else 'series')

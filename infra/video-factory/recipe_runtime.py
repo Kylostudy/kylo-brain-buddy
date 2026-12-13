@@ -13,9 +13,12 @@ import free_exam_posters_v2 as posters_v2
 import free_exam_posters_v3 as posters_v3
 import free_exam_posters_v4 as posters_v4
 import poster_topics as poster_topics
+import poster_additions as additions
 
 
 def validate_recipe(raw):
+    if additions.targeted(raw):
+        return additions.scope_for(raw).validate(raw)
     if poster_topics.targeted(raw):
         return poster_topics.validate(raw)
     if posters_v4.targeted(raw):
@@ -61,6 +64,12 @@ def _same_json_value(value, expected):
 
 def canonical_poster_registration(raw):
     """Swap a numerically identical poster recipe for the exact pinned contract copy, in place."""
+    if isinstance(raw, dict) and raw.get('operation') == 'register_recipe' and additions.targeted(raw.get('payload')):
+        scope = additions.scope_for(raw['payload'])
+        exact = scope.RECIPES.get(raw['payload'].get('recipe_id'))
+        if exact is not None and _same_json_value(raw['payload'], exact):
+            raw['payload'] = scope.template(exact['recipe_id'])
+        return raw
     if isinstance(raw, dict) and raw.get('operation') == 'register_recipe' and isinstance(raw.get('payload'), dict) and poster_topics.targeted(raw['payload']):
         exact = poster_topics.RECIPES.get(raw['payload'].get('recipe_id'))
         if exact is not None and _same_json_value(raw['payload'], exact):
@@ -77,6 +86,8 @@ def canonical_poster_registration(raw):
 def validate_command(raw):
     from contract import keys
     canonical_poster_registration(raw)
+    if additions.command_targeted(raw):
+        return additions.scope_for(raw['payload']).validate_command(raw)
     if isinstance(raw, dict) and (poster_topics.targeted(raw.get("payload")) or (raw.get("operation") == "self_check" and isinstance(raw.get("payload"), dict) and raw["payload"].get("contract_id") == poster_topics.CONTRACT_ID)):
         return poster_topics.validate_command(raw)
     if isinstance(raw, dict) and (posters_v4.targeted(raw.get("payload")) or (raw.get("operation") == "self_check" and isinstance(raw.get("payload"), dict) and raw["payload"].get("contract_id") == posters_v4.CONTRACT_ID)):

@@ -28,6 +28,15 @@ while IFS= read -r file; do
     install -m 644 "$SRC/$file" "$REL/$file"
   fi
 done < "$SRC/poster-text-fix-runtime.txt"
+# New exact campaigns share one verified inventory; installation never produces.
+while IFS= read -r file; do
+  [[ "$file" =~ ^poster_additions(_[a-z]+)?\.py$|^poster-topics-(zh|batch2)-v2-contract\.json$ ]] || exit 3
+  if [ -e "$REL/$file" ]; then
+    cmp -s "$SRC/$file" "$REL/$file" || exit 3
+  else
+    install -m 644 "$SRC/$file" "$REL/$file"
+  fi
+done < "$SRC/poster-additions-runtime.txt"
 mkdir -p /var/lib/kylo-video-factory/work /var/lib/kylo-video-factory/recipes /etc/kylo-video-factory
 chmod 700 /etc/kylo-video-factory /var/lib/kylo-video-factory
 if [ ! -e /etc/kylo-video-factory/config.json ]; then

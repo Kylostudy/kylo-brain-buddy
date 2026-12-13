@@ -1,0 +1,2253 @@
+{
+ "schema": "kylo-poster-topics-zh-supplement-contract-v2",
+ "contract_id": "kylo-poster-topics-20261214-zh-v2",
+ "campaign_id": "poster-topics-20261214-zh-v2",
+ "parent_campaign_id": "poster-topics-20261214-v1",
+ "parent_contract_sha256": "1a43b0a4a91a1b3077fdf751f025f38d12dcbb82568f1fd7e1d42dc630889304",
+ "package_sha256": "880e402fcaa423fc09ba6a6ad938b8dc9422fdf83a5c6d8ce0788bcdba70c768",
+ "languages": [
+  "zh"
+ ],
+ "total_videos": 10,
+ "recipes": [
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-01-ielts-iras-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 1,
+   "topic": "ielts-iras",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/ielts-iras-s1",
+     "bytes": 63155,
+     "sha256": "6e1a72f3747a913c982004bd01a7739e45a63f1b33e15187601f9cf445ae8d9b",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-iras-s1",
+     "bytes": 640,
+     "sha256": "66c7b91039c767c26945a059efcc45473be426e49d3be8d891577f32887394f4",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s1.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-iras-s2",
+     "bytes": 33480,
+     "sha256": "0b3410168a588d61671d1d4740604a6a1f75b5545c4c80a83f5e3aaa7f15b66b",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-iras-s2",
+     "bytes": 311,
+     "sha256": "4843f1aa6a372a79b6df203972e4ad5ebb78bc4bf0417ba1ec0b312e9387645b",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s2.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-iras-s3",
+     "bytes": 85307,
+     "sha256": "4ccf442c3185020304f335fa93fac0a84b9b172ab5217b6c8d693cce607710b6",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-iras-s3",
+     "bytes": 694,
+     "sha256": "e508042f08d6a30ca52137b8ca21a91e62b92446fdb5689de2ff6a5cd0df89bb",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s3.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-iras-s4",
+     "bytes": 57304,
+     "sha256": "5615d0b1ae4a354945892b37e3ca9d5942e9398936e9f2b47f9d9f9da2cdaa39",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s4.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-iras-s4",
+     "bytes": 514,
+     "sha256": "9b75efeada53326764cb788d707dc46e1b2ebb85d6b51b1e4ea2288d0f102351",
+     "source_path": "clips-waveform-v2/zh/ielts-iras-s4.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-01-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "ielts-iras",
+     "kind": "ielts",
+     "exam": "IELTS",
+     "opening_exam_name": "IELTS",
+     "opening_exam_name_end_seconds": 1.08,
+     "poster_texts": {
+      "short_title": "IELTS",
+      "headline": "IELTS 写作：40分钟写篇作文？",
+      "highlight": "250词作文 • 即时反馈",
+      "footer": "免费15分钟练习测试，无需注册"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-01-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 574,
+     "duration_ms": 19133,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 4200
+      },
+      {
+       "start_ms": 4200,
+       "end_ms": 6533
+      },
+      {
+       "start_ms": 6533,
+       "end_ms": 12100
+      },
+      {
+       "start_ms": 12100,
+       "end_ms": 15933
+      },
+      {
+       "start_ms": 15933,
+       "end_ms": 19133
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "ielts-iras-s1",
+       "audio": "audio/zh/ielts-iras-s1",
+       "alignment": "alignment/zh/ielts-iras-s1",
+       "display": "IELTS Writing：要在40分钟内写完一篇作文？",
+       "spoken": "IELTS Writing：要在四十分钟内写完一篇作文？",
+       "start_frame": 0,
+       "frames": 126,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 3.893311
+      },
+      {
+       "line": "ielts-iras-s2",
+       "audio": "audio/zh/ielts-iras-s2",
+       "alignment": "alignment/zh/ielts-iras-s2",
+       "display": "很多人一开头就卡住了。",
+       "spoken": "很多人一开头就卡住了。",
+       "start_frame": 126,
+       "frames": 70,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 2.038617
+      },
+      {
+       "line": "ielts-iras-s3",
+       "audio": "audio/zh/ielts-iras-s3",
+       "alignment": "alignment/zh/ielts-iras-s3",
+       "display": "来做 Kylo 的免费15分钟练习测试，马上看看自己错在哪！",
+       "spoken": "来做 Kylo 的免费十五分钟练习测试，马上看看自己错在哪！",
+       "start_frame": 196,
+       "frames": 167,
+       "visual": "exam-poster",
+       "overlay": [
+        "以百分比显示练习结果",
+        "不是官方考试分数"
+       ],
+       "audio_duration_seconds": 5.2778
+      },
+      {
+       "line": "ielts-iras-s4",
+       "audio": "audio/zh/ielts-iras-s4",
+       "alignment": "alignment/zh/ielts-iras-s4",
+       "display": "无需注册，来 kylo.study 就能练。",
+       "spoken": "无需注册，来 kylo点study 就能练。",
+       "start_frame": 363,
+       "frames": 115,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 3.527596
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 478,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-02-ielts-szobeli-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 2,
+   "topic": "ielts-szobeli",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/ielts-szobeli-s1",
+     "bytes": 90741,
+     "sha256": "ee67f95ba184179ad9c6ab157188aca75f242b0a6cbe4cb6a7dd78dcd4917c16",
+     "source_path": "clips-waveform-v2/zh/ielts-szobeli-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-szobeli-s1",
+     "bytes": 762,
+     "sha256": "f91ef7821e45d4b137844537294479bb53d7eefb285746a63db006ed9da60592",
+     "source_path": "clips-waveform-v2/zh/ielts-szobeli-s1.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-szobeli-s2",
+     "bytes": 79456,
+     "sha256": "bc081a18d54428a46751f81e3ce708d50b4fb9ada08cef16654b87e09df24c2c",
+     "source_path": "clips-waveform-v2/zh/ielts-szobeli-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-szobeli-s2",
+     "bytes": 578,
+     "sha256": "85d98e50962e60a20e7ed16d1088927c390364b49a401b103733dc313c9898bc",
+     "source_path": "clips-waveform-v2/zh/ielts-szobeli-s2.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-szobeli-s3",
+     "bytes": 91995,
+     "sha256": "7246686751b31301c3e9d4cec00cc81312708d2e368b43e02e3993b0b7340881",
+     "source_path": "clips-waveform-v2/zh/ielts-szobeli-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-szobeli-s3",
+     "bytes": 678,
+     "sha256": "9379c3c3c36bbf898b70c4a50ddc12ae1762c4150f41409dfdb46ea8333e8f18",
+     "source_path": "clips-waveform-v2/zh/ielts-szobeli-s3.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-02-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "ielts-szobeli",
+     "kind": "ielts",
+     "exam": "IELTS",
+     "opening_exam_name": "IELTS",
+     "opening_exam_name_end_seconds": 1.451,
+     "poster_texts": {
+      "short_title": "IELTS",
+      "headline": "IELTS 口语：连续说满2分钟？",
+      "highlight": "话题卡 • 计时器 • 流利度",
+      "footer": "轻松练习无压力，无需注册！"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-02-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 609,
+     "duration_ms": 20300,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 5900
+      },
+      {
+       "start_ms": 5900,
+       "end_ms": 11100
+      },
+      {
+       "start_ms": 11100,
+       "end_ms": 17100
+      },
+      {
+       "start_ms": 17100,
+       "end_ms": 20300
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "ielts-szobeli-s1",
+       "audio": "audio/zh/ielts-szobeli-s1",
+       "alignment": "alignment/zh/ielts-szobeli-s1",
+       "display": "IELTS Speaking：拿到一个话题，你要不停顿地说上2分钟。",
+       "spoken": "IELTS Speaking：拿到一个话题，你要不停顿地说上两分钟。",
+       "start_frame": 0,
+       "frames": 177,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 5.617392
+      },
+      {
+       "line": "ielts-szobeli-s2",
+       "audio": "audio/zh/ielts-szobeli-s2",
+       "alignment": "alignment/zh/ielts-szobeli-s2",
+       "display": "Kylo 模拟考官，帮你计时，还会评估你的发音。",
+       "spoken": "Kylo 模拟考官，帮你计时，还会评估你的发音。",
+       "start_frame": 177,
+       "frames": 156,
+       "visual": "exam-poster",
+       "overlay": [
+        "以百分比显示练习结果",
+        "不是官方考试分数"
+       ],
+       "audio_duration_seconds": 4.912086
+      },
+      {
+       "line": "ielts-szobeli-s3",
+       "audio": "audio/zh/ielts-szobeli-s3",
+       "alignment": "alignment/zh/ielts-szobeli-s3",
+       "display": "来 kylo.study 免费做15分钟练习测试，无需注册！",
+       "spoken": "来 kylo点study 免费做十五分钟练习测试，无需注册！",
+       "start_frame": 333,
+       "frames": 180,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 5.69576
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 513,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-03-ielts-hallas-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 3,
+   "topic": "ielts-hallas",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/ielts-hallas-s1",
+     "bytes": 72351,
+     "sha256": "408faae66b49acf9a8a8e75bdc761f33e6e5917b9787bcf31b374d9a847f937e",
+     "source_path": "clips-waveform-v2/zh/ielts-hallas-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-hallas-s1",
+     "bytes": 741,
+     "sha256": "f858735436153fd9d9bb30f199771c3c1b67c64b6ee5805e2d0410df9c085a73",
+     "source_path": "clips-waveform-v2/zh/ielts-hallas-s1.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-hallas-s2",
+     "bytes": 105369,
+     "sha256": "8e04cd5e202eccdab72996521cb76110888fb82001f1088d3da85c55fdde8469",
+     "source_path": "clips-waveform-v2/zh/ielts-hallas-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-hallas-s2",
+     "bytes": 951,
+     "sha256": "a882c9ec423df090ca70f821ffebc9285c48108bb12c622d93d9a9b548d1583a",
+     "source_path": "clips-waveform-v2/zh/ielts-hallas-s2.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-03-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "ielts-hallas",
+     "kind": "ielts",
+     "exam": "IELTS",
+     "opening_exam_name": "IELTS",
+     "opening_exam_name_end_seconds": 0.917,
+     "poster_texts": {
+      "short_title": "IELTS",
+      "headline": "IELTS 听力：只放一遍！",
+      "highlight": "英式与澳式口音 • 易错陷阱",
+      "footer": "来 kylo.study 免费做15分钟练习测试"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-03-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 451,
+     "duration_ms": 15033,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 5000
+      },
+      {
+       "start_ms": 5000,
+       "end_ms": 11833
+      },
+      {
+       "start_ms": 11833,
+       "end_ms": 15033
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "ielts-hallas-s1",
+       "audio": "audio/zh/ielts-hallas-s1",
+       "alignment": "alignment/zh/ielts-hallas-s1",
+       "display": "IELTS Listening 不会重播，漏听一个词，就可能丢分。",
+       "spoken": "IELTS Listening 不会重播，漏听一个词，就可能丢分。",
+       "start_frame": 0,
+       "frames": 150,
+       "visual": "exam-poster",
+       "overlay": [
+        "以百分比显示练习结果",
+        "不是官方考试分数"
+       ],
+       "audio_duration_seconds": 4.468005
+      },
+      {
+       "line": "ielts-hallas-s2",
+       "audio": "audio/zh/ielts-hallas-s2",
+       "alignment": "alignment/zh/ielts-hallas-s2",
+       "display": "来 kylo.study，用 Kylo 的免费15分钟练习测试挑战你的听力，无需注册！",
+       "spoken": "来 kylo点study，用 Kylo 的免费十五分钟练习测试挑战你的听力，无需注册！",
+       "start_frame": 150,
+       "frames": 205,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 6.531678
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 355,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-04-ielts-olvasas-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 4,
+   "topic": "ielts-olvasas",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/ielts-olvasas-s1",
+     "bytes": 67335,
+     "sha256": "f0894e012ddd1f728e761b585ab01bc41275d9cd271558f3becda9d7941d018d",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-olvasas-s1",
+     "bytes": 865,
+     "sha256": "fa4ee9f653f2b3751ec387f3e3d68fe12217962eecfa4d88807f2cca04ef6ed5",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s1.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-olvasas-s2",
+     "bytes": 67335,
+     "sha256": "54882b9579b9737d4997d77eeab52e908be024a80e0bae1833c958b05afa7a1b",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-olvasas-s2",
+     "bytes": 496,
+     "sha256": "e8ca109843dc6a7a10e53d16b4055f0734fa8668a36b6f162ddbaf8e899f8686",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s2.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-olvasas-s3",
+     "bytes": 79038,
+     "sha256": "ef70cce835002111cde421bcf1a1f75d040690b200c8ce213533203a008faf9f",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-olvasas-s3",
+     "bytes": 614,
+     "sha256": "5bb366eb8b95d4ed455b7ea569d743bdda9a1e7efd362343ed494b7594a3e597",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s3.align.json"
+    },
+    {
+     "key": "audio/zh/ielts-olvasas-s4",
+     "bytes": 81964,
+     "sha256": "f67c0f1545a2983f220247e3f53fb9497da898daa899272f93288adb711ad190",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s4.mp3"
+    },
+    {
+     "key": "alignment/zh/ielts-olvasas-s4",
+     "bytes": 688,
+     "sha256": "393698fa5f9d78e991757caf4626ab1d16d9935bf2cbb42678a53218b276fbca",
+     "source_path": "clips-waveform-v2/zh/ielts-olvasas-s4.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-04-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "ielts-olvasas",
+     "kind": "ielts",
+     "exam": "IELTS",
+     "opening_exam_name": "IELTS",
+     "opening_exam_name_end_seconds": 0.917,
+     "poster_texts": {
+      "short_title": "IELTS",
+      "headline": "True、False 还是 Not Given？",
+      "highlight": "IELTS 最难题型 • 讲透判断逻辑",
+      "footer": "免费15分钟练习测试，无需注册"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-04-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 681,
+     "duration_ms": 22700,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 4467
+      },
+      {
+       "start_ms": 4467,
+       "end_ms": 8933
+      },
+      {
+       "start_ms": 8933,
+       "end_ms": 14133
+      },
+      {
+       "start_ms": 14133,
+       "end_ms": 19500
+      },
+      {
+       "start_ms": 19500,
+       "end_ms": 22700
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "ielts-olvasas-s1",
+       "audio": "audio/zh/ielts-olvasas-s1",
+       "alignment": "alignment/zh/ielts-olvasas-s1",
+       "display": "IELTS Reading：该选 True、False，还是 Not Given？",
+       "spoken": "IELTS Reading：该选 True、False，还是 Not Given？",
+       "start_frame": 0,
+       "frames": 134,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 4.154535
+      },
+      {
+       "line": "ielts-olvasas-s2",
+       "audio": "audio/zh/ielts-olvasas-s2",
+       "alignment": "alignment/zh/ielts-olvasas-s2",
+       "display": "是原文没提到，还是题目里的说法确实不对？",
+       "spoken": "是原文没提到，还是题目里的说法确实不对？",
+       "start_frame": 134,
+       "frames": 134,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 4.154535
+      },
+      {
+       "line": "ielts-olvasas-s3",
+       "audio": "audio/zh/ielts-olvasas-s3",
+       "alignment": "alignment/zh/ielts-olvasas-s3",
+       "display": "Kylo 帮你看清逻辑陷阱，减少考试中不必要的失分。",
+       "spoken": "Kylo 帮你看清逻辑陷阱，减少考试中不必要的失分。",
+       "start_frame": 268,
+       "frames": 156,
+       "visual": "exam-poster",
+       "overlay": [
+        "以百分比显示练习结果",
+        "不是官方考试分数"
+       ],
+       "audio_duration_seconds": 4.885964
+      },
+      {
+       "line": "ielts-olvasas-s4",
+       "audio": "audio/zh/ielts-olvasas-s4",
+       "alignment": "alignment/zh/ielts-olvasas-s4",
+       "display": "来 kylo.study 免费做15分钟练习测试，无需注册！",
+       "spoken": "来 kylo点study 免费做十五分钟练习测试，无需注册！",
+       "start_frame": 424,
+       "frames": 161,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 5.068821
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 585,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-05-iskola-fizika-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 5,
+   "topic": "iskola-fizika",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/iskola-fizika-s1",
+     "bytes": 46855,
+     "sha256": "1ac2459adb9d31620417f38c50311d403102e3d36fccbf6866914ae87bcc241d",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-fizika-s1",
+     "bytes": 397,
+     "sha256": "54871210fb2f13b173654d4e34df81940976d5179166f848901e4cb01500c2fc",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s1.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-fizika-s2",
+     "bytes": 36406,
+     "sha256": "e9f22cee27c5978973c580bb47908d48ec2ae919f37198b75ae901a7f9eef28e",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-fizika-s2",
+     "bytes": 294,
+     "sha256": "ca9c1ae1898fb8bdb87489952960f164ed958a60286bcfccf252cc8a085d26f8",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s2.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-fizika-s3",
+     "bytes": 84471,
+     "sha256": "4d20b84a5d81c7a26ff8877718b50d8b9e4e8168e888dcab2d24eb87e6ac576d",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-fizika-s3",
+     "bytes": 635,
+     "sha256": "557dc6c33bf62440a8a607fa9bb030a4aef6118c299b5de86819abb61f36c1c8",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s3.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-fizika-s4",
+     "bytes": 54378,
+     "sha256": "554e99bbce7421679b74c98ca66933c6aa23c5685800b10033f00551facab594",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s4.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-fizika-s4",
+     "bytes": 459,
+     "sha256": "88cf8ea4675b730fd3eac0301bee89d8035c0d4ad797f8941b31f1b45e812cac",
+     "source_path": "clips-waveform-v2/zh/iskola-fizika-s4.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-05-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "iskola-fizika",
+     "kind": "iskola",
+     "exam": null,
+     "opening_exam_name": null,
+     "opening_exam_name_end_seconds": null,
+     "poster_texts": {
+      "short_title": "物理",
+      "headline": "物理考试：斜面题怎么做？",
+      "highlight": "力的分解 • 一步步引导",
+      "footer": "免费试用14天！"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-05-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 542,
+     "duration_ms": 18067,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 3167
+      },
+      {
+       "start_ms": 3167,
+       "end_ms": 5700
+      },
+      {
+       "start_ms": 5700,
+       "end_ms": 11233
+      },
+      {
+       "start_ms": 11233,
+       "end_ms": 14867
+      },
+      {
+       "start_ms": 14867,
+       "end_ms": 18067
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "iskola-fizika-s1",
+       "audio": "audio/zh/iskola-fizika-s1",
+       "alignment": "alignment/zh/iskola-fizika-s1",
+       "display": "物体沿斜面下滑，加速度怎么求？",
+       "spoken": "物体沿斜面下滑，加速度怎么求？",
+       "start_frame": 0,
+       "frames": 95,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 2.874535
+      },
+      {
+       "line": "iskola-fizika-s2",
+       "audio": "audio/zh/iskola-fizika-s2",
+       "alignment": "alignment/zh/iskola-fizika-s2",
+       "display": "你不用死记硬背公式。",
+       "spoken": "你不用死记硬背公式。",
+       "start_frame": 95,
+       "frames": 76,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 2.221474
+      },
+      {
+       "line": "iskola-fizika-s3",
+       "audio": "audio/zh/iskola-fizika-s3",
+       "alignment": "alignment/zh/iskola-fizika-s3",
+       "display": "Kylo 用提问引导你正确分解力，让你自己解出这道题。",
+       "spoken": "Kylo 用提问引导你正确分解力，让你自己解出这道题。",
+       "start_frame": 171,
+       "frames": 166,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 5.225556
+      },
+      {
+       "line": "iskola-fizika-s4",
+       "audio": "audio/zh/iskola-fizika-s4",
+       "alignment": "alignment/zh/iskola-fizika-s4",
+       "display": "来 kylo.study 免费试试吧！",
+       "spoken": "来 kylo点study 免费试试吧！",
+       "start_frame": 337,
+       "frames": 109,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 3.344739
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 446,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-06-iskola-kemia-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 6,
+   "topic": "iskola-kemia",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/iskola-kemia-s1",
+     "bytes": 58558,
+     "sha256": "7a60366db4695fe5569cce8b4dc3c51a319f5c2b722b80bbbc4133ee8f0e0baa",
+     "source_path": "clips-waveform-v2/zh/iskola-kemia-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-kemia-s1",
+     "bytes": 410,
+     "sha256": "d0c26e4f58b5b9d53ef3f0c22ec2fc74786b78dcb8b385a2248b759e1c32e78f",
+     "source_path": "clips-waveform-v2/zh/iskola-kemia-s1.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-kemia-s2",
+     "bytes": 100772,
+     "sha256": "dfa66b613c1d5eb2a55804dd54a84a37a4c68f24808841006f7942b4a49e7b58",
+     "source_path": "clips-waveform-v2/zh/iskola-kemia-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-kemia-s2",
+     "bytes": 781,
+     "sha256": "af7fb2782cfae7a75d167e59389010af88c5c6f94c49bfba34728049e8d03049",
+     "source_path": "clips-waveform-v2/zh/iskola-kemia-s2.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-kemia-s3",
+     "bytes": 64409,
+     "sha256": "54fa6518182434da2c1281e538971c94a6db9607b52b19d515b0a8fe62e30c82",
+     "source_path": "clips-waveform-v2/zh/iskola-kemia-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-kemia-s3",
+     "bytes": 566,
+     "sha256": "b05c92bd2f3fe4792da5c8318fce2c8d8398a46c1cf0e6ed56f7316ce150d453",
+     "source_path": "clips-waveform-v2/zh/iskola-kemia-s3.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-06-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "iskola-kemia",
+     "kind": "iskola",
+     "exam": null,
+     "opening_exam_name": null,
+     "opening_exam_name_end_seconds": null,
+     "poster_texts": {
+      "short_title": "化学",
+      "headline": "化学考试：酸和 pH 弄懂了吗？",
+      "highlight": "稀释 • 氢离子 • 讲清原理",
+      "footer": "免费试用14天！"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-06-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 539,
+     "duration_ms": 17967,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 3933
+      },
+      {
+       "start_ms": 3933,
+       "end_ms": 10500
+      },
+      {
+       "start_ms": 10500,
+       "end_ms": 14767
+      },
+      {
+       "start_ms": 14767,
+       "end_ms": 17967
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "iskola-kemia-s1",
+       "audio": "audio/zh/iskola-kemia-s1",
+       "alignment": "alignment/zh/iskola-kemia-s1",
+       "display": "稀释盐酸，pH 会升高还是降低？",
+       "spoken": "稀释盐酸，皮诶尺会升高还是降低？",
+       "start_frame": 0,
+       "frames": 118,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 3.605964
+      },
+      {
+       "line": "iskola-kemia-s2",
+       "audio": "audio/zh/iskola-kemia-s2",
+       "alignment": "alignment/zh/iskola-kemia-s2",
+       "display": "如果你把公式弄混了，Kylo 会反过来问你，一步步引导你推理出答案。",
+       "spoken": "如果你把公式弄混了，Kylo 会反过来问你，一步步引导你推理出答案。",
+       "start_frame": 118,
+       "frames": 197,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 6.244331
+      },
+      {
+       "line": "iskola-kemia-s3",
+       "audio": "audio/zh/iskola-kemia-s3",
+       "alignment": "alignment/zh/iskola-kemia-s3",
+       "display": "来 kylo.study，让它免费陪你复习备考！",
+       "spoken": "来 kylo点study，让它免费陪你复习备考！",
+       "start_frame": 315,
+       "frames": 128,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 3.971678
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 443,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-07-iskola-tortenelem-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 7,
+   "topic": "iskola-tortenelem",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/iskola-tortenelem-s1",
+     "bytes": 71097,
+     "sha256": "4d23bf7eb9fc77a9f5eaab1048389e170825919eeb17cf932eeedf5d2289dad9",
+     "source_path": "clips-waveform-v2/zh/iskola-tortenelem-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-tortenelem-s1",
+     "bytes": 539,
+     "sha256": "3691af5a31b4075feee07707fa650f07c6b10e20de989e0aa2b34058d04897a0",
+     "source_path": "clips-waveform-v2/zh/iskola-tortenelem-s1.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-tortenelem-s2",
+     "bytes": 93666,
+     "sha256": "f059d9d23dbcfe920352f0c2546b6f024bc9a880d31b6c2feb11f3d0a78b3e9f",
+     "source_path": "clips-waveform-v2/zh/iskola-tortenelem-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-tortenelem-s2",
+     "bytes": 667,
+     "sha256": "4bdf9984f1cef3a0dd8045624daed75628c6c4d5e5813ec2cc2dd140009f50c9",
+     "source_path": "clips-waveform-v2/zh/iskola-tortenelem-s2.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-tortenelem-s3",
+     "bytes": 59394,
+     "sha256": "dd520a98eab8e52aca8d4dc42b5467cdd7444acf46d3dc5fb9dfaf5e8a025107",
+     "source_path": "clips-waveform-v2/zh/iskola-tortenelem-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-tortenelem-s3",
+     "bytes": 520,
+     "sha256": "937c2bc24fa143f1522b789f953ff23e0cd44ef97cae0ce34e8478fb1787c116",
+     "source_path": "clips-waveform-v2/zh/iskola-tortenelem-s3.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-07-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "iskola-tortenelem",
+     "kind": "iskola",
+     "exam": null,
+     "opening_exam_name": null,
+     "opening_exam_name_end_seconds": null,
+     "poster_texts": {
+      "short_title": "历史",
+      "headline": "历史考试：材料分析怎么答？",
+      "highlight": "不死记硬背 • 抓住关键概念",
+      "footer": "免费试用14天！"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-07-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 538,
+     "duration_ms": 17933,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 4667
+      },
+      {
+       "start_ms": 4667,
+       "end_ms": 10767
+      },
+      {
+       "start_ms": 10767,
+       "end_ms": 14733
+      },
+      {
+       "start_ms": 14733,
+       "end_ms": 17933
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "iskola-tortenelem-s1",
+       "audio": "audio/zh/iskola-tortenelem-s1",
+       "alignment": "alignment/zh/iskola-tortenelem-s1",
+       "display": "历史考试的材料题，你总看不懂它到底在问什么？",
+       "spoken": "历史考试的材料题，你总看不懂它到底在问什么？",
+       "start_frame": 0,
+       "frames": 140,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 4.389637
+      },
+      {
+       "line": "iskola-tortenelem-s2",
+       "audio": "audio/zh/iskola-tortenelem-s2",
+       "alignment": "alignment/zh/iskola-tortenelem-s2",
+       "display": "Kylo 教你抓住材料里的关键信息，围绕得分要点组织答案。",
+       "spoken": "Kylo 教你抓住材料里的关键信息，围绕得分要点组织答案。",
+       "start_frame": 140,
+       "frames": 183,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 5.800249
+      },
+      {
+       "line": "iskola-tortenelem-s3",
+       "audio": "audio/zh/iskola-tortenelem-s3",
+       "alignment": "alignment/zh/iskola-tortenelem-s3",
+       "display": "来 kylo.study 免费试用14天吧！",
+       "spoken": "来 kylo点study 免费试用十四天吧！",
+       "start_frame": 323,
+       "frames": 119,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 3.658209
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 442,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-08-iskola-nyelvtan-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 8,
+   "topic": "iskola-nyelvtan",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/iskola-nyelvtan-s1",
+     "bytes": 71515,
+     "sha256": "67923a43c50800a4568acba3bb2e765b072e8297336e0e826be4fb36869e3942",
+     "source_path": "clips-waveform-v2/zh/iskola-nyelvtan-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-nyelvtan-s1",
+     "bytes": 537,
+     "sha256": "aa85963faf8c243102bbabfa104b7d84265491522a008eba728a8b54be6014f3",
+     "source_path": "clips-waveform-v2/zh/iskola-nyelvtan-s1.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-nyelvtan-s2",
+     "bytes": 69007,
+     "sha256": "0e03bde58dd6b43047666507c54908a57f4ea404282ffc0272ffb8b7f15be89c",
+     "source_path": "clips-waveform-v2/zh/iskola-nyelvtan-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-nyelvtan-s2",
+     "bytes": 566,
+     "sha256": "9d9d5c43a387c30dacb0470fdabcb99accb2d0cee1fbe6b7efdcf75282039116",
+     "source_path": "clips-waveform-v2/zh/iskola-nyelvtan-s2.align.json"
+    },
+    {
+     "key": "audio/zh/iskola-nyelvtan-s3",
+     "bytes": 69425,
+     "sha256": "7c6e4026c3fefab28e2db7d0c625d2c5b264738fb3cd1927d70ca112d5705a94",
+     "source_path": "clips-waveform-v2/zh/iskola-nyelvtan-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/iskola-nyelvtan-s3",
+     "bytes": 584,
+     "sha256": "7f2f3bd120efee11a79263e6b3e927d449fd69ca370a46d95c1bb6b3eea52d3d",
+     "source_path": "clips-waveform-v2/zh/iskola-nyelvtan-s3.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-08-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "iskola-nyelvtan",
+     "kind": "iskola",
+     "exam": null,
+     "opening_exam_name": null,
+     "opening_exam_name_end_seconds": null,
+     "poster_texts": {
+      "short_title": "语文语法",
+      "headline": "语文语法：复句怎么分析？",
+      "highlight": "理清分句关系 • 句子结构轻松分析",
+      "footer": "免费试用14天！"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-08-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 512,
+     "duration_ms": 17067,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 4733
+      },
+      {
+       "start_ms": 4733,
+       "end_ms": 9300
+      },
+      {
+       "start_ms": 9300,
+       "end_ms": 13867
+      },
+      {
+       "start_ms": 13867,
+       "end_ms": 17067
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "iskola-nyelvtan-s1",
+       "audio": "audio/zh/iskola-nyelvtan-s1",
+       "alignment": "alignment/zh/iskola-nyelvtan-s1",
+       "display": "漏看一个关联词，整个句子的结构就可能分析错。",
+       "spoken": "漏看一个关联词，整个句子的结构就可能分析错。",
+       "start_frame": 0,
+       "frames": 142,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 4.41576
+      },
+      {
+       "line": "iskola-nyelvtan-s2",
+       "audio": "audio/zh/iskola-nyelvtan-s2",
+       "alignment": "alignment/zh/iskola-nyelvtan-s2",
+       "display": "跟着 Kylo 的提问，你很快就能理清句子结构。",
+       "spoken": "跟着 Kylo 的提问，你很快就能理清句子结构。",
+       "start_frame": 142,
+       "frames": 137,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 4.259025
+      },
+      {
+       "line": "iskola-nyelvtan-s3",
+       "audio": "audio/zh/iskola-nyelvtan-s3",
+       "alignment": "alignment/zh/iskola-nyelvtan-s3",
+       "display": "来 kylo.study 免费练习，为考试做准备！",
+       "spoken": "来 kylo点study 免费练习，为考试做准备！",
+       "start_frame": 279,
+       "frames": 137,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 4.285147
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 416,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-09-szimulacio-diak-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 9,
+   "topic": "szimulacio-diak",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/szimulacio-diak-s1",
+     "bytes": 26793,
+     "sha256": "bb8f39ad25f4d0be6a4257d9d76b7c953c9dcec93313370e4cfa6b47b2c6c4ea",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-diak-s1",
+     "bytes": 227,
+     "sha256": "20ca8eec4c8f5ccc2e2f1fc014e1c4cb5de4f3b05ff1bae4abc9aec598d4feeb",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s1.align.json"
+    },
+    {
+     "key": "audio/zh/szimulacio-diak-s2",
+     "bytes": 126685,
+     "sha256": "0d06914d44832e1561cf99c2a974129c4a1a7ebfd500a37e62e36b5eb2f7a63b",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-diak-s2",
+     "bytes": 904,
+     "sha256": "19933350df95790d2fe03700207dcfd3b9c4ab1318c1d51e3e0e9f9286e0faf3",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s2.align.json"
+    },
+    {
+     "key": "audio/zh/szimulacio-diak-s3",
+     "bytes": 34316,
+     "sha256": "586900474f4156b2a2027cd4696248f922c3257f6dd3bdc7e9ff0bcccd903091",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-diak-s3",
+     "bytes": 292,
+     "sha256": "011029b81423692f2d1dafb8c29474888177aa9225294eae163fe36e434b1db0",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s3.align.json"
+    },
+    {
+     "key": "audio/zh/szimulacio-diak-s4",
+     "bytes": 38078,
+     "sha256": "a0d7dbc9326641bfa99fb54d1578536a2141fbb3ed232c82bbc4e0727774f797",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s4.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-diak-s4",
+     "bytes": 454,
+     "sha256": "93b36ddc4afb0922b1d6ffdaf3b6494027f2e38f0b9cef9183e487aaf7a3629e",
+     "source_path": "clips-waveform-v2/zh/szimulacio-diak-s4.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-09-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "szimulacio-diak",
+     "kind": "szimulacio",
+     "exam": null,
+     "opening_exam_name": null,
+     "opening_exam_name_end_seconds": null,
+     "poster_texts": {
+      "short_title": "明天考试",
+      "headline": "明天就考试了？",
+      "highlight": "拍下课堂笔记！• Kylo 提前考考你",
+      "footer": "根据你老师讲的内容生成练习测试"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-09-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 550,
+     "duration_ms": 18333,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 1933
+      },
+      {
+       "start_ms": 1933,
+       "end_ms": 10100
+      },
+      {
+       "start_ms": 10100,
+       "end_ms": 12500
+      },
+      {
+       "start_ms": 12500,
+       "end_ms": 15133
+      },
+      {
+       "start_ms": 15133,
+       "end_ms": 18333
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "szimulacio-diak-s1",
+       "audio": "audio/zh/szimulacio-diak-s1",
+       "alignment": "alignment/zh/szimulacio-diak-s1",
+       "display": "明天就考试了？",
+       "spoken": "明天就考试了？",
+       "start_frame": 0,
+       "frames": 58,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 1.620658
+      },
+      {
+       "line": "szimulacio-diak-s2",
+       "audio": "audio/zh/szimulacio-diak-s2",
+       "alignment": "alignment/zh/szimulacio-diak-s2",
+       "display": "拍下你的课堂笔记，Kylo 就会据此生成练习测试，给出百分比结果，还会讲解错题。",
+       "spoken": "拍下你的课堂笔记，Kylo 就会据此生成练习测试，给出百分比结果，还会讲解错题。",
+       "start_frame": 58,
+       "frames": 245,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 7.863923
+      },
+      {
+       "line": "szimulacio-diak-s3",
+       "audio": "audio/zh/szimulacio-diak-s3",
+       "alignment": "alignment/zh/szimulacio-diak-s3",
+       "display": "不用再打无准备之仗！",
+       "spoken": "不用再打无准备之仗！",
+       "start_frame": 303,
+       "frames": 72,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 2.090862
+      },
+      {
+       "line": "szimulacio-diak-s4",
+       "audio": "audio/zh/szimulacio-diak-s4",
+       "alignment": "alignment/zh/szimulacio-diak-s4",
+       "display": "来 kylo.study 免费试试吧！",
+       "spoken": "来 kylo点study 免费试试吧！",
+       "start_frame": 375,
+       "frames": 79,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 2.325964
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 454,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  },
+  {
+   "schema_version": 1,
+   "recipe_id": "poster-topics-20261214-10-szimulacio-szulo-zh-v2",
+   "version": "v2",
+   "renderer": "poster-topics-v1",
+   "series": "poster",
+   "campaign_id": "poster-topics-20261214-zh-v2",
+   "topic_index": 10,
+   "topic": "szimulacio-szulo",
+   "editorial_week": "2026-12-14",
+   "languages": [
+    "zh"
+   ],
+   "files": [
+    {
+     "key": "audio/zh/szimulacio-szulo-s1",
+     "bytes": 72351,
+     "sha256": "f920df4990f8f841d55766c256860005a8f3a0c9dbb4154a0ff5460eb06d37b7",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s1.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-szulo-s1",
+     "bytes": 599,
+     "sha256": "e723938c0f5f7e33b02bf6b3d26f92e0eee0fcfb0f5712ac723dfc1cdc58c235",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s1.align.json"
+    },
+    {
+     "key": "audio/zh/szimulacio-szulo-s2",
+     "bytes": 37242,
+     "sha256": "2c13e6279523316223c612b770d9eecca7093f84e009aa3738194d9b9d944239",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s2.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-szulo-s2",
+     "bytes": 314,
+     "sha256": "ed74965643bfd6d380800d8f8fd9be2fcb71657e7342a0ca41febbd16014453b",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s2.align.json"
+    },
+    {
+     "key": "audio/zh/szimulacio-szulo-s3",
+     "bytes": 84471,
+     "sha256": "bc346ed5fdb6584cb2fd3304dc9b22b7b84f13f84cc73acb6e0fc6dafdcafada",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s3.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-szulo-s3",
+     "bytes": 658,
+     "sha256": "e263515f78af663c794ad67251d18375fc0ea1e11b5e4370a51a8122dc3ca544",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s3.align.json"
+    },
+    {
+     "key": "audio/zh/szimulacio-szulo-s4",
+     "bytes": 42675,
+     "sha256": "8e934a6beeec0e50113f5cf9b76cab13455209eec86957ce1cc35995d9875d34",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s4.mp3"
+    },
+    {
+     "key": "alignment/zh/szimulacio-szulo-s4",
+     "bytes": 449,
+     "sha256": "3a93a0a7577a60d6c17c1829311c9550c27cf3b0b127ef7a389aae97d765b7ad",
+     "source_path": "clips-waveform-v2/zh/szimulacio-szulo-s4.align.json"
+    },
+    {
+     "key": "audio/zh/brand-01",
+     "bytes": 31390,
+     "sha256": "0fb45d23b13f0d5a73eee2ea00d8c5a090ee891dcb5450b0513aeafa7cef2947",
+     "source_path": "clips/zh/brand-01.mp3"
+    },
+    {
+     "key": "alignment/zh/brand-01",
+     "bytes": 358,
+     "sha256": "0682ad02a72af20768160c35250f33e66df173902be0909d9805925c9dea8ae8",
+     "source_path": "clips/zh/brand-01.align.json"
+    }
+   ],
+   "videos": [
+    {
+     "video_id": "poster-topics-20261214-v1-10-zh",
+     "language": "zh",
+     "direction": "ltr",
+     "topic": "szimulacio-szulo",
+     "kind": "szimulacio",
+     "exam": null,
+     "opening_exam_name": null,
+     "opening_exam_name_end_seconds": null,
+     "poster_texts": {
+      "short_title": "明天考试",
+      "headline": "晚上8点：谁来考考孩子？",
+      "highlight": "拍张笔记就够了 • 百分比结果",
+      "footer": "有 kylo.study，全家晚上更从容"
+     },
+     "result_type": "practice_percentage",
+     "brand_slogan": "你的 AI 导师",
+     "poster_identity": "zh",
+     "scene": "poster-topic-10-v1",
+     "width": 1080,
+     "height": 1920,
+     "fps": 30,
+     "frames": 569,
+     "duration_ms": 18967,
+     "timing": [
+      {
+       "start_ms": 0,
+       "end_ms": 4767
+      },
+      {
+       "start_ms": 4767,
+       "end_ms": 7333
+      },
+      {
+       "start_ms": 7333,
+       "end_ms": 12867
+      },
+      {
+       "start_ms": 12867,
+       "end_ms": 15767
+      },
+      {
+       "start_ms": 15767,
+       "end_ms": 18967
+      }
+     ],
+     "official_exam_score": false,
+     "grades_promised": false,
+     "publish": false,
+     "overlay_human_reviewed": false,
+     "scenes": [
+      {
+       "line": "szimulacio-szulo-s1",
+       "audio": "audio/zh/szimulacio-szulo-s1",
+       "alignment": "alignment/zh/szimulacio-szulo-s1",
+       "display": "孩子明天考试，晚上8点的你已经没精力再提问检查了？",
+       "spoken": "孩子明天考试，晚上八点的你已经没精力再提问检查了？",
+       "start_frame": 0,
+       "frames": 143,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 4.468005
+      },
+      {
+       "line": "szimulacio-szulo-s2",
+       "audio": "audio/zh/szimulacio-szulo-s2",
+       "alignment": "alignment/zh/szimulacio-szulo-s2",
+       "display": "拍下孩子的课堂笔记吧！",
+       "spoken": "拍下孩子的课堂笔记吧！",
+       "start_frame": 143,
+       "frames": 77,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 2.273719
+      },
+      {
+       "line": "szimulacio-szulo-s3",
+       "audio": "audio/zh/szimulacio-szulo-s3",
+       "alignment": "alignment/zh/szimulacio-szulo-s3",
+       "display": "Kylo 会耐心陪孩子梳理知识，并显示准确的百分比结果。",
+       "spoken": "Kylo 会耐心陪孩子梳理知识，并显示准确的百分比结果。",
+       "start_frame": 220,
+       "frames": 166,
+       "visual": "exam-poster",
+       "overlay": null,
+       "audio_duration_seconds": 5.225556
+      },
+      {
+       "line": "szimulacio-szulo-s4",
+       "audio": "audio/zh/szimulacio-szulo-s4",
+       "alignment": "alignment/zh/szimulacio-szulo-s4",
+       "display": "来 kylo.study 免费试试吧！",
+       "spoken": "来 kylo点study 免费试试吧！",
+       "start_frame": 386,
+       "frames": 87,
+       "visual": "gold-dog-cta",
+       "overlay": null,
+       "audio_duration_seconds": 2.613311
+      },
+      {
+       "line": "brand-01",
+       "audio": "audio/zh/brand-01",
+       "alignment": "alignment/zh/brand-01",
+       "display": "Kylo。你的 AI 导师。",
+       "spoken": "Kylo。你的 AI 导师。",
+       "start_frame": 473,
+       "frames": 96,
+       "visual": "black-brand-outro",
+       "overlay": null,
+       "audio_duration_seconds": 1.908005
+      }
+     ]
+    }
+   ],
+   "publish": false,
+   "render_authorized": false
+  }
+ ],
+ "rules": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scene_counts": [
+   3,
+   4,
+   5
+  ],
+  "opening_exam_name_deadline_seconds": 3.0,
+  "feedback_min_frames": 150,
+  "black_outro_min_frames": 96,
+  "feedback_overlays": {
+   "zh": [
+    "以百分比显示练习结果",
+    "不是官方考试分数"
+   ]
+  },
+  "audio_policy": {
+   "playback_rate": 1,
+   "trim": false,
+   "regenerate": false,
+   "speed_filters": []
+  },
+  "percentage_value_allowed": false,
+  "official_exam_score": false,
+  "grades_promised": false,
+  "publish": false,
+  "overlay_human_reviewed": false,
+  "series_requires_archived_hu_trial_owner_approval": true,
+  "poster_text_layout": "headline large, highlight under it, scene caption, footer at bottom; short_title is metadata only",
+  "feedback_exam_topics": [
+   "ielts-iras",
+   "ielts-szobeli",
+   "ielts-hallas",
+   "ielts-olvasas"
+  ]
+ },
+ "identities": {
+  "zh": {
+   "title": "中文 — „上海朱印”",
+   "direction": "ltr",
+   "colors": {
+    "ink": "#14110F",
+    "paper": "#F4F0E6",
+    "muted": "#A8A29A",
+    "accent": "#C8102E",
+    "line": "rgba(244,240,230,0.18)"
+   },
+   "title_fonts": [
+    "FEP Noto Sans CJK SC",
+    "FEP Noto Sans"
+   ],
+   "body_fonts": [
+    "FEP Noto Sans CJK SC",
+    "FEP Noto Sans"
+   ],
+   "font_substitution": null
+  }
+ },
+ "system_fonts": {
+  "FEP Noto Sans": "Noto Sans",
+  "FEP Noto Serif": "Noto Serif",
+  "FEP Noto Naskh Arabic": "Noto Naskh Arabic",
+  "FEP Noto Sans Arabic": "Noto Sans Arabic",
+  "FEP Noto Serif Devanagari": "Noto Serif Devanagari",
+  "FEP Noto Sans Devanagari": "Noto Sans Devanagari",
+  "FEP Noto Sans CJK JP": "Noto Sans CJK JP",
+  "FEP Noto Sans CJK KR": "Noto Sans CJK KR",
+  "FEP Noto Sans CJK SC": "Noto Sans CJK SC"
+ },
+ "local_fonts": [
+  "Playfair Display",
+  "Archivo"
+ ],
+ "slogans": {
+  "zh": "你的 AI 导师"
+ },
+ "source_bindings": {
+  "campaign-draft.json": "f1912621cc58d9c17b7c90dc5e8686a1821ab266757b56814b0cf6e29a287d53",
+  "cut-points.json": "f96c660f3b8f42b9df4608d39638709ddd1a0c44edc43f9e58dbd03f293d7436",
+  "SHA256SUMS": "fcfbe55690fcea5d86d77e3d4640f6a78d925d0cfc8c20f2ff536f15ecb4e80a",
+  "source.json": "70d4bffd30a3cb440fecceff25403401b07fbd01b5b899f5f9847c239c89bfd8"
+ },
+ "narrations": [
+  {
+   "source_path": "narrations/zh/ielts-hallas.mp3",
+   "bytes": 176421,
+   "sha256": "15603539f9c5432556436d439c7681bf38b569dc7b7b44f00fd008e6f8a339a4"
+  },
+  {
+   "source_path": "narrations/zh/ielts-iras.mp3",
+   "bytes": 235772,
+   "sha256": "1efbef05444eea75ef802c0fd5ea15736f58ccc4487610f3fd5448fb18338c88"
+  },
+  {
+   "source_path": "narrations/zh/ielts-olvasas.mp3",
+   "bytes": 292196,
+   "sha256": "627cc3cced025c3445eebc00a1a1b35433c756389f96b6835fd7a1b4a2b92aed"
+  },
+  {
+   "source_path": "narrations/zh/ielts-szobeli.mp3",
+   "bytes": 259595,
+   "sha256": "e1ab2d4a56705101ed63656912c6e3fb98cf297c088e8dc19fbe5cab557ce444"
+  },
+  {
+   "source_path": "narrations/zh/iskola-fizika.mp3",
+   "bytes": 218635,
+   "sha256": "33197c4a9fafbbe491b61230f9eb37cc04c7162e643a233d25024b0314753fed"
+  },
+  {
+   "source_path": "narrations/zh/iskola-kemia.mp3",
+   "bytes": 221561,
+   "sha256": "95e9a66af0e28ab5d9b8f127f80a938782204595e605b4dffa5ea2ee81392b9f"
+  },
+  {
+   "source_path": "narrations/zh/iskola-nyelvtan.mp3",
+   "bytes": 207768,
+   "sha256": "ae0a5171e3525a9566cfa52f2547594c63066c20ffa19cd42f036d104919fec5"
+  },
+  {
+   "source_path": "narrations/zh/iskola-tortenelem.mp3",
+   "bytes": 221561,
+   "sha256": "47479a1ba261d0d72d67a2a270f0212bf9b095d4327794ff0a6c62fa2db43020"
+  },
+  {
+   "source_path": "narrations/zh/szimulacio-diak.mp3",
+   "bytes": 222397,
+   "sha256": "9cc71712d7b1d13e78d3e4d03650030dee1f6553af5badc50dab92e36c4b081b"
+  },
+  {
+   "source_path": "narrations/zh/szimulacio-szulo.mp3",
+   "bytes": 233682,
+   "sha256": "d5c0e32303990482791d546a0ab082027fa2e02efc0d30662f10c691ca14234b"
+  }
+ ],
+ "cut_points": [
+  {
+   "video": "zh/ielts-iras",
+   "narration": "narrations/zh/ielts-iras.mp3",
+   "narration_sha256": "1efbef05444eea75ef802c0fd5ea15736f58ccc4487610f3fd5448fb18338c88",
+   "narration_seconds": 14.675,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 3.888,
+     "silence_start": 3.696,
+     "silence_end": 4.081,
+     "silence_seconds": 0.384,
+     "margin_each_side_seconds": 0.192,
+     "timestamp_pause_seconds": 0.278
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 5.903,
+     "silence_start": 5.652,
+     "silence_end": 6.155,
+     "silence_seconds": 0.504,
+     "margin_each_side_seconds": 0.252,
+     "timestamp_pause_seconds": 0.0
+    },
+    {
+     "after_segment": 3,
+     "cut_seconds": 11.156,
+     "silence_start": 10.825,
+     "silence_end": 11.488,
+     "silence_seconds": 0.663,
+     "margin_each_side_seconds": 0.332,
+     "timestamp_pause_seconds": 0.511
+    }
+   ]
+  },
+  {
+   "video": "zh/ielts-szobeli",
+   "narration": "narrations/zh/ielts-szobeli.mp3",
+   "narration_sha256": "e1ab2d4a56705101ed63656912c6e3fb98cf297c088e8dc19fbe5cab557ce444",
+   "narration_seconds": 16.161,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 5.591,
+     "silence_start": 5.231,
+     "silence_end": 5.95,
+     "silence_seconds": 0.718,
+     "margin_each_side_seconds": 0.359,
+     "timestamp_pause_seconds": 0.0
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 10.477,
+     "silence_start": 9.98,
+     "silence_end": 10.973,
+     "silence_seconds": 0.993,
+     "margin_each_side_seconds": 0.496,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/ielts-hallas",
+   "narration": "narrations/zh/ielts-hallas.mp3",
+   "narration_sha256": "15603539f9c5432556436d439c7681bf38b569dc7b7b44f00fd008e6f8a339a4",
+   "narration_seconds": 10.96,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 4.449,
+     "silence_start": 4.162,
+     "silence_end": 4.736,
+     "silence_seconds": 0.574,
+     "margin_each_side_seconds": 0.287,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/ielts-olvasas",
+   "narration": "narrations/zh/ielts-olvasas.mp3",
+   "narration_sha256": "627cc3cced025c3445eebc00a1a1b35433c756389f96b6835fd7a1b4a2b92aed",
+   "narration_seconds": 18.204,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 4.135,
+     "silence_start": 3.786,
+     "silence_end": 4.484,
+     "silence_seconds": 0.698,
+     "margin_each_side_seconds": 0.349,
+     "timestamp_pause_seconds": 0.603
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 8.268,
+     "silence_start": 7.769,
+     "silence_end": 8.767,
+     "silence_seconds": 0.998,
+     "margin_each_side_seconds": 0.499,
+     "timestamp_pause_seconds": 0.813
+    },
+    {
+     "after_segment": 3,
+     "cut_seconds": 13.149,
+     "silence_start": 12.897,
+     "silence_end": 13.401,
+     "silence_seconds": 0.504,
+     "margin_each_side_seconds": 0.252,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/iskola-fizika",
+   "narration": "narrations/zh/iskola-fizika.mp3",
+   "narration_sha256": "33197c4a9fafbbe491b61230f9eb37cc04c7162e643a233d25024b0314753fed",
+   "narration_seconds": 13.607,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 2.863,
+     "silence_start": 2.553,
+     "silence_end": 3.172,
+     "silence_seconds": 0.619,
+     "margin_each_side_seconds": 0.309,
+     "timestamp_pause_seconds": 0.441
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 5.072,
+     "silence_start": 4.58,
+     "silence_end": 5.563,
+     "silence_seconds": 0.983,
+     "margin_each_side_seconds": 0.491,
+     "timestamp_pause_seconds": 0.0
+    },
+    {
+     "after_segment": 3,
+     "cut_seconds": 10.276,
+     "silence_start": 9.799,
+     "silence_end": 10.752,
+     "silence_seconds": 0.953,
+     "margin_each_side_seconds": 0.476,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/iskola-kemia",
+   "narration": "narrations/zh/iskola-kemia.mp3",
+   "narration_sha256": "95e9a66af0e28ab5d9b8f127f80a938782204595e605b4dffa5ea2ee81392b9f",
+   "narration_seconds": 13.793,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 3.604,
+     "silence_start": 3.102,
+     "silence_end": 4.105,
+     "silence_seconds": 1.003,
+     "margin_each_side_seconds": 0.501,
+     "timestamp_pause_seconds": 0.813
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 9.844,
+     "silence_start": 9.534,
+     "silence_end": 10.153,
+     "silence_seconds": 0.619,
+     "margin_each_side_seconds": 0.309,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/iskola-tortenelem",
+   "narration": "narrations/zh/iskola-tortenelem.mp3",
+   "narration_sha256": "47479a1ba261d0d72d67a2a270f0212bf9b095d4327794ff0a6c62fa2db43020",
+   "narration_seconds": 13.793,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 4.366,
+     "silence_start": 3.91,
+     "silence_end": 4.822,
+     "silence_seconds": 0.913,
+     "margin_each_side_seconds": 0.456,
+     "timestamp_pause_seconds": 0.697
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 10.139,
+     "silence_start": 9.576,
+     "silence_end": 10.703,
+     "silence_seconds": 1.127,
+     "margin_each_side_seconds": 0.564,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/iskola-nyelvtan",
+   "narration": "narrations/zh/iskola-nyelvtan.mp3",
+   "narration_sha256": "ae0a5171e3525a9566cfa52f2547594c63066c20ffa19cd42f036d104919fec5",
+   "narration_seconds": 12.91,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 4.41,
+     "silence_start": 3.926,
+     "silence_end": 4.894,
+     "silence_seconds": 0.968,
+     "margin_each_side_seconds": 0.484,
+     "timestamp_pause_seconds": 0.0
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 8.649,
+     "silence_start": 8.207,
+     "silence_end": 9.09,
+     "silence_seconds": 0.883,
+     "margin_each_side_seconds": 0.441,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  },
+  {
+   "video": "zh/szimulacio-diak",
+   "narration": "narrations/zh/szimulacio-diak.mp3",
+   "narration_sha256": "9cc71712d7b1d13e78d3e4d03650030dee1f6553af5badc50dab92e36c4b081b",
+   "narration_seconds": 13.839,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 1.603,
+     "silence_start": 1.157,
+     "silence_end": 2.05,
+     "silence_seconds": 0.893,
+     "margin_each_side_seconds": 0.446,
+     "timestamp_pause_seconds": 0.697
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 9.448,
+     "silence_start": 9.001,
+     "silence_end": 9.894,
+     "silence_seconds": 0.893,
+     "margin_each_side_seconds": 0.446,
+     "timestamp_pause_seconds": 0.0
+    },
+    {
+     "after_segment": 3,
+     "cut_seconds": 11.52,
+     "silence_start": 11.372,
+     "silence_end": 11.667,
+     "silence_seconds": 0.294,
+     "margin_each_side_seconds": 0.147,
+     "timestamp_pause_seconds": 0.209
+    }
+   ]
+  },
+  {
+   "video": "zh/szimulacio-szulo",
+   "narration": "narrations/zh/szimulacio-szulo.mp3",
+   "narration_sha256": "d5c0e32303990482791d546a0ab082027fa2e02efc0d30662f10c691ca14234b",
+   "narration_seconds": 14.536,
+   "cuts": [
+    {
+     "after_segment": 1,
+     "cut_seconds": 4.45,
+     "silence_start": 4.156,
+     "silence_end": 4.744,
+     "silence_seconds": 0.589,
+     "margin_each_side_seconds": 0.294,
+     "timestamp_pause_seconds": 0.325
+    },
+    {
+     "after_segment": 2,
+     "cut_seconds": 6.713,
+     "silence_start": 6.313,
+     "silence_end": 7.112,
+     "silence_seconds": 0.798,
+     "margin_each_side_seconds": 0.399,
+     "timestamp_pause_seconds": 0.604
+    },
+    {
+     "after_segment": 3,
+     "cut_seconds": 11.936,
+     "silence_start": 11.584,
+     "silence_end": 12.288,
+     "silence_seconds": 0.703,
+     "margin_each_side_seconds": 0.352,
+     "timestamp_pause_seconds": 0.0
+    }
+   ]
+  }
+ ],
+ "preservation": {
+  "parent_contract_unchanged": true,
+  "existing_260_videos_unchanged": true,
+  "original_video_ids_preserved": true,
+  "archive_overwrite": false,
+  "regenerate_existing_video": false,
+  "new_narration": false,
+  "new_hu_trial": false
+ },
+ "activation": {
+  "automatic_production": false,
+  "vps_verified": false,
+  "requires_preflight_ack": true,
+  "requires_existing_archived_hu_trial_owner_approval": true,
+  "new_hu_trial_allowed": false,
+  "publish": false
+ },
+ "verification": {
+  "scope": "local_package_hashes_audio_decode_alignment_scene_frames_only",
+  "hash_entries_checked": 80,
+  "unique_audio_decoded": 35,
+  "vps_verified": false,
+  "full_frame_layout_verified": false,
+  "human_translation_reviewed": false
+ },
+ "excluded_languages": {},
+ "trial": {
+  "recipe_id": "poster-topics-20261214-01-ielts-iras-v1",
+  "version": "v1",
+  "video_id": "poster-topics-20261214-v1-01-hu"
+ }
+}
