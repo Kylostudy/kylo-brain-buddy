@@ -1,0 +1,318 @@
+{
+ "contract_id": "kylo-poster-topics-20261214-zh-v2",
+ "contract_sha256": "6ec29bddbe01f42da92d5d1c1a7423bc81c547594ba6850c5e2fc6950161819d",
+ "package_sha256": "880e402fcaa423fc09ba6a6ad938b8dc9422fdf83a5c6d8ce0788bcdba70c768",
+ "preflight_event_id": "53974529-496c-456c-b066-a1f9436b68b7",
+ "error_code": "pt_audio_duration",
+ "note": "package_seconds = decoded sample count / 44100, identical to campaign-draft.json in the package",
+ "scenes": [
+  {
+   "video_id": "poster-topics-20261214-v1-01-zh",
+   "audio": "audio/zh/ielts-iras-s1",
+   "contract_seconds": 3.893311,
+   "package_seconds": 3.888458,
+   "diff_ms": 4.9
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-01-zh",
+   "audio": "audio/zh/ielts-iras-s2",
+   "contract_seconds": 2.038617,
+   "package_seconds": 2.015011,
+   "diff_ms": 23.6
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-01-zh",
+   "audio": "audio/zh/ielts-iras-s3",
+   "contract_seconds": 5.2778,
+   "package_seconds": 5.252834,
+   "diff_ms": 25.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-01-zh",
+   "audio": "audio/zh/ielts-iras-s4",
+   "contract_seconds": 3.527596,
+   "package_seconds": 3.518707,
+   "diff_ms": 8.9
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-01-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-02-zh",
+   "audio": "audio/zh/ielts-szobeli-s1",
+   "contract_seconds": 5.617392,
+   "package_seconds": 5.590635,
+   "diff_ms": 26.8
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-02-zh",
+   "audio": "audio/zh/ielts-szobeli-s2",
+   "contract_seconds": 4.912086,
+   "package_seconds": 4.8861,
+   "diff_ms": 26.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-02-zh",
+   "audio": "audio/zh/ielts-szobeli-s3",
+   "contract_seconds": 5.69576,
+   "package_seconds": 5.684354,
+   "diff_ms": 11.4
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-02-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-03-zh",
+   "audio": "audio/zh/ielts-hallas-s1",
+   "contract_seconds": 4.468005,
+   "package_seconds": 4.449184,
+   "diff_ms": 18.8
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-03-zh",
+   "audio": "audio/zh/ielts-hallas-s2",
+   "contract_seconds": 6.531678,
+   "package_seconds": 6.510635,
+   "diff_ms": 21.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-03-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-04-zh",
+   "audio": "audio/zh/ielts-olvasas-s1",
+   "contract_seconds": 4.154535,
+   "package_seconds": 4.134807,
+   "diff_ms": 19.7
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-04-zh",
+   "audio": "audio/zh/ielts-olvasas-s2",
+   "contract_seconds": 4.154535,
+   "package_seconds": 4.133424,
+   "diff_ms": 21.1
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-04-zh",
+   "audio": "audio/zh/ielts-olvasas-s3",
+   "contract_seconds": 4.885964,
+   "package_seconds": 4.880998,
+   "diff_ms": 5.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-04-zh",
+   "audio": "audio/zh/ielts-olvasas-s4",
+   "contract_seconds": 5.068821,
+   "package_seconds": 5.055215,
+   "diff_ms": 13.6
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-04-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-05-zh",
+   "audio": "audio/zh/iskola-fizika-s1",
+   "contract_seconds": 2.874535,
+   "package_seconds": 2.86254,
+   "diff_ms": 12.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-05-zh",
+   "audio": "audio/zh/iskola-fizika-s2",
+   "contract_seconds": 2.221474,
+   "package_seconds": 2.209161,
+   "diff_ms": 12.3
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-05-zh",
+   "audio": "audio/zh/iskola-fizika-s3",
+   "contract_seconds": 5.225556,
+   "package_seconds": 5.204082,
+   "diff_ms": 21.5
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-05-zh",
+   "audio": "audio/zh/iskola-fizika-s4",
+   "contract_seconds": 3.344739,
+   "package_seconds": 3.331111,
+   "diff_ms": 13.6
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-05-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-06-zh",
+   "audio": "audio/zh/iskola-kemia-s1",
+   "contract_seconds": 3.605964,
+   "package_seconds": 3.603741,
+   "diff_ms": 2.2
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-06-zh",
+   "audio": "audio/zh/iskola-kemia-s2",
+   "contract_seconds": 6.244331,
+   "package_seconds": 6.239932,
+   "diff_ms": 4.4
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-06-zh",
+   "audio": "audio/zh/iskola-kemia-s3",
+   "contract_seconds": 3.971678,
+   "package_seconds": 3.94898,
+   "diff_ms": 22.7
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-06-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-07-zh",
+   "audio": "audio/zh/iskola-tortenelem-s1",
+   "contract_seconds": 4.389637,
+   "package_seconds": 4.366009,
+   "diff_ms": 23.6
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-07-zh",
+   "audio": "audio/zh/iskola-tortenelem-s2",
+   "contract_seconds": 5.800249,
+   "package_seconds": 5.773265,
+   "diff_ms": 27.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-07-zh",
+   "audio": "audio/zh/iskola-tortenelem-s3",
+   "contract_seconds": 3.658209,
+   "package_seconds": 3.653379,
+   "diff_ms": 4.8
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-07-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-08-zh",
+   "audio": "audio/zh/iskola-nyelvtan-s1",
+   "contract_seconds": 4.41576,
+   "package_seconds": 4.410272,
+   "diff_ms": 5.5
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-08-zh",
+   "audio": "audio/zh/iskola-nyelvtan-s2",
+   "contract_seconds": 4.259025,
+   "package_seconds": 4.238707,
+   "diff_ms": 20.3
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-08-zh",
+   "audio": "audio/zh/iskola-nyelvtan-s3",
+   "contract_seconds": 4.285147,
+   "package_seconds": 4.261315,
+   "diff_ms": 23.8
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-08-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-09-zh",
+   "audio": "audio/zh/szimulacio-diak-s1",
+   "contract_seconds": 1.620658,
+   "package_seconds": 1.603016,
+   "diff_ms": 17.6
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-09-zh",
+   "audio": "audio/zh/szimulacio-diak-s2",
+   "contract_seconds": 7.863923,
+   "package_seconds": 7.844875,
+   "diff_ms": 19.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-09-zh",
+   "audio": "audio/zh/szimulacio-diak-s3",
+   "contract_seconds": 2.090862,
+   "package_seconds": 2.071587,
+   "diff_ms": 19.3
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-09-zh",
+   "audio": "audio/zh/szimulacio-diak-s4",
+   "contract_seconds": 2.325964,
+   "package_seconds": 2.319615,
+   "diff_ms": 6.3
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-09-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-10-zh",
+   "audio": "audio/zh/szimulacio-szulo-s1",
+   "contract_seconds": 4.468005,
+   "package_seconds": 4.449909,
+   "diff_ms": 18.1
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-10-zh",
+   "audio": "audio/zh/szimulacio-szulo-s2",
+   "contract_seconds": 2.273719,
+   "package_seconds": 2.262653,
+   "diff_ms": 11.1
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-10-zh",
+   "audio": "audio/zh/szimulacio-szulo-s3",
+   "contract_seconds": 5.225556,
+   "package_seconds": 5.223537,
+   "diff_ms": 2.0
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-10-zh",
+   "audio": "audio/zh/szimulacio-szulo-s4",
+   "contract_seconds": 2.613311,
+   "package_seconds": 2.599592,
+   "diff_ms": 13.7
+  },
+  {
+   "video_id": "poster-topics-20261214-v1-10-zh",
+   "audio": "audio/zh/brand-01",
+   "contract_seconds": 1.908005,
+   "package_seconds": 1.904036,
+   "diff_ms": 4.0
+  }
+ ]
+}

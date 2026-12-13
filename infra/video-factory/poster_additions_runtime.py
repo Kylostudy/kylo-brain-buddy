@@ -7,7 +7,7 @@ from contract import digest
 from poster_additions import SCOPES, scope_for
 
 REVIEWED_IMAGE = 'sha256:b82d8b0644eeffdcd77bdbd4ff20290d8c32878cd33567fa9081285d06671b15'
-PINS = {'poster_additions.py': '9756157c5305cbfa0a71c30fd9caadf57ac081a456633abf58a8cf48b89b056d', 'poster_additions_adapter.py': '3fd2599614e3c6ff0f26ef0bd76125c537a123d951863cbd1a8df000ec1c67b5', 'poster_additions_media.py': '10d7abac76fbfca4949aeda1fc1e7cedaf6e98e44f027eb30686e80eb36aabb9', 'poster-topics-zh-v2-contract.json': 'b2da09437d627e04e89d6677528565e44fa9ed0600e60239f3cafd2a07146dae', 'poster-topics-batch2-v2-contract.json': 'f93380253e04126bfaea5b3d3ef59caa7f95429767077228c76cb7c6d7115b4d'}
+PINS = {'poster_additions.py': 'd4a22ba27d3564d661b46feea3f36a4379e2e1ce1c95e7c8d95f3050d9cbb529', 'poster_additions_adapter.py': '3fd2599614e3c6ff0f26ef0bd76125c537a123d951863cbd1a8df000ec1c67b5', 'poster_additions_media.py': '10d7abac76fbfca4949aeda1fc1e7cedaf6e98e44f027eb30686e80eb36aabb9', 'poster-topics-zh-v2-contract.json': 'b2da09437d627e04e89d6677528565e44fa9ed0600e60239f3cafd2a07146dae', 'poster-topics-zh-v3-contract.json': 'dafccb32bc459afc990797703e4fb84f5d90d999d11131c84b96477c3b30bb03', 'poster-topics-batch2-v2-contract.json': 'f93380253e04126bfaea5b3d3ef59caa7f95429767077228c76cb7c6d7115b4d'}
 LEGACY_PINS = {
     'poster_topics.py':'db1c5bbf5db83aadfd5eab52e7a868431e379fb33befca6db000e4d57a1c0dca',
     'poster-topics-v1-contract.json':'1a43b0a4a91a1b3077fdf751f025f38d12dcbb82568f1fd7e1d42dc630889304',

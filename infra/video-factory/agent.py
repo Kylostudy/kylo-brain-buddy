@@ -602,7 +602,7 @@ def main():
             try:
                 if time.time() - last_claim >= 20:
                     phase = 'claim'
-                    response = client.request("claim", {"schema_version": 1, "capabilities": ["data-recipes-v1", "verified-inputs-v1", "ielts-continuation-v1", "partial-continuation-v1", "recipe-font-v1", "universal-exam-v2", "series-run-v2", "layout-qa-v2", "seven-stories-hu-v1", "seven-stories-hu-caption-v2", "seven-stories-i18n-v1", "exam-situations-hu-v1", "exam-situations-i18n-v1", "school-situations-i18n-v1", "free-exam-posters-v1", "free-exam-posters-v2", "free-exam-posters-v3", "poster-topics-zh-v2", "poster-topics-batch2-v2"], "batch_size": 5, "concurrency": 1})
+                    response = client.request("claim", {"schema_version": 1, "capabilities": ["data-recipes-v1", "verified-inputs-v1", "ielts-continuation-v1", "partial-continuation-v1", "recipe-font-v1", "universal-exam-v2", "series-run-v2", "layout-qa-v2", "seven-stories-hu-v1", "seven-stories-hu-caption-v2", "seven-stories-i18n-v1", "exam-situations-hu-v1", "exam-situations-i18n-v1", "school-situations-i18n-v1", "free-exam-posters-v1", "free-exam-posters-v2", "free-exam-posters-v3", "poster-topics-zh-v2", "poster-topics-zh-v3", "poster-topics-batch2-v2"], "batch_size": 5, "concurrency": 1})
                     command = response.get("command")
                     if command is not None:
                         from recipe_runtime import validate_command

@@ -18,6 +18,8 @@ RENDERER = legacy.RENDERER
 SCENES = legacy.SCENES
 CONTRACT_FILES = {
     'kylo-poster-topics-20261214-zh-v2': ('poster-topics-zh-v2-contract.json', 'b2da09437d627e04e89d6677528565e44fa9ed0600e60239f3cafd2a07146dae'),
+    # zh-v3 supersedes zh-v2 only by decoded-sample audio durations; zh-v2 stays pinned unchanged.
+    'kylo-poster-topics-20261214-zh-v3': ('poster-topics-zh-v3-contract.json', 'dafccb32bc459afc990797703e4fb84f5d90d999d11131c84b96477c3b30bb03'),
     'kylo-poster-topics-20261224-v2': ('poster-topics-batch2-v2-contract.json', 'f93380253e04126bfaea5b3d3ef59caa7f95429767077228c76cb7c6d7115b4d'),
 }
 
@@ -36,7 +38,10 @@ class Scope:
         self.CONTRACT = json.loads(self.CONTRACT_PATH.read_text())
         self.RECIPES = {r['recipe_id']:r for r in self.CONTRACT['recipes']}
         self.ORDER = [r['recipe_id'] for r in sorted(self.CONTRACT['recipes'], key=lambda r:r['topic_index'])]
-        self.VERSION = 'v2'
+        versions = {r['version'] for r in self.CONTRACT['recipes']}
+        if len(versions) != 1:
+            raise ValueError('pt_addition_contract_version')
+        self.VERSION = versions.pop()
         self.RENDERER, self.SCENES = RENDERER, SCENES
         self.LANGUAGES = tuple(self.CONTRACT['languages'])
         self.RULES = self.CONTRACT['rules']

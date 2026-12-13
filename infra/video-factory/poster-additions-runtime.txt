@@ -5,4 +5,5 @@ poster_additions_media.py
 poster_additions_preflight.py
 poster_additions_state.py
 poster-topics-zh-v2-contract.json
+poster-topics-zh-v3-contract.json
 poster-topics-batch2-v2-contract.json

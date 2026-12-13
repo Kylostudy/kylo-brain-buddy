@@ -190,7 +190,7 @@ class Additions(unittest.TestCase):
 
     def test_deploy_inventory_is_shared_and_complete(self):
         names=(ROOT/'poster-additions-runtime.txt').read_text().splitlines()
-        self.assertEqual(len(names),8)
+        self.assertEqual(len(names),9)
         for script in ('install.sh','activate-manager.sh'):
             self.assertIn('done < "$SRC/poster-additions-runtime.txt"',(ROOT/script).read_text())
         sums=dict(line.split(None,1)[::-1] for line in (ROOT/'SHA256SUMS').read_text().splitlines())
@@ -207,3 +207,20 @@ class Additions(unittest.TestCase):
                         self.assertTrue(media.check_frame(bad,f,v))
 
 if __name__=='__main__':unittest.main()
+
+
+def test_zh_v3_durations_match_kylogic_decoded_samples():
+    import json
+    zh3 = addition.SCOPES['kylo-poster-topics-20261214-zh-v3']
+    assert zh3.VERSION == 'v3' and zh3.is_zh and len(zh3.ORDER) == 10
+    report = {(s['video_id'], s['audio']): s['package_seconds'] for s in json.loads(
+        (Path(__file__).parent / 'testdata' / 'zh-v2-duration-report.json').read_text())['scenes']}
+    seen = 0
+    for rid in zh3.ORDER:
+        recipe = zh3.template(rid)
+        assert zh3.diagnose(recipe) == []
+        for v in recipe['videos']:
+            for s in v['scenes']:
+                assert abs(s['audio_duration_seconds'] - report[(v['video_id'], s['audio'])]) <= .000001
+                seen += 1
+    assert seen == len(report) == 44
