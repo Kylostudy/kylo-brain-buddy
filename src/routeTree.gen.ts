@@ -51,6 +51,7 @@ import { Route as ApiPublicCronWorkerHealthAlertRouteImport } from './routes/api
 import { Route as ApiPublicHooksQaSchedulerRouteImport } from './routes/api/public/hooks/qa-scheduler'
 import { Route as ApiPublicSTokenRouteImport } from './routes/api/public/s/$token'
 import { Route as ApiPublicTelegramWebhookRouteImport } from './routes/api/public/telegram/webhook'
+import { Route as ApiPublicWorkerAudioArchiveTransferRouteImport } from './routes/api/public/worker/audio-archive-transfer'
 import { Route as ApiPublicWorkerClaimRouteImport } from './routes/api/public/worker/claim'
 import { Route as ApiPublicWorkerCompleteRouteImport } from './routes/api/public/worker/complete'
 import { Route as ApiPublicWorkerDeployClaimRouteImport } from './routes/api/public/worker/deploy-claim'
@@ -331,6 +332,12 @@ const ApiPublicTelegramWebhookRoute =
   ApiPublicTelegramWebhookRouteImport.update({
     id: '/api/public/telegram/webhook',
     path: '/api/public/telegram/webhook',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicWorkerAudioArchiveTransferRoute =
+  ApiPublicWorkerAudioArchiveTransferRouteImport.update({
+    id: '/api/public/worker/audio-archive-transfer',
+    path: '/api/public/worker/audio-archive-transfer',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ApiPublicWorkerClaimRoute = ApiPublicWorkerClaimRouteImport.update({
@@ -645,6 +652,7 @@ export interface FileRoutesByFullPath {
   '/api/public/hooks/qa-scheduler': typeof ApiPublicHooksQaSchedulerRoute
   '/api/public/s/$token': typeof ApiPublicSTokenRouteWithChildren
   '/api/public/telegram/webhook': typeof ApiPublicTelegramWebhookRoute
+  '/api/public/worker/audio-archive-transfer': typeof ApiPublicWorkerAudioArchiveTransferRoute
   '/api/public/worker/claim': typeof ApiPublicWorkerClaimRoute
   '/api/public/worker/complete': typeof ApiPublicWorkerCompleteRoute
   '/api/public/worker/deploy-claim': typeof ApiPublicWorkerDeployClaimRoute
@@ -734,6 +742,7 @@ export interface FileRoutesByTo {
   '/api/public/hooks/qa-scheduler': typeof ApiPublicHooksQaSchedulerRoute
   '/api/public/s/$token': typeof ApiPublicSTokenRouteWithChildren
   '/api/public/telegram/webhook': typeof ApiPublicTelegramWebhookRoute
+  '/api/public/worker/audio-archive-transfer': typeof ApiPublicWorkerAudioArchiveTransferRoute
   '/api/public/worker/claim': typeof ApiPublicWorkerClaimRoute
   '/api/public/worker/complete': typeof ApiPublicWorkerCompleteRoute
   '/api/public/worker/deploy-claim': typeof ApiPublicWorkerDeployClaimRoute
@@ -825,6 +834,7 @@ export interface FileRoutesById {
   '/api/public/hooks/qa-scheduler': typeof ApiPublicHooksQaSchedulerRoute
   '/api/public/s/$token': typeof ApiPublicSTokenRouteWithChildren
   '/api/public/telegram/webhook': typeof ApiPublicTelegramWebhookRoute
+  '/api/public/worker/audio-archive-transfer': typeof ApiPublicWorkerAudioArchiveTransferRoute
   '/api/public/worker/claim': typeof ApiPublicWorkerClaimRoute
   '/api/public/worker/complete': typeof ApiPublicWorkerCompleteRoute
   '/api/public/worker/deploy-claim': typeof ApiPublicWorkerDeployClaimRoute
@@ -916,6 +926,7 @@ export interface FileRouteTypes {
     | '/api/public/hooks/qa-scheduler'
     | '/api/public/s/$token'
     | '/api/public/telegram/webhook'
+    | '/api/public/worker/audio-archive-transfer'
     | '/api/public/worker/claim'
     | '/api/public/worker/complete'
     | '/api/public/worker/deploy-claim'
@@ -1005,6 +1016,7 @@ export interface FileRouteTypes {
     | '/api/public/hooks/qa-scheduler'
     | '/api/public/s/$token'
     | '/api/public/telegram/webhook'
+    | '/api/public/worker/audio-archive-transfer'
     | '/api/public/worker/claim'
     | '/api/public/worker/complete'
     | '/api/public/worker/deploy-claim'
@@ -1095,6 +1107,7 @@ export interface FileRouteTypes {
     | '/api/public/hooks/qa-scheduler'
     | '/api/public/s/$token'
     | '/api/public/telegram/webhook'
+    | '/api/public/worker/audio-archive-transfer'
     | '/api/public/worker/claim'
     | '/api/public/worker/complete'
     | '/api/public/worker/deploy-claim'
@@ -1171,6 +1184,7 @@ export interface RootRouteChildren {
   ApiPublicHooksQaSchedulerRoute: typeof ApiPublicHooksQaSchedulerRoute
   ApiPublicSTokenRoute: typeof ApiPublicSTokenRouteWithChildren
   ApiPublicTelegramWebhookRoute: typeof ApiPublicTelegramWebhookRoute
+  ApiPublicWorkerAudioArchiveTransferRoute: typeof ApiPublicWorkerAudioArchiveTransferRoute
   ApiPublicWorkerClaimRoute: typeof ApiPublicWorkerClaimRoute
   ApiPublicWorkerCompleteRoute: typeof ApiPublicWorkerCompleteRoute
   ApiPublicWorkerDeployClaimRoute: typeof ApiPublicWorkerDeployClaimRoute
@@ -1511,6 +1525,13 @@ declare module '@tanstack/react-router' {
       path: '/api/public/telegram/webhook'
       fullPath: '/api/public/telegram/webhook'
       preLoaderRoute: typeof ApiPublicTelegramWebhookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/worker/audio-archive-transfer': {
+      id: '/api/public/worker/audio-archive-transfer'
+      path: '/api/public/worker/audio-archive-transfer'
+      fullPath: '/api/public/worker/audio-archive-transfer'
+      preLoaderRoute: typeof ApiPublicWorkerAudioArchiveTransferRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/worker/claim': {
@@ -1935,6 +1956,8 @@ const rootRouteChildren: RootRouteChildren = {
   ApiPublicHooksQaSchedulerRoute: ApiPublicHooksQaSchedulerRoute,
   ApiPublicSTokenRoute: ApiPublicSTokenRouteWithChildren,
   ApiPublicTelegramWebhookRoute: ApiPublicTelegramWebhookRoute,
+  ApiPublicWorkerAudioArchiveTransferRoute:
+    ApiPublicWorkerAudioArchiveTransferRoute,
   ApiPublicWorkerClaimRoute: ApiPublicWorkerClaimRoute,
   ApiPublicWorkerCompleteRoute: ApiPublicWorkerCompleteRoute,
   ApiPublicWorkerDeployClaimRoute: ApiPublicWorkerDeployClaimRoute,

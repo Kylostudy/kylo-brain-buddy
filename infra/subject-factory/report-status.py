@@ -74,6 +74,8 @@ def collect():
         "seven_series_prepare_unit": command(["systemctl", "show", "kylo-seven-series-renderer-prepare.service", "--no-pager", "--property=LoadState,ActiveState,SubState,Result,ExecMainStatus"]),
         "seven_series_prepare_install": tail_file("/var/log/kylo-seven-series-renderer-install.log"),
         "seven_series_renderer_status": tail_file("/var/lib/kylo-video-factory/seven-series-renderer-status.json"),
+        "audio_archive_status": tail_file("/var/lib/kylo-audio-archive/status.json"),
+        "audio_archive_unit": command(["systemctl", "show", "kylo-audio-archive-receive.service", "--no-pager", "--property=ActiveState,SubState,Result,ExecMainStatus,NRestarts"]),
         "universal_prepare_journal": command(["journalctl", "-u", "kylo-universal-renderer-prepare.service", "-n", "30", "--no-pager", "-o", "short-iso"]),
     }
 

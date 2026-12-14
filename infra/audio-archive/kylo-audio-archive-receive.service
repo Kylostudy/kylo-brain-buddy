@@ -1,0 +1,20 @@
+[Unit]
+Description=Kylo hangarchivum fogadas (audio-vps-transfer-20261214-v1)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/python3 /opt/kylo-audio-archive/receive.py
+Restart=on-failure
+RestartSec=300
+RestartPreventExitStatus=3
+Nice=10
+IOSchedulingClass=idle
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+ReadWritePaths=/var/lib/kylo-audio-archive
+StateDirectory=kylo-audio-archive

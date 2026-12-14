@@ -211,6 +211,34 @@ echo UP: utolsó napló: \$(tail -2 /var/log/kylo-live-update.log 2>/dev/null | 
 fi
 
 
+# ---- 2c2. Hangarchívum fogadása (audio-vps-transfer-20261214-v1) ----------
+# Ellenőrzött, folytatható letöltés a végleges archívumba; kész nyugta után nem indul újra.
+# Felülírást és törlést nem végez. Ez a lépés SOHA nem buktatja el a deployt.
+AA_SRC="$REPO_DIR/infra/audio-archive"
+if [ -f "$AA_SRC/receive.py" ]; then
+  AA_ARCH="$(grep -E '^ARCHIVE_HOST_DIR=' "$WORKER_DIR/.env" 2>/dev/null | tail -1 | cut -d= -f2- || true)"
+  AA_ARCH="${AA_ARCH:-/var/brain/archive}"
+  AA_SCRIPT="
+set -e
+mkdir -p /opt/kylo-audio-archive /etc/systemd/system/kylo-audio-archive-receive.service.d '$AA_ARCH/audio' '$AA_ARCH/.audio-incoming'
+install -m 755 '$AA_SRC/receive.py' /opt/kylo-audio-archive/receive.py
+install -m 644 '$AA_SRC/kylo-audio-archive-receive.service' /etc/systemd/system/kylo-audio-archive-receive.service
+printf '[Service]\nEnvironment=ARCHIVE_ROOT=$AA_ARCH\nEnvironment=WORKER_ENV_FILE=$WORKER_DIR/.env\nReadWritePaths=$AA_ARCH/audio $AA_ARCH/.audio-incoming\n' > /etc/systemd/system/kylo-audio-archive-receive.service.d/archive.conf
+systemctl daemon-reload
+if [ -f '$AA_ARCH/audio/releases/audio-vps-transfer-20261214-v1/receipts/transfer-receipt.json' ]; then echo AA: kész, nyugta megvan
+elif systemctl is-active --quiet kylo-audio-archive-receive; then echo AA: fogadás folyamatban
+else systemctl reset-failed kylo-audio-archive-receive 2>/dev/null || true; systemctl start --no-block kylo-audio-archive-receive && echo AA: fogadás elindítva; fi
+"
+  if [ "$(id -u)" = "0" ]; then
+    AA_OUT="$(sh -c "$AA_SCRIPT" 2>&1)" || true
+  else
+    AA_IMG="$(docker image inspect kylo-executor:latest >/dev/null 2>&1 && echo kylo-executor:latest || echo ubuntu:24.04)"
+    AA_OUT="$(timeout 120 docker run --rm --privileged --pid=host --net=host --entrypoint nsenter "$AA_IMG" \
+      -t 1 -m -u -i -n -p -- sh -c "$AA_SCRIPT" 2>&1)" || true
+  fi
+  printf '%s\n' "$AA_OUT" | tail -4 | while IFS= read -r l; do log "AUDIO: $l"; done || true
+fi
+
 # ---- 2d. Szakmai videógyártó: ellenőrzött telepítés (tulajdonosi engedéllyel) --
 # A csomag install.sh-ját nem futtatja; a Brain safe-install.sh-ja fut a háttérben,
 # külön systemd egységben, hogy a hosszú docker build ne tartsa fel a deployt.
